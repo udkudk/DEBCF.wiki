@@ -712,7 +712,7 @@ Any Markdown within the `<details>` block will be collapsed until the reader cli
 
 Within the `<details>` block, use the `<summary>` tag to let readers know what is inside. The label appears to the right of <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-triangle-right" aria-label="The right triangle icon" role="img"><path d="m6.427 4.427 3.396 3.396a.25.25 0 0 1 0 .354l-3.396 3.396A.25.25 0 0 1 6 11.396V4.604a.25.25 0 0 1 .427-.177Z"></path></svg>.
 
-```markdown
+````markdown
 <details>
 
 <summary>Tips for collapsed sections</summary>
@@ -728,7 +728,7 @@ You can add an image or a code block, too.
 ```
 
 </details>
-```
+````
 
 The Markdown inside the `<summary>` label will be collapsed by default:
 
