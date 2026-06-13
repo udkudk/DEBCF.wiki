@@ -1,13 +1,3 @@
-
-
-<!-- toc -->
-
-- [Welcome to the DEBCF wiki!](#welcome-to-the-debcf-wiki)
-
-<!-- tocstop -->
-
-# Welcome to the DEBCF wiki!
-
 > [!NOTE]
 > This is a **Markdown** file and is formatted for viewing in $$\textcolor{Gold}{Github}$$ only. VS Code Markdown Viewer Extensions gives some errors.
 > 
@@ -16,4 +6,15 @@
 >This Documentation is for $$\textcolor{aqua}{Stellaris}$$ game, $$\textcolor{gold}{DEBCF: \space Dynamic \space Event \space Booting \space \\& \space Configuration \space Framework}$$ mod.
 <!--Horizontal Line-->
 ---
+# Table of Contents
+<!-- toc -->
+
+- [Welcome to the DEBCF wiki!](#welcome-to-the-debcf-wiki)
+
+<!-- tocstop -->
+
+<!--Horizontal Line-->
+---
+
+# Welcome to the DEBCF wiki!
 
