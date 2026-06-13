@@ -1,106 +1,106 @@
-# 1. Table of Contents
+# Table of Contents
 
 <!-- toc -->
 
-- [2. Text Color Changing in Github](#2-text-color-changing-in-github)
-  * [2.1. Usage](#21-usage)
-  * [2.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language](#22-color-codes-for-textcolorgoldlatex-programming-language)
-- [3. About the repository README file](#3-about-the-repository-readme-file)
-  * [3.1. About READMEs](#31-about-readmes)
-  * [3.2. Auto-generated table of contents for markdown files](#32-auto-generated-table-of-contents-for-markdown-files)
-  * [3.3. Section links in markdown files and blob pages](#33-section-links-in-markdown-files-and-blob-pages)
-  * [3.4. Relative links and image paths in markdown files](#34-relative-links-and-image-paths-in-markdown-files)
-  * [3.5. Wikis](#35-wikis)
-  * [3.6. Further reading](#36-further-reading)
-- [4. Basic writing and formatting syntax in Github](#4-basic-writing-and-formatting-syntax-in-github)
-  * [4.1. Headings](#41-headings)
-  * [5.2. Styling text](#52-styling-text)
-  * [5.3. Quoting text](#53-quoting-text)
-  * [5.4. Quoting code](#54-quoting-code)
-  * [5.5. Supported color models](#55-supported-color-models)
-  * [5.6. Links](#56-links)
-  * [5.7. Section links](#57-section-links)
-  * [7.1. Relative links](#71-relative-links)
-  * [7.2. Custom anchors](#72-custom-anchors)
-  * [8.1. Line breaks](#81-line-breaks)
-  * [8.2. Images](#82-images)
-    + [8.2.1. The Picture element](#821-the-picture-element)
-  * [8.3. Lists](#83-lists)
-    + [8.3.1. Nested Lists](#831-nested-lists)
-  * [8.4. Task lists](#84-task-lists)
-  * [8.5. Mentioning people and teams](#85-mentioning-people-and-teams)
-  * [8.6. Referencing issues and pull requests](#86-referencing-issues-and-pull-requests)
-  * [8.7. Referencing external resources](#87-referencing-external-resources)
-  * [8.8. Uploading assets](#88-uploading-assets)
-  * [8.9. Using emojis](#89-using-emojis)
-  * [8.10. Paragraphs](#810-paragraphs)
-  * [8.11. Footnotes](#811-footnotes)
-  * [8.12. Alerts](#812-alerts)
-  * [8.13. Hiding content with comments](#813-hiding-content-with-comments)
-  * [8.14. Ignoring Markdown formatting](#814-ignoring-markdown-formatting)
-  * [8.15. Disabling Markdown rendering](#815-disabling-markdown-rendering)
-  * [8.16. Further reading](#816-further-reading)
-- [9. Working with advanced formatting in Github](#9-working-with-advanced-formatting-in-github)
-  * [9.1. Organizing information with tables](#91-organizing-information-with-tables)
-    + [9.1.1. Creating a table](#911-creating-a-table)
-    + [9.1.2. Formatting content within your table](#912-formatting-content-within-your-table)
-    + [9.1.3. Further reading](#913-further-reading)
-  * [9.2. Organizing information with collapsed sections](#92-organizing-information-with-collapsed-sections)
-    + [9.2.1. Creating a collapsed section](#921-creating-a-collapsed-section)
-    + [9.3.1. Further reading](#931-further-reading)
-  * [9.4. Creating and highlighting code blocks](#94-creating-and-highlighting-code-blocks)
-    + [9.4.1. Fenced code blocks](#941-fenced-code-blocks)
-    + [9.4.2. Syntax highlighting](#942-syntax-highlighting)
-    + [9.4.3. Creating diagrams](#943-creating-diagrams)
-    + [9.4.4. Further reading](#944-further-reading)
-  * [9.5. Creating diagrams](#95-creating-diagrams)
-    + [9.5.1. About creating diagrams](#951-about-creating-diagrams)
-    + [9.5.2. Creating Mermaid diagrams](#952-creating-mermaid-diagrams)
-      - [9.5.2.1. Checking your version of Mermaid](#9521-checking-your-version-of-mermaid)
-    + [9.5.3. Creating GeoJSON and TopoJSON maps](#953-creating-geojson-and-topojson-maps)
-      - [9.5.3.1. Using GeoJSON](#9531-using-geojson)
-      - [9.5.3.2. Using TopoJSON](#9532-using-topojson)
-    + [9.5.4. Creating STL 3D models](#954-creating-stl-3d-models)
-  * [9.6. Writing mathematical expressions](#96-writing-mathematical-expressions)
-    + [9.6.1. About writing mathematical expressions](#961-about-writing-mathematical-expressions)
-    + [9.6.2. Writing inline expressions](#962-writing-inline-expressions)
-    + [9.6.3. Writing expressions as blocks](#963-writing-expressions-as-blocks)
-    + [9.6.4. Writing dollar signs in line with and within mathematical expressions](#964-writing-dollar-signs-in-line-with-and-within-mathematical-expressions)
-    + [9.6.5. Further reading](#965-further-reading)
-  * [9.7. Autolinked references and URLs](#97-autolinked-references-and-urls)
-    + [9.7.1. URLs](#971-urls)
-    + [9.7.2. Issues and pull requests](#972-issues-and-pull-requests)
-    + [9.7.3. Labels](#973-labels)
-    + [9.7.4. Commit SHAs](#974-commit-shas)
-      - [9.7.4.1. Troubleshooting referencing commit SHAs](#9741-troubleshooting-referencing-commit-shas)
-    + [9.7.5. Custom autolinks to external resources](#975-custom-autolinks-to-external-resources)
-    + [9.7.6. Avoiding backlinks to linked references](#976-avoiding-backlinks-to-linked-references)
-    + [9.7.7. Further reading](#977-further-reading)
-  * [9.8. Attaching files](#98-attaching-files)
-    + [9.8.1. Supported file types](#981-supported-file-types)
-      - [9.8.1.1. Image and media files](#9811-image-and-media-files)
-    + [9.8.2. Additional file types](#982-additional-file-types)
-      - [9.8.2.1. Documents](#9821-documents)
-      - [9.8.2.2. Text and data files](#9822-text-and-data-files)
-      - [9.8.2.3. Development and code files](#9823-development-and-code-files)
-      - [9.8.2.4. Archive and compressed files](#9824-archive-and-compressed-files)
-      - [9.8.2.5. Communication and logs](#9825-communication-and-logs)
-      - [9.8.2.6. Images](#9826-images)
-      - [9.8.2.7. Audio](#9827-audio)
-  * [9.9. About tasklists](#99-about-tasklists)
-    + [9.9.1. About tasklists](#991-about-tasklists)
-    + [9.9.2. About issue tasklists](#992-about-issue-tasklists)
-    + [9.9.3. Creating tasklists](#993-creating-tasklists)
-    + [9.9.4. Reordering tasks](#994-reordering-tasks)
-    + [9.9.5. Converting tasks into issues](#995-converting-tasks-into-issues)
-    + [9.9.6. Navigating tracked issues](#996-navigating-tracked-issues)
-  * [9.10. Creating a permanent link to a code snippet](#910-creating-a-permanent-link-to-a-code-snippet)
-    + [9.10.1. Linking to code](#9101-linking-to-code)
-    + [9.10.2. Linking to Markdown](#9102-linking-to-markdown)
-    + [9.10.3. Further reading](#9103-further-reading)
-  * [9.11. Using keywords in issues and pull requests](#911-using-keywords-in-issues-and-pull-requests)
-    + [9.11.1. Linking a pull request to an issue](#9111-linking-a-pull-request-to-an-issue)
-    + [9.11.2. Marking an issue or pull request as a duplicate](#9112-marking-an-issue-or-pull-request-as-a-duplicate)
+- [1. Text Color Changing in Github](#1-text-color-changing-in-github)
+  * [1.1. Usage](#11-usage)
+  * [1.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language](#12-color-codes-for-textcolorgoldlatex-programming-language)
+- [2. About the repository README file](#2-about-the-repository-readme-file)
+  * [2.1. About READMEs](#21-about-readmes)
+  * [2.2. Auto-generated table of contents for markdown files](#22-auto-generated-table-of-contents-for-markdown-files)
+  * [2.3. Section links in markdown files and blob pages](#23-section-links-in-markdown-files-and-blob-pages)
+  * [2.4. Relative links and image paths in markdown files](#24-relative-links-and-image-paths-in-markdown-files)
+  * [2.5. Wikis](#25-wikis)
+  * [2.6. Further reading](#26-further-reading)
+- [3. Basic writing and formatting syntax in Github](#3-basic-writing-and-formatting-syntax-in-github)
+  * [3.1. Headings](#31-headings)
+  * [4.2. Styling text](#42-styling-text)
+  * [4.3. Quoting text](#43-quoting-text)
+  * [4.4. Quoting code](#44-quoting-code)
+  * [4.5. Supported color models](#45-supported-color-models)
+  * [4.6. Links](#46-links)
+  * [4.7. Section links](#47-section-links)
+  * [6.1. Relative links](#61-relative-links)
+  * [6.2. Custom anchors](#62-custom-anchors)
+  * [7.1. Line breaks](#71-line-breaks)
+  * [7.2. Images](#72-images)
+    + [7.2.1. The Picture element](#721-the-picture-element)
+  * [7.3. Lists](#73-lists)
+    + [7.3.1. Nested Lists](#731-nested-lists)
+  * [7.4. Task lists](#74-task-lists)
+  * [7.5. Mentioning people and teams](#75-mentioning-people-and-teams)
+  * [7.6. Referencing issues and pull requests](#76-referencing-issues-and-pull-requests)
+  * [7.7. Referencing external resources](#77-referencing-external-resources)
+  * [7.8. Uploading assets](#78-uploading-assets)
+  * [7.9. Using emojis](#79-using-emojis)
+  * [7.10. Paragraphs](#710-paragraphs)
+  * [7.11. Footnotes](#711-footnotes)
+  * [7.12. Alerts](#712-alerts)
+  * [7.13. Hiding content with comments](#713-hiding-content-with-comments)
+  * [7.14. Ignoring Markdown formatting](#714-ignoring-markdown-formatting)
+  * [7.15. Disabling Markdown rendering](#715-disabling-markdown-rendering)
+  * [7.16. Further reading](#716-further-reading)
+- [8. Working with advanced formatting in Github](#8-working-with-advanced-formatting-in-github)
+  * [8.1. Organizing information with tables](#81-organizing-information-with-tables)
+    + [8.1.1. Creating a table](#811-creating-a-table)
+    + [8.1.2. Formatting content within your table](#812-formatting-content-within-your-table)
+    + [8.1.3. Further reading](#813-further-reading)
+  * [8.2. Organizing information with collapsed sections](#82-organizing-information-with-collapsed-sections)
+    + [8.2.1. Creating a collapsed section](#821-creating-a-collapsed-section)
+    + [8.3.1. Further reading](#831-further-reading)
+  * [8.4. Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks)
+    + [8.4.1. Fenced code blocks](#841-fenced-code-blocks)
+    + [8.4.2. Syntax highlighting](#842-syntax-highlighting)
+    + [8.4.3. Creating diagrams](#843-creating-diagrams)
+    + [8.4.4. Further reading](#844-further-reading)
+  * [8.5. Creating diagrams](#85-creating-diagrams)
+    + [8.5.1. About creating diagrams](#851-about-creating-diagrams)
+    + [8.5.2. Creating Mermaid diagrams](#852-creating-mermaid-diagrams)
+      - [8.5.2.1. Checking your version of Mermaid](#8521-checking-your-version-of-mermaid)
+    + [8.5.3. Creating GeoJSON and TopoJSON maps](#853-creating-geojson-and-topojson-maps)
+      - [8.5.3.1. Using GeoJSON](#8531-using-geojson)
+      - [8.5.3.2. Using TopoJSON](#8532-using-topojson)
+    + [8.5.4. Creating STL 3D models](#854-creating-stl-3d-models)
+  * [8.6. Writing mathematical expressions](#86-writing-mathematical-expressions)
+    + [8.6.1. About writing mathematical expressions](#861-about-writing-mathematical-expressions)
+    + [8.6.2. Writing inline expressions](#862-writing-inline-expressions)
+    + [8.6.3. Writing expressions as blocks](#863-writing-expressions-as-blocks)
+    + [8.6.4. Writing dollar signs in line with and within mathematical expressions](#864-writing-dollar-signs-in-line-with-and-within-mathematical-expressions)
+    + [8.6.5. Further reading](#865-further-reading)
+  * [8.7. Autolinked references and URLs](#87-autolinked-references-and-urls)
+    + [8.7.1. URLs](#871-urls)
+    + [8.7.2. Issues and pull requests](#872-issues-and-pull-requests)
+    + [8.7.3. Labels](#873-labels)
+    + [8.7.4. Commit SHAs](#874-commit-shas)
+      - [8.7.4.1. Troubleshooting referencing commit SHAs](#8741-troubleshooting-referencing-commit-shas)
+    + [8.7.5. Custom autolinks to external resources](#875-custom-autolinks-to-external-resources)
+    + [8.7.6. Avoiding backlinks to linked references](#876-avoiding-backlinks-to-linked-references)
+    + [8.7.7. Further reading](#877-further-reading)
+  * [8.8. Attaching files](#88-attaching-files)
+    + [8.8.1. Supported file types](#881-supported-file-types)
+      - [8.8.1.1. Image and media files](#8811-image-and-media-files)
+    + [8.8.2. Additional file types](#882-additional-file-types)
+      - [8.8.2.1. Documents](#8821-documents)
+      - [8.8.2.2. Text and data files](#8822-text-and-data-files)
+      - [8.8.2.3. Development and code files](#8823-development-and-code-files)
+      - [8.8.2.4. Archive and compressed files](#8824-archive-and-compressed-files)
+      - [8.8.2.5. Communication and logs](#8825-communication-and-logs)
+      - [8.8.2.6. Images](#8826-images)
+      - [8.8.2.7. Audio](#8827-audio)
+  * [8.9. About tasklists](#89-about-tasklists)
+    + [8.9.1. About tasklists](#891-about-tasklists)
+    + [8.9.2. About issue tasklists](#892-about-issue-tasklists)
+    + [8.9.3. Creating tasklists](#893-creating-tasklists)
+    + [8.9.4. Reordering tasks](#894-reordering-tasks)
+    + [8.9.5. Converting tasks into issues](#895-converting-tasks-into-issues)
+    + [8.9.6. Navigating tracked issues](#896-navigating-tracked-issues)
+  * [8.10. Creating a permanent link to a code snippet](#810-creating-a-permanent-link-to-a-code-snippet)
+    + [8.10.1. Linking to code](#8101-linking-to-code)
+    + [8.10.2. Linking to Markdown](#8102-linking-to-markdown)
+    + [8.10.3. Further reading](#8103-further-reading)
+  * [8.11. Using keywords in issues and pull requests](#811-using-keywords-in-issues-and-pull-requests)
+    + [8.11.1. Linking a pull request to an issue](#8111-linking-a-pull-request-to-an-issue)
+    + [8.11.2. Marking an issue or pull request as a duplicate](#8112-marking-an-issue-or-pull-request-as-a-duplicate)
 
 <!-- tocstop -->
 
@@ -113,7 +113,7 @@
 <!--Horizontal Line-->
 ---
 
-# 2. Text Color Changing in Github
+# 1. Text Color Changing in Github
 
 > [!TIP]
 > Normally Github doesn't permit Text Color changes in README files. We use a workaround by using Inline Coding from $$\textcolor{gold}{LATEX}$$ programming language.
@@ -131,7 +131,7 @@ You can use either ```\textcolor```, or ```\color``` codes to do the job. ```\te
 - To use Special Characters, you need to escape them via `\\`. e.g. `\\&` >> & (Using only one `\` sometimes isn't enough. $$\textcolor{red}{WARNING:}$$ VS Code might give errors.)
 - To prevent the Text from appearing in Middle of Screen, you should use a `&nbsp;` to leave a Space that $$\textcolor{gold}{LATEX}$$ can't ignore.
 
-## 2.1. Usage
+## 1.1. Usage
 
 &nbsp; | Code | Result
 :---------| ----- | ----- |
@@ -141,7 +141,7 @@ Single Word, Multi Color | `$$\textcolor{aqua}{E}\textcolor{red}{X}\textcolor{ye
 Multi Word | `$$\textcolor{aqua}{Example \space With \space Space}$$` | $$\textcolor{aqua}{Example \space With \space Space}$$
 Multi Word, Multi Color | `$$\textcolor{aqua}{Example} \space \textcolor{red}{With} \space \textcolor{green}{Space}$$` | $$\textcolor{aqua}{Example} \space \textcolor{red}{With} \space \textcolor{green}{Space}$$
 
-## 2.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language
+## 1.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language
 
 Color | Color Code |
 :---------| ----- |
@@ -166,11 +166,11 @@ violet | $$\textcolor{violet}{Color Example}$$
 white | $$\textcolor{white}{Color Example}$$
 yellow | $$\textcolor{yellow}{Color Example}$$
 
-# 3. About the repository README file
+# 2. About the repository README file
 
 You can add a README file to your repository to tell other people why your project is useful, what they can do with your project, and how they can use it.
 
-## 3.1. About READMEs
+## 2.1. About READMEs
 
 You can add a README file to a repository to communicate important information about your project. A README, along with a repository license, citation file, contribution guidelines, and a code of conduct, communicates expectations for your project and helps you manage contributions.
 
@@ -192,11 +192,11 @@ When your README is viewed on GitHub, any content beyond 500 KiB will be truncat
 
 If you add a README file to the root of a public repository with the same name as your username, that README will automatically appear on your profile page. You can edit your profile README with GitHub Flavored Markdown to create a personalized section on your profile. For more information, see [Managing your profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
 
-## 3.2. Auto-generated table of contents for markdown files
+## 2.2. Auto-generated table of contents for markdown files
 
 For the rendered view of any Markdown file in a repository, including README files, GitHub will automatically generate a table of contents based on section headings. You can view the table of contents for a README file by clicking the "Outline" menu icon <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-list-unordered" aria-label="Table of Contents" role="img"><path d="M5.75 2.5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5ZM2 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm1-6a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM2 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg> in the top corner of the rendered page.
 
-## 3.3. Section links in markdown files and blob pages
+## 2.3. Section links in markdown files and blob pages
 
 You can link directly to any section that has a heading. To view the automatically generated anchor in a rendered file, hover over the section heading to expose the <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-link" aria-label="the link" role="img"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg> icon and click the icon to display the anchor in your browser.
 
@@ -204,7 +204,7 @@ You can link directly to any section that has a heading. To view the automatical
 
 For more detailed information about section links, see [Section links](#section-links).
 
-## 3.4. Relative links and image paths in markdown files
+## 2.4. Relative links and image paths in markdown files
 
 You can define relative links and image paths in your rendered files to help readers navigate to other files in your repository.
 
@@ -225,31 +225,31 @@ guidelines for this project](docs/CONTRIBUTING.md)
 
 Relative links are easier for users who clone your repository. Absolute links may not work in clones of your repository - we recommend using relative links to refer to other files within your repository.
 
-## 3.5. Wikis
+## 2.5. Wikis
 
 A README should only contain information necessary for developers to get started using and contributing to your project. Longer documentation is best suited for wikis. For more information, see [About wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
-## 3.6. Further reading
+## 2.6. Further reading
 
 * [Adding a file to a repository](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 * [5 tips for making your GitHub profile page accessible](https://github.blog/2023-10-26-5-tips-for-making-your-github-profile-page-accessible/) in the GitHub blog
 * [Facilitating quick creation and resumption of codespaces](https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/setting-up-your-repository/adding-a-codespaces-badge)
 
-# 4. Basic writing and formatting syntax in Github
+# 3. Basic writing and formatting syntax in Github
 
 > [!TIP]
 > This is imported from https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 Create sophisticated formatting for your prose and code on GitHub with simple syntax.
 
-## 4.1. Headings
+## 3.1. Headings
 
 To create a heading, add one to six <kbd>#</kbd> symbols before your heading text. The number of <kbd>#</kbd> you use will determine the hierarchy level and typeface size of the heading.
 
 ```markdown
-# 5. A first-level heading
-## 5.1. A second-level heading
-### 5.1.1. A third-level heading
+# 4. A first-level heading
+## 4.1. A second-level heading
+### 4.1.1. A third-level heading
 ```
 
 ![Screenshot of rendered GitHub Markdown showing sample h1, h2, and h3 headers, which descend in type size and visual weight to show hierarchy level.](https://docs.github.com/assets/cb-11407/mw-1440/images/help/writing/headings-rendered.webp)
@@ -258,7 +258,7 @@ When you use two or more headings, GitHub automatically generates a table of con
 
 ![Screenshot of a README file with the drop-down menu for the table of contents exposed. The table of contents icon is outlined in dark orange.](https://docs.github.com/assets/cb-69181/mw-1440/images/help/repository/headings-toc.webp)
 
-## 5.2. Styling text
+## 4.2. Styling text
 
 You can indicate emphasis with bold, italic, strikethrough, subscript, or superscript text in comment fields and `.md` files.
 
@@ -273,7 +273,7 @@ You can indicate emphasis with bold, italic, strikethrough, subscript, or supers
 | Superscript            | `<sup> </sup>`      | None                                                                                  | `This is a <sup>superscript</sup> text`  | This is a <sup>superscript</sup> text  |                                                   |
 | Underline              | `<ins> </ins>`      | None                                                                                  | `This is an <ins>underlined</ins> text`  | This is an <ins>underlined</ins> text  |                                                   |
 
-## 5.3. Quoting text
+## 4.3. Quoting text
 
 You can quote text with a <kbd>></kbd>.
 
@@ -290,7 +290,7 @@ Quoted text is indented with a vertical line on the left and displayed using gra
 > [!NOTE]
 > When viewing a conversation, you can automatically quote text in a comment by highlighting the text, then typing <kbd>R</kbd>. You can quote an entire comment by clicking <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-kebab-horizontal" aria-label="The horizontal kebab icon" role="img"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg>, then **Quote reply**. For more information about keyboard shortcuts, see [Keyboard shortcuts](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts).
 
-## 5.4. Quoting code
+## 4.4. Quoting code
 
 You can call out code or a command within a sentence with single backticks. The text within the backticks will not be formatted. You can also press the <kbd>Command</kbd>+<kbd>E</kbd> (Mac) or <kbd>Ctrl</kbd>+<kbd>E</kbd> (Windows/Linux) keyboard shortcut to insert the backticks for a code block within a line of Markdown.
 
@@ -317,7 +317,7 @@ For more information, see [Creating and highlighting code blocks](#creating-and-
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-## 5.5. Supported color models
+## 4.5. Supported color models
 
 In issues, pull requests, and discussions, you can call out colors within a sentence by using backticks. A supported color model within backticks will display a visualization of the color.
 
@@ -340,7 +340,7 @@ Here are the currently supported color models.
 > * A supported color model cannot have any leading or trailing spaces within the backticks.
 > * The visualization of the color is only supported in issues, pull requests, and discussions.
 
-## 5.6. Links
+## 4.6. Links
 
 You can create an inline link by wrapping link text in brackets `[ ]`, and then wrapping the URL in parentheses `( )`. You can also use the keyboard shortcut <kbd>Command</kbd>+<kbd>K</kbd> to create a link. When you have text selected, you can paste a URL from your clipboard to automatically create a link from the selection.
 
@@ -353,7 +353,7 @@ You can also create a Markdown hyperlink by highlighting the text and using the 
 > [!NOTE]
 > GitHub automatically creates links when valid URLs are written in a comment. For more information, see [Autolinked references and URLs](#autolinked-references-and-urls).
 
-## 5.7. Section links
+## 4.7. Section links
 
 You can link directly to any section that has a heading. To view the automatically generated anchor in a rendered file, hover over the section heading to expose the <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-link" aria-label="the link" role="img"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg> icon and click the icon to display the anchor in your browser.
 
@@ -372,22 +372,22 @@ For more detailed information on the requirements of URI fragments, see [RFC 398
 The code block below demonstrates the basic rules used to generate anchors from headings in rendered content.
 
 ```markdown
-# 6. Example headings
+# 5. Example headings
 
-## 6.1. Sample Section
+## 5.1. Sample Section
 
-## 6.2. This'll be a _Helpful_ Section About the Greek Letter Θ!
+## 5.2. This'll be a _Helpful_ Section About the Greek Letter Θ!
 A heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.
 
-## 6.3. This heading is not unique in the file
+## 5.3. This heading is not unique in the file
 
 TEXT 1
 
-## 6.4. This heading is not unique in the file
+## 5.4. This heading is not unique in the file
 
 TEXT 2
 
-# 7. Links to the example headings above
+# 6. Links to the example headings above
 
 Link to the sample section: [Link Text](#sample-section).
 
@@ -401,7 +401,7 @@ Link to the second non-unique section: [Link Text](#this-heading-is-not-unique-i
 > [!NOTE]
 > If you edit a heading, or if you change the order of headings with "identical" anchors, you will also need to update any links to those headings as the anchors will change.
 
-## 7.1. Relative links
+## 6.1. Relative links
 
 You can define relative links and image paths in your rendered files to help readers navigate to other files in your repository.
 
@@ -422,7 +422,7 @@ guidelines for this project](docs/CONTRIBUTING.md)
 
 Relative links are easier for users who clone your repository. Absolute links may not work in clones of your repository - we recommend using relative links to refer to other files within your repository.
 
-## 7.2. Custom anchors
+## 6.2. Custom anchors
 
 You can use standard HTML anchor tags (`<a name="unique-anchor-name"></a>`) to create navigation anchor points for any location in the document. To avoid ambiguous references, use a unique naming scheme for anchor tags, such as adding a prefix to the `name` attribute value.
 
@@ -434,7 +434,7 @@ You can link to a custom anchor using the value of the `name` attribute you gave
 For example:
 
 ```markdown
-# 8. Section Heading
+# 7. Section Heading
 
 Some body text of this section.
 
@@ -449,7 +449,7 @@ Some text I want to provide a direct link to, but which doesn't have its own hea
 > [!TIP]
 > Custom anchors are not considered by the automatic naming and numbering behavior of automatic heading links.
 
-## 8.1. Line breaks
+## 7.1. Line breaks
 
 If you're writing in issues, pull requests, or discussions in a repository, GitHub will render a line break automatically:
 
@@ -488,7 +488,7 @@ This example
 Will have a blank line separating both lines
 ```
 
-## 8.2. Images
+## 7.2. Images
 
 You can display an image by adding <kbd>!</kbd> and wrapping the alt text in `[ ]`. Alt text is a short text equivalent of the information in the image. Then, wrap the link for the image in parentheses `()`.
 
@@ -516,11 +516,11 @@ Here are some examples for using relative links to display an image.
 
 For more information, see [Relative Links](#relative-links).
 
-### 8.2.1. The Picture element
+### 7.2.1. The Picture element
 
 The `<picture>` HTML element is supported.
 
-## 8.3. Lists
+## 7.3. Lists
 
 You can make an unordered list by preceding one or more lines of text with <kbd>-</kbd>, <kbd>\*</kbd>, or <kbd>+</kbd>.
 
@@ -542,7 +542,7 @@ To order your list, precede each line with a number.
 
 ![Screenshot of rendered GitHub Markdown showing a numbered list of the names of the fourth, fifth, and sixth American presidents.](https://docs.github.com/assets/cb-8162/mw-1440/images/help/writing/ordered-list-rendered.webp)
 
-### 8.3.1. Nested Lists
+### 7.3.1. Nested Lists
 
 You can create a nested list by indenting one or more list items below another item.
 
@@ -584,7 +584,7 @@ You can create multiple levels of nested lists using the same method. For exampl
 
 For more examples, see the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/#example-265).
 
-## 8.4. Task lists
+## 7.4. Task lists
 
 To create a task list, preface list items with a hyphen and space followed by `[ ]`. To mark a task as complete, use `[x]`.
 
@@ -602,7 +602,7 @@ If a task list item description begins with a parenthesis, you'll need to escape
 
 For more information, see [About tasklists](#about-tasklists-1).
 
-## 8.5. Mentioning people and teams
+## 7.5. Mentioning people and teams
 
 You can mention a person or [team](https://docs.github.com/en/organizations/organizing-members-into-teams) on GitHub by typing <kbd>@</kbd> plus their username or team name. This will trigger a notification and bring their attention to the conversation. People will also receive a notification if you edit a comment to mention their username or team name. For more information about notifications, see [About notifications](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/about-notifications).
 
@@ -619,21 +619,21 @@ Typing an <kbd>@</kbd> symbol will bring up a list of people or teams on a proje
 
 The autocomplete results are restricted to repository collaborators and any other participants on the thread.
 
-## 8.6. Referencing issues and pull requests
+## 7.6. Referencing issues and pull requests
 
 You can bring up a list of suggested issues and pull requests within the repository by typing <kbd>#</kbd>. Type the issue or pull request number or title to filter the list, and then press either tab or enter to complete the highlighted result.
 
 For more information, see [Autolinked references and URLs](#autolinked-references-and-urls).
 
-## 8.7. Referencing external resources
+## 7.7. Referencing external resources
 
 If custom autolink references are configured for a repository, then references to external resources, like a JIRA issue or Zendesk ticket, convert into shortened links. To know which autolinks are available in your repository, contact someone with admin permissions to the repository. For more information, see [Configuring autolinks to reference external resources](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources).
 
-## 8.8. Uploading assets
+## 7.8. Uploading assets
 
 You can upload assets like images by dragging and dropping, selecting from a file browser, or pasting. You can upload assets to issues, pull requests, comments, and `.md` files in your repository.
 
-## 8.9. Using emojis
+## 7.9. Using emojis
 
 You can add emoji to your writing by typing `:EMOJICODE:`, a colon followed by the name of the emoji.
 
@@ -645,11 +645,11 @@ Typing <kbd>:</kbd> will bring up a list of suggested emoji. The list will filte
 
 For a full list of available emoji and codes, see [the Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/github-actions-auto-update/README.md).
 
-## 8.10. Paragraphs
+## 7.10. Paragraphs
 
 You can create a new paragraph by leaving a blank line between lines of text.
 
-## 8.11. Footnotes
+## 7.11. Footnotes
 
 You can add footnotes to your content by using this bracket syntax:
 
@@ -670,7 +670,7 @@ The footnote will render like this:
 > [!NOTE]
 > The position of a footnote in your Markdown does not influence where the footnote will be rendered. You can write a footnote right after your reference to the footnote, and the footnote will still render at the bottom of the Markdown. Footnotes are not supported in wikis.
 
-## 8.12. Alerts
+## 7.12. Alerts
 
 **Alerts**, also sometimes known as **callouts** or **admonitions**, are a Markdown extension based on the blockquote syntax that you can use to emphasize critical information. On GitHub, they are displayed with distinctive colors and icons to indicate the significance of the content.
 
@@ -699,7 +699,7 @@ Here are the rendered alerts:
 
 ![Screenshot of rendered Markdown alerts showing how Note, Tip, Important, Warning, and Caution render with different colored text and icons.](https://docs.github.com/assets/cb-24696/mw-1440/images/help/writing/alerts-rendered.webp)
 
-## 8.13. Hiding content with comments
+## 7.13. Hiding content with comments
 
 You can tell GitHub to hide content from the rendered Markdown by placing the content in an HTML comment.
 
@@ -707,7 +707,7 @@ You can tell GitHub to hide content from the rendered Markdown by placing the co
 <!-- This content will not appear in the rendered Markdown -->
 ```
 
-## 8.14. Ignoring Markdown formatting
+## 7.14. Ignoring Markdown formatting
 
 You can tell GitHub to ignore (or escape) Markdown formatting by using <kbd>\\</kbd> before the Markdown character.
 
@@ -720,7 +720,7 @@ For more information on backslashes, see Daring Fireball's [Markdown Syntax](htt
 > [!NOTE]
 > The Markdown formatting will not be ignored in the title of an issue or a pull request.
 
-## 8.15. Disabling Markdown rendering
+## 7.15. Disabling Markdown rendering
 
 When viewing a Markdown file, you can click **Code** at the top of the file to disable Markdown rendering and view the file's source instead.
 
@@ -728,25 +728,25 @@ When viewing a Markdown file, you can click **Code** at the top of the file to d
 
 Disabling Markdown rendering enables you to use source view features, such as line linking, which is not possible when viewing rendered Markdown files.
 
-## 8.16. Further reading
+## 7.16. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
 * [Working with advanced formatting](#working-with-advanced-formatting-in-github)
 * [Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 
-# 9. Working with advanced formatting in Github
+# 8. Working with advanced formatting in Github
 
 > [!TIP]
 > This is imported from https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
 
 Formatting like tables, syntax highlighting, and automatic linking allows you to arrange complex information clearly in your pull requests, issues, and comments.
 
-## 9.1. Organizing information with tables
+## 8.1. Organizing information with tables
 
 You can build tables to organize information in comments, issues, pull requests, and wikis.
 
-### 9.1.1. Creating a table
+### 8.1.1. Creating a table
 
 You can create tables with pipes `|` and hyphens `-`. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.
 
@@ -775,7 +775,7 @@ Cells can vary in width and do not need to be perfectly aligned within columns. 
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-### 9.1.2. Formatting content within your table
+### 8.1.2. Formatting content within your table
 
 You can use [formatting](#basic-writing-and-formatting-syntax-in-github) such as links, inline code blocks, and text styling within your table:
 
@@ -810,16 +810,16 @@ To include a pipe `|` as content within your cell, use a `\` before the pipe:
 
 ![Screenshot of a Markdown table as rendered on GitHub showing how pipes, which normally close cells, are shown when prefaced by a backslash.](https://docs.github.com/assets/cb-9735/mw-1440/images/help/writing/table-escaped-character-rendered.webp)
 
-### 9.1.3. Further reading
+### 8.1.3. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
 
-## 9.2. Organizing information with collapsed sections
+## 8.2. Organizing information with collapsed sections
 
 You can streamline your Markdown by creating a collapsed section with the `<details>` tag.
 
-### 9.2.1. Creating a collapsed section
+### 8.2.1. Creating a collapsed section
 
 You can temporarily obscure sections of your Markdown by creating a collapsed section that the reader can choose to expand. For example, when you want to include technical details in an issue comment that may not be relevant or interesting to every reader, you can put those details in a collapsed section.
 
@@ -832,7 +832,7 @@ Within the `<details>` block, use the `<summary>` tag to let readers know what i
 
 <summary>Tips for collapsed sections</summary>
 
-## 9.3. You can add a header
+## 8.3. You can add a header
 
 You can add text within a collapsed section.
 
@@ -859,16 +859,16 @@ Optionally, to make the section display as open by default, add the `open` attri
 <details open>
 ```
 
-### 9.3.1. Further reading
+### 8.3.1. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
 
-## 9.4. Creating and highlighting code blocks
+## 8.4. Creating and highlighting code blocks
 
 Share samples of code with fenced code blocks and enabling syntax highlighting.
 
-### 9.4.1. Fenced code blocks
+### 8.4.1. Fenced code blocks
 
 You can create fenced code blocks by placing triple backticks <code>\`\`\`</code> before and after the code block. We recommend placing a blank line before and after code blocks to make the raw formatting easier to read.
 
@@ -899,7 +899,7 @@ Look! You can see my backticks.
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-### 9.4.2. Syntax highlighting
+### 8.4.2. Syntax highlighting
 
 <!-- If you make changes to this feature, check whether any of the changes affect languages listed in /get-started/learning-about-github/github-language-support. If so, please update the language support article accordingly. -->
 
@@ -926,24 +926,24 @@ This will display the code block with syntax highlighting:
 
 We use [Linguist](https://github.com/github-linguist/linguist) to perform language detection and to select [third-party grammars](https://github.com/github-linguist/linguist/blob/main/vendor/README.md) for syntax highlighting. You can find out which keywords are valid in [the languages YAML file](https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml).
 
-### 9.4.3. Creating diagrams
+### 8.4.3. Creating diagrams
 
 You can also use code blocks to create diagrams in Markdown. GitHub supports Mermaid, GeoJSON, TopoJSON, and ASCII STL syntax. For more information, see [Creating diagrams](#creating-diagrams-1).
 
-### 9.4.4. Further reading
+### 8.4.4. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
 
-## 9.5. Creating diagrams
+## 8.5. Creating diagrams
 
 Create diagrams to convey information through charts and graphs
 
-### 9.5.1. About creating diagrams
+### 8.5.1. About creating diagrams
 
 You can create diagrams in Markdown using four different syntaxes: mermaid, geoJSON, topoJSON, and ASCII STL. Diagram rendering is available in GitHub Issues, GitHub Discussions, pull requests, wikis, and Markdown files.
 
-### 9.5.2. Creating Mermaid diagrams
+### 8.5.2. Creating Mermaid diagrams
 
 Mermaid is a Markdown-inspired tool that renders text into diagrams. For example, Mermaid can render flow charts, sequence diagrams, pie charts and more. For more information, see the [Mermaid documentation](https://mermaid-js.github.io/mermaid/#/).
 
@@ -968,7 +968,7 @@ graph TD;
 > [!NOTE]
 > You may observe errors if you run a third-party Mermaid plugin when using Mermaid syntax on GitHub.
 
-#### 9.5.2.1. Checking your version of Mermaid
+#### 8.5.2.1. Checking your version of Mermaid
 
 To ensure GitHub supports your Mermaid syntax, check the Mermaid version currently in use.
 
@@ -978,11 +978,11 @@ To ensure GitHub supports your Mermaid syntax, check the Mermaid version current
 ```
 ````
 
-### 9.5.3. Creating GeoJSON and TopoJSON maps
+### 8.5.3. Creating GeoJSON and TopoJSON maps
 
 You can use GeoJSON or TopoJSON syntax to create interactive maps. To create a map, add GeoJSON or TopoJSON inside a fenced code block with the `geojson` or `topojson` syntax identifier. For more information, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
 
-#### 9.5.3.1. Using GeoJSON
+#### 8.5.3.1. Using GeoJSON
 
 For example, you can create a map by specifying coordinates.
 
@@ -1017,7 +1017,7 @@ For example, you can create a map by specifying coordinates.
 
 ![Screenshot of a rendered GeoJSON map of the southeastern United States with a purple rectangular overlay over parts of Alabama and Mississippi.](https://docs.github.com/assets/cb-304239/mw-1440/images/help/writing/fenced-geojson-rendered-map.webp)
 
-#### 9.5.3.2. Using TopoJSON
+#### 8.5.3.2. Using TopoJSON
 
 For example, you can create a TopoJSON map by specifying coordinates and shapes.
 
@@ -1062,7 +1062,7 @@ For example, you can create a TopoJSON map by specifying coordinates and shapes.
 
 For more information on working with `.geojson` and `.topojson` files, see [Working with non-code files](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#mapping-geojson-files-on-github).
 
-### 9.5.4. Creating STL 3D models
+### 8.5.4. Creating STL 3D models
 
 You can use ASCII STL syntax directly in markdown to create interactive 3D models. To display a model, add ASCII STL syntax inside a fenced code block with the `stl` syntax identifier. For more information, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
 
@@ -1107,11 +1107,11 @@ endsolid
 
 For more information on working with `.stl` files, see [Working with non-code files](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer).
 
-## 9.6. Writing mathematical expressions
+## 8.6. Writing mathematical expressions
 
 Use Markdown to display mathematical expressions on GitHub.
 
-### 9.6.1. About writing mathematical expressions
+### 8.6.1. About writing mathematical expressions
 
 To enable clear communication of mathematical expressions, GitHub supports LaTeX formatted math within Markdown. For more information, see [LaTeX/Mathematics](http://en.wikibooks.org/wiki/LaTeX/Mathematics) in Wikibooks.
 
@@ -1119,7 +1119,7 @@ GitHub's math rendering capability uses MathJax; an open source, JavaScript-base
 
 Mathematical expressions rendering is available in GitHub Issues, GitHub Discussions, pull requests, wikis, and Markdown files.
 
-### 9.6.2. Writing inline expressions
+### 8.6.2. Writing inline expressions
 
 There are two options for delimiting a math expression inline with your text. You can either surround the expression with dollar symbols (`$`), or start the expression with <code>$\`</code> and end it with <code>\`$</code>. The latter syntax is useful when the expression you are writing contains characters that overlap with markdown syntax. For more information, see [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github).
 
@@ -1135,7 +1135,7 @@ This sentence uses $\` and \`$ delimiters to show math inline: $`\sqrt{3x-1}+(1+
 
 ![Screenshot of rendered Markdown showing an inline mathematical expression with backtick syntax: the square root of 3x minus 1 plus (1 plus x) squared.](https://docs.github.com/assets/cb-10142/mw-1440/images/help/writing/inline-backtick-math-markdown-rendering.webp)
 
-### 9.6.3. Writing expressions as blocks
+### 8.6.3. Writing expressions as blocks
 
 To add a math expression as a block, start a new line and delimit the expression with two dollar symbols `$$`.
 
@@ -1158,7 +1158,7 @@ Alternatively, you can use the <code>\`\`\`math</code> code block syntax to disp
 ```
 ````
 
-### 9.6.4. Writing dollar signs in line with and within mathematical expressions
+### 8.6.4. Writing dollar signs in line with and within mathematical expressions
 
 To display a dollar sign as a character in the same line as a mathematical expression, you need to escape the non-delimiter `$` to ensure the line renders correctly.
 
@@ -1178,17 +1178,17 @@ To display a dollar sign as a character in the same line as a mathematical expre
 
   ![Screenshot of rendered Markdown showing how span tags around a dollar sign display the sign as inline text not as part of a mathematical equation.](https://docs.github.com/assets/cb-22382/mw-1440/images/help/writing/dollar-sign-inline-math-expression.webp)
 
-### 9.6.5. Further reading
+### 8.6.5. Further reading
 
 * [The MathJax website](http://mathjax.org)
 * [Getting started with writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 
-## 9.7. Autolinked references and URLs
+## 8.7. Autolinked references and URLs
 
 References to URLs, issues, pull requests, and commits are automatically shortened and converted into links.
 
-### 9.7.1. URLs
+### 8.7.1. URLs
 
 GitHub automatically creates links from standard URLs.
 
@@ -1198,7 +1198,7 @@ GitHub automatically creates links from standard URLs.
 
 For more information on creating links, see [Basic writing and formatting syntax](#links).
 
-### 9.7.2. Issues and pull requests
+### 8.7.2. Issues and pull requests
 
 Within conversations on GitHub, references to issues and pull requests are automatically converted to shortened links.
 
@@ -1215,7 +1215,7 @@ Within conversations on GitHub, references to issues and pull requests are autom
 
 If you reference an issue, pull request, or discussion in a list, the reference will unfurl to show the title and state instead. For more information about task lists, see [About tasklists](#about-tasklists-1).
 
-### 9.7.3. Labels
+### 8.7.3. Labels
 
 When referencing the URL of a label in Markdown, the label is automatically rendered. Only labels of the same repository are rendered, URLs pointing to a label from a different repository are rendered as any [URL](#urls).
 
@@ -1228,7 +1228,7 @@ https://github.com/github/docs/labels/enhancement
 > [!NOTE]
 > If the label name contains a period (`.`), the label will not automatically render from the label URL.
 
-### 9.7.4. Commit SHAs
+### 8.7.4. Commit SHAs
 
 References to a commit's SHA hash are automatically converted into shortened links to the commit on GitHub.
 
@@ -1239,15 +1239,15 @@ References to a commit's SHA hash are automatically converted into shortened lin
 | User\@SHA                 | jlord\@a5c3785ed8d6a35868bc169f07e40e889087fd2e                                                                                                                                | [jlord@a5c3785](https://github.com/jlord/sheetsee.js/commit/a5c3785ed8d6a35868bc169f07e40e889087fd2e)               |
 | `Username/Repository@SHA` | `jlord/sheetsee.js@a5c3785ed8d6a35868bc169f07e40e889087fd2e`                                                                                                                   | [`jlord/sheetsee.js@a5c3785`](https://github.com/jlord/sheetsee.js/commit/a5c3785ed8d6a35868bc169f07e40e889087fd2e) |
 
-#### 9.7.4.1. Troubleshooting referencing commit SHAs
+#### 8.7.4.1. Troubleshooting referencing commit SHAs
 
 When referencing a commit from a private repository inside of a commit message, the commit SHA will only be shortlinked if at least one of the authors or committers of the commit have at least read access to the referenced commit.
 
-### 9.7.5. Custom autolinks to external resources
+### 8.7.5. Custom autolinks to external resources
 
 If custom autolink references are configured for a repository, then references to external resources, like a JIRA issue or Zendesk ticket, convert into shortened links. To know which autolinks are available in your repository, contact someone with admin permissions to the repository. For more information, see [Configuring autolinks to reference external resources](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources).
 
-### 9.7.6. Avoiding backlinks to linked references
+### 8.7.6. Avoiding backlinks to linked references
 
 By default, references generate a backlink. For example, manually linking to an issue in a pull request will automatically generate another link from the issue *back* to the pull request.
 To avoid this behavior, you can use `redirect.github.com` instead of `github.com` when constructing the URL in your reference. If you do use a `redirect.github.com` URL in your reference link, no pop-up window will appear when hovering over it.
@@ -1255,11 +1255,11 @@ To avoid this behavior, you can use `redirect.github.com` instead of `github.com
 > [!NOTE]
 > This method is not supported in GitHub Enterprise Cloud with Data Residency (`ghe.com`).
 
-### 9.7.7. Further reading
+### 8.7.7. Further reading
 
 * [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
 
-## 9.8. Attaching files
+## 8.8. Attaching files
 
 You can convey information by attaching a variety of file types to your issues and pull requests.
 
@@ -1290,11 +1290,11 @@ The maximum file size is:
 > [!NOTE]
 > To upload videos greater than 10MB to a repository owned by a user or organization on a paid GitHub plan, you must either be an organization member or outside collaborator, or be on a paid plan.
 
-### 9.8.1. Supported file types
+### 8.8.1. Supported file types
 
 The following image and media file types are supported in all contexts.
 
-#### 9.8.1.1. Image and media files
+#### 8.8.1.1. Image and media files
 
 * PNG (`.png`)
 * GIF (`.gif`)
@@ -1305,23 +1305,23 @@ The following image and media file types are supported in all contexts.
   > [!NOTE]
   > Video codec compatibility is browser specific, and it's possible that a video you upload to one browser is not viewable on another browser. At the moment we recommend using H.264 for greatest compatibility.
 
-### 9.8.2. Additional file types
+### 8.8.2. Additional file types
 
 The following file types are supported for uploads in issue comments, pull request comments, and discussion comments within repositories. This list of file types is also supported in organization discussions.
 
-#### 9.8.2.1. Documents
+#### 8.8.2.1. Documents
 
 * PDFs (`.pdf`)
 * Microsoft Office documents (`.docx`, `.pptx`, `.xlsx`, `.xls`` ,.xlsm`)
 * OpenDocument formats (`.odt`, `.fodt`, `.ods`, `.fods`, `.odp`, `.fodp`, `.odg`, `.fodg`, `.odf`)
 * Rich text and word processing files (`.rtf`, `.doc`)
 
-#### 9.8.2.2. Text and data files
+#### 8.8.2.2. Text and data files
 
 * Plain text and markup (`.txt`, `.md`, `.copilotmd`)
 * Data and tabular files (`.csv`, `.tsv`, `.log`, `.json`, `.jsonc`)
 
-#### 9.8.2.3. Development and code files
+#### 8.8.2.3. Development and code files
 
 * C files (`.c`)
 * C# files (`.cs`)
@@ -1347,27 +1347,27 @@ The following file types are supported for uploads in issue comments, pull reque
 > [!NOTE]
 > If you use Linux and try to upload a `.patch` file, you will receive an error message. This is a known issue.
 
-#### 9.8.2.4. Archive and compressed files
+#### 8.8.2.4. Archive and compressed files
 
 * Archives and packages (`.zip`, `.gz`, `.tgz`)
 
-#### 9.8.2.5. Communication and logs
+#### 8.8.2.5. Communication and logs
 
 * Text and email files (`.debug`, `.msg`, `.eml`)
 
-#### 9.8.2.6. Images
+#### 8.8.2.6. Images
 
 * Bitmap and TIFF images (`.bmp`, `.tif`, `.tiff`)
 
-#### 9.8.2.7. Audio
+#### 8.8.2.7. Audio
 
 * Audio files (`.mp3`, `.wav`)
 
-## 9.9. About tasklists
+## 8.9. About tasklists
 
 You can use tasklists to break the work for an issue or pull request into smaller tasks, then track the full set of work to completion.
 
-### 9.9.1. About tasklists
+### 8.9.1. About tasklists
 
 > [!IMPORTANT]
 > Tasklist blocks are retired. You can read more about this on the [GitHub Blog](https://github.blog/changelog/2025-02-18-github-issues-projects-february-18th-update/).
@@ -1378,7 +1378,7 @@ A tasklist is a set of tasks that each render on a separate line with a clickabl
 
 You can use Markdown to create a tasklist in any comment on GitHub. If you reference an issue, pull request, or discussion in a tasklist, the reference will unfurl to show the title and state.
 
-### 9.9.2. About issue tasklists
+### 8.9.2. About issue tasklists
 
 If you add a tasklist to the body of an issue, the list has added functionality.
 
@@ -1389,7 +1389,7 @@ If you add a tasklist to the body of an issue, the list has added functionality.
 
 ![Screenshot of an issue showing a tasklist under the header "Features." Three list items link to other issues.](https://docs.github.com/assets/cb-127397/mw-1440/images/help/writing/task-list-rendered.webp)
 
-### 9.9.3. Creating tasklists
+### 8.9.3. Creating tasklists
 
 To create a task list, preface list items with a hyphen and space followed by `[ ]`. To mark a task as complete, use `[x]`.
 
@@ -1404,7 +1404,7 @@ To create a task list, preface list items with a hyphen and space followed by `[
 > [!NOTE]
 > You cannot create tasklist items within closed issues or issues with linked pull requests.
 
-### 9.9.4. Reordering tasks
+### 8.9.4. Reordering tasks
 
 You can reorder the items in a tasklist. First, click or hover to the left of a task's checkbox until a grid of six dots appears. Then, drag and drop the grid to move the task to a new location.
 
@@ -1412,23 +1412,23 @@ You can reorder tasks across different lists in the same comment, but you cannot
 
 ![Screenshot of a GitHub issue showing two tasks in a tasklist. A grid of six dots to the left of the second task is outlined in dark orange.](https://docs.github.com/assets/cb-26408/mw-1440/images/help/writing/task-list-reorder.webp)
 
-### 9.9.5. Converting tasks into issues
+### 8.9.5. Converting tasks into issues
 
 You can also convert tasks into issues. First, hover over one of the items in your tasklist and then click <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-issue-opened" aria-label="Convert to issue" role="img"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg>.
 
 ![Screenshot of an issue showing two tasks. The "Convert to issue" icon is highlighted with an orange outline.](https://docs.github.com/assets/cb-26453/mw-1440/images/help/writing/convert-task-lists-into-issues.webp)
 
-### 9.9.6. Navigating tracked issues
+### 8.9.6. Navigating tracked issues
 
 Any issues that are referenced in a tasklist specify that they are tracked by the issue that contains the tasklist. To navigate to the tracking issue from the tracked issue, click on the tracking issue number in the **Tracked by** section next to the issue status.
 
 ![Screenshot of issue 3 showing the issue status of "Open" and the text "Tracked by issue #2", which is outlined in orange.](https://docs.github.com/assets/cb-111881/mw-1440/images/help/writing/task-list-tracked.webp)
 
-## 9.10. Creating a permanent link to a code snippet
+## 8.10. Creating a permanent link to a code snippet
 
 You can create a permanent link to a specific line or range of lines of code in a specific version of a file or pull request.
 
-### 9.10.1. Linking to code
+### 8.10.1. Linking to code
 
 This type of permanent link will render as a code snippet only in the repository it originated in. In other repositories, the permalink code snippet will render as a URL. This does not work in Markdown files, only in comments.
 
@@ -1451,22 +1451,22 @@ This type of permanent link will render as a code snippet only in the repository
 5. Navigate to the conversation where you want to link to the code snippet.
 6. Paste your permalink into a comment, and click **Comment**.
 
-### 9.10.2. Linking to Markdown
+### 8.10.2. Linking to Markdown
 
 You can link to specific lines in Markdown files by loading the Markdown file without Markdown rendering. To load a Markdown file without rendering, you can use the `?plain=1` parameter at the end of the URL for the file. For example, `github.com/<organization>/<repository>/blob/<commit_SHA>/README.md?plain=1`.
 
 You can link to a specific line in the Markdown file the same way you can in code. Append `#L` with the line number or numbers at the end of the URL. For example, `github.com/<organization>/<repository>/blob/<commit_SHA>/README.md?plain=1#L14` will highlight line 14 in the plain README.md file.
 
-### 9.10.3. Further reading
+### 8.10.3. Further reading
 
 * [Creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 * [Reviewing changes in pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests)
 
-## 9.11. Using keywords in issues and pull requests
+## 8.11. Using keywords in issues and pull requests
 
 Use keywords to link an issue and pull request or to mark an issue or pull request as a duplicate.
 
-### 9.11.1. Linking a pull request to an issue
+### 8.11.1. Linking a pull request to an issue
 
 To link a pull request to an issue to show that a fix is in progress and to automatically close the issue when someone merges the pull request, type one of the following keywords followed by a reference to the issue. For example, `Closes #10` or `Fixes octo-org/octo-repo#100`.
 
@@ -1486,6 +1486,6 @@ To link a pull request to an issue to show that a fix is in progress and to auto
 
 For more information, see [Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue.
 
-### 9.11.2. Marking an issue or pull request as a duplicate
+### 8.11.2. Marking an issue or pull request as a duplicate
 
 To mark an issue or pull request as a duplicate, type "Duplicate of" followed by the issue or pull request number it duplicates in the body of a new comment. For more information, see [Marking issues or pull requests as a duplicate](https://docs.github.com/en/issues/tracking-your-work-with-issues/marking-issues-or-pull-requests-as-a-duplicate).

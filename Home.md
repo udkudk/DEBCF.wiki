@@ -6,17 +6,17 @@
 >This Documentation is for $$\textcolor{aqua}{Stellaris}$$ game, $$\textcolor{gold}{DEBCF: \space Dynamic \space Event \space Booting \space \\& \space Configuration \space Framework}$$ mod.
 <!--Horizontal Line-->
 ---
-# 1. Table of Contents
+# Table of Contents
 
 <!-- toc -->
 
   * [](#)
-- [2. Welcome to the DEBCF wiki!](#2-welcome-to-the-debcf-wiki)
+- [1. Welcome to the DEBCF wiki!](#1-welcome-to-the-debcf-wiki)
 
 <!-- tocstop -->
 
 <!--Horizontal Line-->
 ---
 
-# 2. Welcome to the DEBCF wiki!
+# 1. Welcome to the DEBCF wiki!
 
