@@ -1,3 +1,6 @@
+<!-- toc -->
+<!-- tocstop -->
+
 # Text Color Changing in Github
 
 > [!TIP]
