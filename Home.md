@@ -1,1 +1,5 @@
-Welcome to the DEBCF wiki! 
+<!-- toc -->
+<!-- tocstop -->
+
+# Welcome to the DEBCF wiki! 
+
