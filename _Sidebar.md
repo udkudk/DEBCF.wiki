@@ -10,7 +10,7 @@
 * [[G. Generic Paradox Modding Documentation|G.-Generic-Paradox-Modding-Documentation]]
 * [[H. Generic Paradox Tools|H.-Generic-Paradox-Tools]]
 * [[I. Generic Modding Documentation|I.-Generic-Modding-Documentation]]
-* [[J. Generic Tools|J.-Generic-Tools]]
+* [[J. Generic Tools for Modding & Gameplay|J.-Generic-Tools-for-Modding-&-Gameplay]]
 * [[K. Git & Github Repository Documentation|K.-Git-&-Github-Repository-Documentation]]
 * [[L. Github Documentation|L.-Github-Documentation]]
 * [[M. Github Markdown Documentation|M.-Github-Markdown-Documentation]]
