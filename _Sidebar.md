@@ -2,5 +2,5 @@
 * [[Home]]
 
 * [[A. How to Use this Framework Mod|A.-How-to-Use-this-Framework-Mod]]
-* [[B‐ Framework Wiki|B‐-Framework-Wiki]]
+* [[B. Framework Documentation|B.-Framework-Documentation]]
 * [[zz‐ Markdown Wiki|zz‐-Markdown-Wiki]]
