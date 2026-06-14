@@ -12,7 +12,7 @@
 
 # 1. The Name Scheme for Objects and Files in DEBCF
 
-The DEBCF uses same File Name scheme everywhere.
+The DEBCF uses the same File Name scheme everywhere.
 
 It however has 2 different Object Name schemes:
 * a very easy to understand Name Scheme that's designed for use by other Mods that uses this Framework's features
