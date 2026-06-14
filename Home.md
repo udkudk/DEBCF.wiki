@@ -3,7 +3,8 @@
 <!-- toc -->
 
 - [1. Welcome to the DEBCF](#1-welcome-to-the-debcf)
-- [2. Credits](#2-credits)
+- [2. Wiki Sections](#2-wiki-sections)
+- [3. Credits](#3-credits)
 
 <!-- tocstop -->
 
@@ -12,8 +13,8 @@
 
 # 1. Welcome to the DEBCF
 
-# Wiki Sections
+# 2. Wiki Sections
 
-# 2. Credits
+# 3. Credits
 
 
