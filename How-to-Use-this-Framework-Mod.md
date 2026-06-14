@@ -2,6 +2,8 @@
 
 <!-- toc -->
 
+- [1. How to Use this Framework Mod](#1-how-to-use-this-framework-mod)
+
 <!-- tocstop -->
 
 > [!NOTE]
@@ -13,4 +15,4 @@
 <!--Horizontal Line-->
 ---
 
-# How to Use this Framework Mod
+# 1. How to Use this Framework Mod
