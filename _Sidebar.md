@@ -7,4 +7,4 @@
 * [[D. Framework Object & File Database|D.-Framework-Object-&-File-Database]]
 * [[E. Stellaris Modding Documents|E.-Stellaris-Modding-Documents]]
 * [[F. Stellaris Tools|F.-Stellaris-Tools]]
-* [[Z. Markdown Wiki|Z.-Markdown-Wiki]]
+* [[V. Github Markdown Documentation|V.-Github-Markdown-Documentation]]
