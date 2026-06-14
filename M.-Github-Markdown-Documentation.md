@@ -107,7 +107,8 @@
 <!--Horizontal Line-->
 ---
 
-[Section 1](#1-text-color-changing-in-github) is created by me with some help from the internet. Rest of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
+> [!NOTE]
+> [Section 1](#1-text-color-changing-in-github) is created by me with some help from the internet. Rest of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
 
 <!--Horizontal Line-->
 ---
