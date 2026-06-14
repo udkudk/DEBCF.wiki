@@ -1,12 +1,16 @@
 # Table of Contents
 
 <!-- toc -->
+
+- [1. The Name Conventions for Objects and Files](#1-the-name-conventions-for-objects-and-files)
+- [2. TODO](#2-todo)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
 ---
 
-# The Name Conventions for Objects and Files
+# 1. The Name Conventions for Objects and Files
 
 The DEBCF uses same File Name scheme everywhere.
 
@@ -18,4 +22,4 @@ The DEBCF uses a mix of Scripted Effects/Triggers -that uses the 1st Naming Sche
 
 For more details, please read the [D. Framework Object & File Database](https://github.com/udkudk/DEBCF/wiki/D.-Framework-Object-&-File-Database) wiki page.
 
-# TODO
+# 2. TODO
