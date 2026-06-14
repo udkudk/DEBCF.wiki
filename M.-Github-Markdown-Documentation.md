@@ -2,6 +2,7 @@
 
 <!-- toc -->
 
+  * [](#-1)
 - [1. Text Color Changing in Github](#1-text-color-changing-in-github)
   * [1.1. Usage](#11-usage)
   * [1.2. Color Codes for LATEX programming language](#12-color-codes-for-textcolorgoldlatex-programming-language)
