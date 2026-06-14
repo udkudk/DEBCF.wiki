@@ -8,4 +8,5 @@
 * [[E. Stellaris Modding Documentation|E.-Stellaris-Modding-Documentation]]
 * [[F. Stellaris Tools|F.-Stellaris-Tools]]
 * [[G. Generic Paradox Modding Documentation|G.-Generic-Paradox-Modding-Documentation]]
+* [[H. Generic Paradox Tools|H.-Generic-Paradox-Tools]]
 * [[V. Github Markdown Documentation|V.-Github-Markdown-Documentation]]
