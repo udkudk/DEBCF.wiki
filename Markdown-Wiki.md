@@ -202,7 +202,7 @@ You can link directly to any section that has a heading. To view the automatical
 
 ![Screenshot of a README for a repository. To the left of a section heading, a link icon is outlined in dark orange.](https://docs.github.com/assets/cb-55933/mw-1440/images/help/repository/readme-links.webp)
 
-For more detailed information about section links, see [Section links](#section-links).
+For more detailed information about section links, see [Section links](#47-section-links).
 
 ## 2.4. Relative links and image paths in markdown files
 
@@ -313,7 +313,7 @@ git commit
 
 ![Screenshot of rendered GitHub Markdown showing a simple code block without syntax highlighting.](https://docs.github.com/assets/cb-34231/mw-1440/images/help/writing/code-block-rendered.webp)
 
-For more information, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
+For more information, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
@@ -351,7 +351,7 @@ You can also create a Markdown hyperlink by highlighting the text and using the 
 ![Screenshot of rendered GitHub Markdown showing how text within brackets, "GitHub Pages," appears as a blue hyperlink.](https://docs.github.com/assets/cb-8312/mw-1440/images/help/writing/link-rendered.webp)
 
 > [!NOTE]
-> GitHub automatically creates links when valid URLs are written in a comment. For more information, see [Autolinked references and URLs](#autolinked-references-and-urls).
+> GitHub automatically creates links when valid URLs are written in a comment. For more information, see [Autolinked references and URLs](#87-autolinked-references-and-urls).
 
 ## 4.7. Section links
 
@@ -389,11 +389,11 @@ TEXT 2
 
 # 6. Links to the example headings above
 
-Link to the sample section: [Link Text](#sample-section).
+Link to the sample section: [Link Text](#51-sample-section).
 
 Link to the helpful section: [Link Text](#thisll-be-a-helpful-section-about-the-greek-letter-Θ).
 
-Link to the first non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file).
+Link to the first non-unique section: [Link Text](#54-this-heading-is-not-unique-in-the-file).
 
 Link to the second non-unique section: [Link Text](#this-heading-is-not-unique-in-the-file-1).
 ```
@@ -496,7 +496,7 @@ You can display an image by adding <kbd>!</kbd> and wrapping the alt text in `[ 
 
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://docs.github.com/assets/cb-39744/mw-1440/images/help/writing/image-rendered.webp)
 
-GitHub supports embedding images into your issues, pull requests, discussions, comments and `.md` files. You can display an image from your repository, add a link to an online image, or upload an image. For more information, see [Uploading assets](#uploading-assets).
+GitHub supports embedding images into your issues, pull requests, discussions, comments and `.md` files. You can display an image from your repository, add a link to an online image, or upload an image. For more information, see [Uploading assets](#78-uploading-assets).
 
 > [!NOTE]
 > When you want to display an image that is in your repository, use relative links instead of absolute links.
@@ -514,7 +514,7 @@ Here are some examples for using relative links to display an image.
 > [!NOTE]
 > The last two relative links in the table above will work for images in a private repository only if the viewer has at least read access to the private repository that contains these images.
 
-For more information, see [Relative Links](#relative-links).
+For more information, see [Relative Links](#61-relative-links).
 
 ### 7.2.1. The Picture element
 
@@ -623,7 +623,7 @@ The autocomplete results are restricted to repository collaborators and any othe
 
 You can bring up a list of suggested issues and pull requests within the repository by typing <kbd>#</kbd>. Type the issue or pull request number or title to filter the list, and then press either tab or enter to complete the highlighted result.
 
-For more information, see [Autolinked references and URLs](#autolinked-references-and-urls).
+For more information, see [Autolinked references and URLs](#87-autolinked-references-and-urls).
 
 ## 7.7. Referencing external resources
 
@@ -732,7 +732,7 @@ Disabling Markdown rendering enables you to use source view features, such as li
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
-* [Working with advanced formatting](#working-with-advanced-formatting-in-github)
+* [Working with advanced formatting](#8-working-with-advanced-formatting-in-github)
 * [Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 
 # 8. Working with advanced formatting in Github
@@ -777,7 +777,7 @@ If you are frequently editing code snippets and tables, you may benefit from ena
 
 ### 8.1.2. Formatting content within your table
 
-You can use [formatting](#basic-writing-and-formatting-syntax-in-github) such as links, inline code blocks, and text styling within your table:
+You can use [formatting](#3-basic-writing-and-formatting-syntax-in-github) such as links, inline code blocks, and text styling within your table:
 
 ```markdown
 | Command | Description |
@@ -813,7 +813,7 @@ To include a pipe `|` as content within your cell, use a `\` before the pipe:
 ### 8.1.3. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-* [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
+* [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
 ## 8.2. Organizing information with collapsed sections
 
@@ -862,7 +862,7 @@ Optionally, to make the section display as open by default, add the `open` attri
 ### 8.3.1. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-* [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
+* [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
 ## 8.4. Creating and highlighting code blocks
 
@@ -933,7 +933,7 @@ You can also use code blocks to create diagrams in Markdown. GitHub supports Mer
 ### 8.4.4. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-* [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
+* [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
 ## 8.5. Creating diagrams
 
@@ -947,7 +947,7 @@ You can create diagrams in Markdown using four different syntaxes: mermaid, geoJ
 
 Mermaid is a Markdown-inspired tool that renders text into diagrams. For example, Mermaid can render flow charts, sequence diagrams, pie charts and more. For more information, see the [Mermaid documentation](https://mermaid-js.github.io/mermaid/#/).
 
-To create a Mermaid diagram, add Mermaid syntax inside a fenced code block with the `mermaid` language identifier. For more information about creating code blocks, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
+To create a Mermaid diagram, add Mermaid syntax inside a fenced code block with the `mermaid` language identifier. For more information about creating code blocks, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
 For example, you can create a flow chart by specifying values and arrows.
 
@@ -980,7 +980,7 @@ To ensure GitHub supports your Mermaid syntax, check the Mermaid version current
 
 ### 8.5.3. Creating GeoJSON and TopoJSON maps
 
-You can use GeoJSON or TopoJSON syntax to create interactive maps. To create a map, add GeoJSON or TopoJSON inside a fenced code block with the `geojson` or `topojson` syntax identifier. For more information, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
+You can use GeoJSON or TopoJSON syntax to create interactive maps. To create a map, add GeoJSON or TopoJSON inside a fenced code block with the `geojson` or `topojson` syntax identifier. For more information, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
 #### 8.5.3.1. Using GeoJSON
 
@@ -1064,7 +1064,7 @@ For more information on working with `.geojson` and `.topojson` files, see [Work
 
 ### 8.5.4. Creating STL 3D models
 
-You can use ASCII STL syntax directly in markdown to create interactive 3D models. To display a model, add ASCII STL syntax inside a fenced code block with the `stl` syntax identifier. For more information, see [Creating and highlighting code blocks](#creating-and-highlighting-code-blocks).
+You can use ASCII STL syntax directly in markdown to create interactive 3D models. To display a model, add ASCII STL syntax inside a fenced code block with the `stl` syntax identifier. For more information, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
 For example, you can create a simple 3D model:
 
@@ -1121,7 +1121,7 @@ Mathematical expressions rendering is available in GitHub Issues, GitHub Discuss
 
 ### 8.6.2. Writing inline expressions
 
-There are two options for delimiting a math expression inline with your text. You can either surround the expression with dollar symbols (`$`), or start the expression with <code>$\`</code> and end it with <code>\`$</code>. The latter syntax is useful when the expression you are writing contains characters that overlap with markdown syntax. For more information, see [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github).
+There are two options for delimiting a math expression inline with your text. You can either surround the expression with dollar symbols (`$`), or start the expression with <code>$\`</code> and end it with <code>\`$</code>. The latter syntax is useful when the expression you are writing contains characters that overlap with markdown syntax. For more information, see [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github).
 
 ```text
 This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
@@ -1139,7 +1139,7 @@ This sentence uses $\` and \`$ delimiters to show math inline: $`\sqrt{3x-1}+(1+
 
 To add a math expression as a block, start a new line and delimit the expression with two dollar symbols `$$`.
 
-> [!TIP] If you're writing in an .md file, you will need to use specific formatting to create a line break, such as ending the line with a backslash as shown in the example below. For more information on line breaks in Markdown, see [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github).
+> [!TIP] If you're writing in an .md file, you will need to use specific formatting to create a line break, such as ending the line with a backslash as shown in the example below. For more information on line breaks in Markdown, see [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github).
 
 ```text
 **The Cauchy-Schwarz Inequality**\
@@ -1196,7 +1196,7 @@ GitHub automatically creates links from standard URLs.
 
 ![Screenshot of rendered GitHub Markdown showing how a URL is displayed as a blue clickable link, "Visit https://github.com."](https://docs.github.com/assets/cb-6214/mw-1440/images/help/writing/url-autolink-rendered.webp)
 
-For more information on creating links, see [Basic writing and formatting syntax](#links).
+For more information on creating links, see [Basic writing and formatting syntax](#46-links).
 
 ### 8.7.2. Issues and pull requests
 
@@ -1217,7 +1217,7 @@ If you reference an issue, pull request, or discussion in a list, the reference 
 
 ### 8.7.3. Labels
 
-When referencing the URL of a label in Markdown, the label is automatically rendered. Only labels of the same repository are rendered, URLs pointing to a label from a different repository are rendered as any [URL](#urls).
+When referencing the URL of a label in Markdown, the label is automatically rendered. Only labels of the same repository are rendered, URLs pointing to a label from a different repository are rendered as any [URL](#871-urls).
 
 The URL of a label can be found by navigating to the labels page and clicking on a label. For example, the URL of the label "enhancement" in our public [docs repository](https://github.com/github/docs/) is
 
@@ -1257,7 +1257,7 @@ To avoid this behavior, you can use `redirect.github.com` instead of `github.com
 
 ### 8.7.7. Further reading
 
-* [Basic writing and formatting syntax](#basic-writing-and-formatting-syntax-in-github)
+* [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
 ## 8.8. Attaching files
 
