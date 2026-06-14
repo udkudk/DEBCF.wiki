@@ -14,5 +14,3 @@
 >This Documentation is for $$\textcolor{aqua}{Stellaris}$$ game, $$\textcolor{gold}{DEBCF: \space Dynamic \space Event \space Booting \space \\& \space Configuration \space Framework}$$ mod.
 <!--Horizontal Line-->
 ---
-
-# 1. How to Use this Framework Mod
