@@ -5,6 +5,6 @@
 > 
 > You can read the [Markdown Wiki](https://github.com/udkudk/DEBCF/wiki/zz%29-Markdown-Wiki) to learn how to use and modify these types of files.
 > 
->This Documentation is for $$\textcolor{aqua}{Stellaris}$$ game, version $$\textcolor{gold}{4.4.*}$$ mod.
+>This Documentation is for $$\textcolor{aqua}{Stellaris}$$ game. Pay attention to last time the Wiki page got updated.
 <!--Horizontal Line-->
 ---

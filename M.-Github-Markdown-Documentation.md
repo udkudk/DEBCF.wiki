@@ -106,6 +106,9 @@
 
 <!--Horizontal Line-->
 ---
+This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.4.*`
+<!--Horizontal Line-->
+---
 
 > [!NOTE]
 > [Section 1](#1-text-color-changing-in-github) is created by me with some help from the internet. Rest of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
