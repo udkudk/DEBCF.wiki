@@ -2,7 +2,6 @@
 
 <!-- toc -->
 
-  * [](#-1)
 - [1. Text Color Changing in Github](#1-text-color-changing-in-github)
   * [1.1. Usage](#11-usage)
   * [1.2. Color Codes for LATEX programming language](#12-color-codes-for-textcolorgoldlatex-programming-language)
@@ -108,7 +107,7 @@
 <!--Horizontal Line-->
 ---
 
-Section [1](#1-text-color-changing-in-github) is created by me with some help from the internet. Rest of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
+[Section 1](#1-text-color-changing-in-github) is created by me with some help from the internet. Rest of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
 
 <!--Horizontal Line-->
 ---
