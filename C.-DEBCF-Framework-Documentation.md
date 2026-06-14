@@ -2,7 +2,7 @@
 
 <!-- toc -->
 
-- [1. The Name Conventions for Objects and Files](#1-the-name-conventions-for-objects-and-files)
+- [1. The Name Scheme for Objects and Files in DEBCF](#1-the-name-scheme-for-objects-and-files-in-debcf)
 - [2. TODO](#2-todo)
 
 <!-- tocstop -->
