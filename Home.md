@@ -2,12 +2,15 @@
 
 <!-- toc -->
 
+- [1. Welcome to the DEBCF](#1-welcome-to-the-debcf)
+- [2. Credits](#2-credits)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
 ---
 
-# Welcome to the DEBCF
+# 1. Welcome to the DEBCF
 
-# Credits
+# 2. Credits
 
