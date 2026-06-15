@@ -2,30 +2,7 @@
 
 <!-- toc -->
 
-- [1. The Name Scheme for Files and Objects in DEBCF](#1-the-name-scheme-for-files-and-objects-in-debcf)
-  * [1.1. Developer Code Conventions: DEBCF Mod Project](#11-developer-code-conventions-debcf-mod-project)
-  * [1.2. Prefix Global Architecture Rule](#12-prefix-global-architecture-rule)
-    + [1.2.1. Core Rules](#121-core-rules)
-  * [1.3. Mandatory Development Core Rules](#13-mandatory-development-core-rules)
-  * [1.4. Best Practice Naming Scheme Recommendations](#14-best-practice-naming-scheme-recommendations)
-  * [1.5. Critical Engine Limitations and Design Warnings](#15-critical-engine-limitations-and-design-warnings)
-  * [1.6. Critical Cross Platform Compatibility Rules](#16-critical-cross-platform-compatibility-rules)
-  * [1.7. Component Matrix Logic Foundations](#17-component-matrix-logic-foundations)
-  * [1.8. Component Matrix Art Assets and Memory Variables](#18-component-matrix-art-assets-and-memory-variables)
-  * [1.9. Component Matrix Structural Databases](#19-component-matrix-structural-databases)
-  * [1.10. Component Matrix Fleet and System Rules](#110-component-matrix-fleet-and-system-rules)
-  * [1.11. Component Matrix Unlock Elements and Council Systems](#111-component-matrix-unlock-elements-and-council-systems)
-  * [1.12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations](#112-component-matrix-leaders-exploits-diplomatic-treaties-and-warfare-operations)
-  * [1.13. Context Matrix Execution Scopes Entity Pointers 1 of 2](#113-context-matrix-execution-scopes-entity-pointers-1-of-2)
-  * [1.14. Context Matrix Execution Scopes Systemic Pointers 2 of 2](#114-context-matrix-execution-scopes-systemic-pointers-2-of-2)
-  * [1.15. Understanding Engine Overriding Mechanisms](#115-understanding-engine-overriding-mechanisms)
-    + [1.15.1. Directory Loading Rules Table](#1151-directory-loading-rules-table)
-  * [1.16. Important Mod Load Order Filename Strategies](#116-important-mod-load-order-filename-strategies)
-    + [1.16.1. Load Priority Filename Blueprints](#1161-load-priority-filename-blueprints)
-  * [1.17. Advanced Localisation Strategy for Frameworks](#117-advanced-localisation-strategy-for-frameworks)
-    + [1.17.1. Contextual Suffix Blueprint Blueprint](#1171-contextual-suffix-blueprint-blueprint)
-  * [1.18. Dynamic Interoperability and Mod Detection Loops](#118-dynamic-interoperability-and-mod-detection-loops)
-    + [1.18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility](#1181-using-scripted-variables-and-inline-scripts-for-mod-compatibility)
+
 
 <!-- tocstop -->
 
@@ -35,28 +12,27 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# 1. The Name Scheme for Files and Objects in DEBCF
+# 1. Developer Code Conventions: DEBCF Mod Project
 
-The DEBCF uses the same File & Name scheme everywhere.
+Welcome to the centralized Name Convention for Objects and Files layout for the DEBCF Mod Project.
 
-You can see The Database of all existing Files and Objects in [D. Framework Object & File Database](https://github.com/udkudk/DEBCF/wiki/D.-Framework-Object-&-File-Database) wiki page.
+The DEBCF uses the same File & Name Convention scheme everywhere.
 
-## 1.1. Developer Code Conventions: DEBCF Mod Project
-
-Welcome to the centralized naming database layout for the DEBCF Mod Project. 
 To guarantee modular stability, maximize human readability during cross-team debugging, 
 and fully eliminate mod compatibility file-overwrite conflicts, follow this structure.
 
-## 1.2. Prefix Global Architecture Rule
+You can see The Database of all existing Files and Objects in [[Framework Object & File Database|Framework-Object-&-File-Database]] wiki page.
+
+# 1.2. Prefix Global Architecture Rule
 Every script filename, dynamic variable pointer, custom user interface element, and localized text key MUST adhere to this precise layout:
 
 `DEBCF_<OBJECT_TYPE>_<USAGE_SCOPE>_<detailed_purpose>`
 
-### 1.2.1. Core Rules
+## 1.2.1. Core Rules
 1. **Case Contrast Requirement:** Structural metadata keys (`DEBCF`, `OBJECT_TYPE`, `USAGE_SCOPE`) MUST stay strictly UPPERCASE. The trailing `detailed_purpose` custom logic string MUST be lowercase.
 2. **No Segment Chaining Underscores:** Do not use internal underscores inside tags (use `GLOBALVAR`, not `GLOBAL_VAR`). Underscores are reserved strictly to separate the main modular segments.
 
-## 1.3. Mandatory Development Core Rules
+# 1.3. Mandatory Development Core Rules
 
 To ensure flawless runtime execution, every developer on the project must adhere to these engine stability laws:
 
@@ -68,7 +44,7 @@ $$\text{\textcolor{red}{3. No Raw Vanilla Overwrites:}}$$ Never touch vanilla mo
 
 $$\text{\textcolor{red}{4. Trigger Validation:}}$$ Every custom `EFFECT` script that manipulates economy values or moves fleets MUST be wrapped in an explicit `TRIGGER` validation block to prevent sudden crash-to-desktop errors.
 
-## 1.4. Best Practice Naming Scheme Recommendations
+# 1.4. Best Practice Naming Scheme Recommendations
 
 > [!NOTE]
 > $$\text{\textcolor{cyan}{THE TRAILING ACTION ANCHOR}}$$
@@ -84,7 +60,7 @@ $$\text{\textcolor{red}{4. Trigger Validation:}}$$ Every custom `EFFECT` script 
 > $$\text{\textcolor{cyan}{THE SINGLE-UNDERSCORE STANDARD}}$$
 > Sticking to single underscores ensures clean parsing by third-party syntax tools like CWTools and keeps your code visually unclaimed, maximizing your total character budget headroom.
 
-## 1.5. Critical Engine Limitations and Design Warnings
+# 1.5. Critical Engine Limitations and Design Warnings
 
 > [!WARNING]
 > $$\text{\textcolor{orange}{THE 64-CHARACTER MEMORY TRUNCATION CLIFF}}$$
@@ -102,7 +78,7 @@ $$\text{\textcolor{red}{4. Trigger Validation:}}$$ Every custom `EFFECT` script 
 > * **Good Structure:** `DEBCF_EVENT_COUNTRY_fleet_spawn`
 > * **Bad Structure:** `DEBCF_EVENT_COUNTRY_spawn_a_fleet`
 
-## 1.6. Critical Cross Platform Compatibility Rules
+# 1.6. Critical Cross Platform Compatibility Rules
 
 Because many players use Linux or Steam Deck (SteamOS), your code must adhere to strict filesystem constraints. Windows is case-insensitive, while Linux is aggressively case-sensitive.
 
@@ -117,7 +93,7 @@ Because many players use Linux or Steam Deck (SteamOS), your code must adhere to
 > $$\text{\textcolor{orange}{LOCALISATION FILE ENCODING ENFORCEMENT}}$$
 > All `.yml` localisation files MUST be explicitly saved in **UTF-8 with BOM** (Byte Order Mark) formatting. Vanilla parsing compilation on Linux treats raw UTF-8 files as unreadable garbage, causing layout strings to break and display raw code anchors to the player. Enforce UTF-8 with BOM inside your text editor.
 
-## 1.7. Component Matrix Logic Foundations
+# 1.7. Component Matrix Logic Foundations
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring baseline engine rules.
 
@@ -134,7 +110,7 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring b
 | LOCKEY | Custom Localisation Keys | localisation/english/ |
 | SCRIPTEDLOC | Dynamic Script Localisation | common/scripted_localisation/ |
 
-## 1.8. Component Matrix Art Assets and Memory Variables
+# 1.8. Component Matrix Art Assets and Memory Variables
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring art assets or runtime data blocks.
 
@@ -151,7 +127,7 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring a
 | TEMPTARGET | Temporary Event Target | Volatile block-isolated pointer memory |
 | EVENTCHAIN | Event Chain Tracking Blocks | common/event_chains/ |
 
-## 1.9. Component Matrix Structural Databases
+# 1.9. Component Matrix Structural Databases
 
 Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infrastructure.
 
@@ -166,7 +142,7 @@ Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infras
 | MARKET | Galactic Market Configuration | common/galactic_market/ |
 | ECONOMICCAT | Resource Modifier Category Rules | common/economic_categories/ |
 
-## 1.10. Component Matrix Fleet and System Rules
+# 1.10. Component Matrix Fleet and System Rules
 
 Use these identifiers for the `<OBJECT_TYPE>` slot when declaring naval rules, system vectors, or logic overrides.
 
@@ -182,7 +158,7 @@ Use these identifiers for the `<OBJECT_TYPE>` slot when declaring naval rules, s
 | SECTOR | Sector Cluster Infrastructure | common/sectors/ |
 | CALENDAR | Game Ticking Speed Matrix | common/game_speed/ |
 
-## 1.11. Component Matrix Unlock Elements and Council Systems
+# 1.11. Component Matrix Unlock Elements and Council Systems
 
 Use these definitions for the `<OBJECT_TYPE>` slot when introducing character sheets, council positions, and development unlocks.
 
@@ -202,7 +178,7 @@ Use these definitions for the `<OBJECT_TYPE>` slot when introducing character sh
 | MANDATE | Democratic Ruler Objectives | common/mandates/ |
 | COUNCILPOSITION | Council Member Seat Types | common/councilor_positions/ |
 
-## 1.12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations
+# 1.12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations
 
 Use these definitions when designing characters, anomaly systems, ship modules, or spy actions.
 
@@ -229,7 +205,7 @@ Use these definitions when designing characters, anomaly systems, ship modules, 
 | AGREEMENT | Subject Agreement Treaties | common/agreements/ |
 | BAZAAR | Merchant Enclave Tradeposts | common/bazaars/ |
 
-## 1.13. Context Matrix Execution Scopes Entity Pointers 1 of 2
+# 1.13. Context Matrix Execution Scopes Entity Pointers 1 of 2
 
 Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script block contexts.
 
@@ -248,7 +224,7 @@ Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script bl
 | LEADER | Appointed Character Entities | Scientists / Admirals / Paragons / Officials |
 | SPECIES | Biological/Synthetic DNA | Species Archetypes / Subspecies Templates |
 
-## 1.14. Context Matrix Execution Scopes Systemic Pointers 2 of 2
+# 1.14. Context Matrix Execution Scopes Systemic Pointers 2 of 2
 
 Use these explicit designators inside the `<USAGE_SCOPE>` slot to define scope logic targets.
 
@@ -266,11 +242,11 @@ Use these explicit designators inside the `<USAGE_SCOPE>` slot to define scope l
 > **SCOPE VERIFICATION LAW**
 > Passing an event or effect call into an _invalid target scope context_ will immediately crash execution for that block or generate game engine "null pointer" exceptions in the background logs. Verify target contexts using the CWTools validation layer prior to branch commits.
 
-## 1.15. Understanding Engine Overriding Mechanisms
+# 1.15. Understanding Engine Overriding Mechanisms
 
 Stellaris uses highly specific file compilation algorithms. How you override base content depends strictly on the **Folder Type**. Understanding these rules prevents broken scripts!
 
-### 1.15.1. Directory Loading Rules Table
+## 1.15.1. Directory Loading Rules Table
 
 | Overriding Type | Logic Rule Definition | Paradox Folder/File Application |
 | :--- | :--- | :--- |
@@ -282,11 +258,11 @@ Stellaris uses highly specific file compilation algorithms. How you override bas
 > **THE REPLACEMENT DIRECTORY RULE (RED HIGH-PRIORITY)**
 > `localisation/` processing merges text keys non-destructively. Custom mod layout translation keys go in `localisation/english/` directly. To forcibly override or alter raw vanilla localization content strings, you MUST place your duplicate keys strictly within a nested **`localisation/replace/english/`** subfolder layout to call the engine's internal LIOS structural replacement routine.
 
-## 1.16. Important Mod Load Order Filename Strategies
+# 1.16. Important Mod Load Order Filename Strategies
 
 Because folder compilation acts strictly on alphabetical order, your physical text filenames dictate whether your mechanics apply before or after vanilla assets.
 
-### 1.16.1. Load Priority Filename Blueprints
+## 1.16.1. Load Priority Filename Blueprints
 * **`!_DEBCF_core_variables.txt`**
   * *Priority:* Absolute First.
   * *Use Case:* Forcing global macro variables or scripted localisations to lock first via FIOS mechanics.
@@ -301,11 +277,11 @@ Because folder compilation acts strictly on alphabetical order, your physical te
   * *Use Case 1 (Modular Extensibility):* Intentionally allowing sub-mods, compatibility patches, or companion frameworks to overwrite your baseline functions.
   * *Use Case 2 (Dynamic Interaction Loops):* High-priority mods populate global variables or flag triggers. Your low-priority base file, loading last, scans for their presence at runtime to alter script execution paths or scale specific interface frames automatically.
 
-## 1.17. Advanced Localisation Strategy for Frameworks
+# 1.17. Advanced Localisation Strategy for Frameworks
 
 Because **DEBCF** acts as a structural framework, localization strings must remain modular so child mods or integration expansions can dynamically pull or format content blocks safely. 
 
-### 1.17.1. Contextual Suffix Blueprint Blueprint
+## 1.17.1. Contextual Suffix Blueprint Blueprint
 When building out translation arrays inside your `.yml` files, adhere to these structural suffixes for text keys:
 
 * **\_name** => Display title of the game database entity.
@@ -323,11 +299,11 @@ When building out translation arrays inside your `.yml` files, adhere to these s
 * **\_error** => Warning alert fallback layouts triggered when a framework operation fails.
 *Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: dependency array corrupted!§!"`
 
-## 1.18. Dynamic Interoperability and Mod Detection Loops
+# 1.18. Dynamic Interoperability and Mod Detection Loops
 
 Using our lower priority alphabetical overrides (`z_DEBCF_` / `zz_DEBCF_`), the framework can dynamically scale, re-route scripting chains, or inject UI elements depending on what other mods are active in a player's playset.
 
-### 1.18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility
+## 1.18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility
 Convention is $$\textcolor{green}{1}$$ for a present mod, $$\textcolor{red}{0}$$ for an absent mod. These variables can be used to create content conditional on other mods as follows (credit to **TTFTCUTS** from the _Stellaris Modding Den_ Discord Server for this invention):
 
 ```text
