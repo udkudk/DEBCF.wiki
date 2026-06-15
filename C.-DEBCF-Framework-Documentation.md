@@ -309,19 +309,19 @@ Because **DEBCF** acts as a structural framework, localization strings must rema
 ### 1.17.1. Contextual Suffix Blueprint Blueprint
 When building out translation arrays inside your `.yml` files, adhere to these structural suffixes for text keys:
 
-* {\\_name} => Display title of the game database entity.
+* **\_name** => Display title of the game database entity.
 *Example:* `DEBCF_CIVIC_COUNTRY_synthetic_purifiers_name:0 "Synthetic Purifiers"`
 
-* {\\_desc} => Long-form narrative history or structural flavor description.
+* **\_desc** => Long-form narrative history or structural flavor description.
 *Example:* `DEBCF_ORIGIN_COUNTRY_shattered_homeworld_desc:0 "A world forces mechanical adaptation."`
 
-* {\\_tooltip} => Dynamic mouseover text displaying mechanics or requirements.
+* **\_tooltip** => Dynamic mouseover text displaying mechanics or requirements.
 *Example:* `DEBCF_PERK_NOSCOPE_voidborn_architects_tooltip:0 "Unlocks structural frame algorithms."`
 
-* {\\_delayed} => Delayed secondary popups providing background lore for choices.
+* **\_delayed** => Delayed secondary popups providing background lore for choices.
 *Example:* `DEBCF_EVENT_COUNTRY_nanite_collapse_delayed:0 " Cascading system break registered."`
 
-* {\\_error} => Warning alert fallback layouts triggered when a framework operation fails.
+* **\_error** => Warning alert fallback layouts triggered when a framework operation fails.
 *Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: dependency array corrupted!§!"`
 
 ## 1.18. Dynamic Interoperability and Mod Detection Loops
