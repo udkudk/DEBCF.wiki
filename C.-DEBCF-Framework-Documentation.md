@@ -184,7 +184,7 @@ Use these identifiers for the `<OBJECT_TYPE>` slot when declaring naval rules, s
 
 ## 1.11. Component Matrix Unlock Elements and Council Systems
 
-Use these definitions when introducing character sheets, council positions, and development unlocks.
+Use these definitions for the `<OBJECT_TYPE>` slot when introducing character sheets, council positions, and development unlocks.
 
 | Acronym Key | Gameplay Component | Engine Registry Target |
 | :--- | :--- | :--- |
