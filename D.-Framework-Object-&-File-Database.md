@@ -2,27 +2,6 @@
 
 <!-- toc -->
 
-- [1. Developer Code Conventions: DEBCF Mod Project](#1-developer-code-conventions-debcf-mod-project)
-  * [1.1. 📌 Global Prefix Rule](#11-%F0%9F%93%8C-global-prefix-rule)
-    + [1.1.1. Core Rules](#111-core-rules)
-  * [1.2. ⚖️ MANDATORY DEVELOPMENT CORE RULES](#12-%E2%9A%96%EF%B8%8F-mandatory-development-core-rules)
-  * [1.3. 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS](#13-%F0%9F%92%A1-best-practice-naming-scheme-recommendations)
-  * [1.4. ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS](#14-%E2%9A%A0%EF%B8%8F-critical-engine-limitations--design-warnings)
-  * [1.5. 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES](#15-%F0%9F%90%A7-critical-cross-platform-compatibility-rules)
-  * [1.6. 🗂️ Component Matrix: Logic Foundations](#16-%F0%9F%97%82%EF%B8%8F-component-matrix-logic-foundations)
-  * [1.7. 🗂️ Component Matrix: Technical Foundations](#17-%F0%9F%97%82%EF%B8%8F-component-matrix-technical-foundations)
-  * [1.8. 🗂️ Component Matrix: Structural Databases](#18-%F0%9F%97%82%EF%B8%8F-component-matrix-structural-databases)
-  * [1.9. 🗂️ Component Matrix: Gameplay Progression & Unlock Frameworks](#19-%F0%9F%97%82%EF%B8%8F-component-matrix-gameplay-progression--unlock-frameworks)
-  * [1.10. 🗂️ Component Matrix: Exploration & Warfare Operations](#110-%F0%9F%97%82%EF%B8%8F-component-matrix-exploration--warfare-operations)
-  * [1.11. 🗂️ Context Matrix: Execution Scopes](#111-%F0%9F%97%82%EF%B8%8F-context-matrix-execution-scopes)
-  * [1.12. 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS](#112-%F0%9F%94%84-understanding-engine-overriding-mechanisms)
-    + [1.12.1. 📊 Directory Loading Rules Table](#1121-%F0%9F%93%8A-directory-loading-rules-table)
-  * [1.13. 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES](#113-%F0%9F%94%84-important-mod-load-order-filename-strategies)
-    + [1.13.1. 📁 Load Priority Filename Blueprints](#1131-%F0%9F%93%81-load-priority-filename-blueprints)
-  * [1.14. 💡 Comprehensive Blueprint Examples Across Mod Layers](#114-%F0%9F%92%A1-comprehensive-blueprint-examples-across-mod-layers)
-    + [1.14.1. Technical Framework & Explorations](#1141-technical-framework--explorations)
-    + [1.14.2. Economy, Unlocks, & Politics](#1142-economy-unlocks--politics)
-
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -41,25 +20,25 @@ The DEBCF uses a mix of `Scripted Effects`/`Triggers` -that uses the 1st Naming 
 
 TODO
 
-# 1. Developer Code Conventions: DEBCF Mod Project
+# Developer Code Conventions: DEBCF Mod Project
 
 Welcome to the centralized naming database layout for the **DEBCF** Mod Project. 
 To guarantee modular stability, maximize human readability during cross-team debugging, 
 and fully eliminate mod compatibility file-overwrite conflicts, follow this structure.
 
-## 1.1. 📌 Global Prefix Rule
+## 📌 Global Prefix Rule
 Every script filename, dynamic variable pointer, custom user interface element, and localized text key 
 MUST adhere to this precise layout:
 
 `DEBCF_<OBJECT_TYPE>_<USAGE_SCOPE>_<detailed_purpose>`
 
-### 1.1.1. Core Rules
+### Core Rules
 1. **Case Contrast Requirement:** Structural metadata keys (`DEBCF`, `OBJECT_TYPE`, `USAGE_SCOPE`) 
    MUST stay strictly UPPERCASE. The trailing `detailed_purpose` custom logic string MUST be lowercase.
 2. **No Segment Chaining Underscores:** Do not use internal underscores inside tags (use `GLOBALVAR`, not `GLOBAL_VAR`). 
    Underscores are reserved strictly to separate the main modular segments.
 
-## 1.2. ⚖️ MANDATORY DEVELOPMENT CORE RULES
+## ⚖️ MANDATORY DEVELOPMENT CORE RULES
 
 To ensure flawless runtime execution, every developer on the **DEBCF** project 
 must adhere to these engine stability laws:
@@ -73,7 +52,7 @@ must adhere to these engine stability laws:
 4. **Trigger Validation:** Every custom `EFFECT` script that manipulates economy values or moves fleets 
    MUST be wrapped in an explicit `TRIGGER` validation block to prevent sudden crash-to-desktop errors.
 
-## 1.3. 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS
+## 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS
 
 > [!NOTE]
 > **THE TRAILING ACTION ANCHOR**
@@ -91,9 +70,9 @@ must adhere to these engine stability laws:
 > [!TIP]
 > **THE SINGLE-UNDERSCORE STANDARD**
 > Sticking to single underscores ensures clean parsing by third-party syntax tools like CWTools 
-> and keeps your code visually uncluttered, maximizing your total character budget headroom.
+> and keeps your code visually unclaimed, maximizing your total character budget headroom.
 
-## 1.4. ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS
+## ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS
 
 > [!WARNING]
 > **THE 64-CHARACTER MEMORY TRUNCATION CLIFF**
@@ -115,7 +94,7 @@ must adhere to these engine stability laws:
 > * **Good Structure:** `DEBCF_EVENT_COUNTRY_fleet_spawn`
 > * **Bad Structure:** `DEBCF_EVENT_COUNTRY_spawn_a_fleet`
 
-## 1.5. 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES
+## 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES
 
 Because many players use Linux or Steam Deck (SteamOS), your code must adhere to strict filesystem constraints. 
 Windows is case-insensitive, while Linux is aggressively case-sensitive.
@@ -133,139 +112,184 @@ Windows is case-insensitive, while Linux is aggressively case-sensitive.
 > Vanilla parsing compilation on Linux treats raw UTF-8 files as unreadable garbage, causing layout strings to break 
 > and display raw code anchors to the player. Enforce UTF-8 with BOM inside your text editor.
 
-## 1.6. 🗂️ Component Matrix: Logic Foundations
+## 🗂️ Component Matrix: Logic Foundations
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring baseline engine rules.
 
 | Acronym Key | Type Meaning | Paradox Engine Directory Target |
 | :--- | :--- | :--- |
-| `EVENT` | Custom Events Engine | `events/` |
-| `ACTION` | Custom On Actions Hooks | `common/on_actions/` |
-| `INLINE` | Inline Script Includes | `common/inline_scripts/` |
-| `EFFECT` | Scripted Macro Effects | `common/scripted_effects/` |
-| `TRIGGER` | Scripted Macro Triggers | `common/scripted_triggers/` |
-| `GUI` | Custom Event UI Layouts | `interface/` |
-| `BUTTON` | Clickable UI Button Assets | `interface/` (Buttons / Layouts) |
-| `ERROR` | Diagnostic Engine Errors | Called via 'log_error' effect |
-| `LOCALISATION`| General Localisation Strings | `localisation/` |
-| `SCRIPTEDLOC` | Dynamic Script Localisation | `common/scripted_localisation/` |
+| `$$\textcolor{aqua}{EVENT}$$` | Custom Events Engine | `events/` |
+| `$$\textcolor{aqua}{ACTION}$$` | Custom On Actions Hooks | `common/on_actions/` |
+| `$$\textcolor{aqua}{INLINE}$$` | Inline Script Includes | `common/inline_scripts/` |
+| `$$\textcolor{aqua}{SCEFFECT}$$` | Scripted Macro Effects | `common/scripted_effects/` |
+| `$$\textcolor{aqua}{SCTRIGGER}$$` | Scripted Macro Triggers | `common/scripted_triggers/` |
+| `$$\textcolor{aqua}{GUI}$$` | Custom Event UI Layouts | `interface/` |
+| `$$\textcolor{aqua}{BUTTON}$$` | Clickable UI Button Assets | `interface/` (Buttons / Layouts) |
+| `$$\textcolor{aqua}{ERROR}$$` | Diagnostic Engine Errors | Called via 'log_error' effect |
+| `$$\textcolor{aqua}{LOCKEY}$$` | Custom Localisation Keys | `localisation/english/` |
+| `$$\textcolor{aqua}{SCRIPTEDLOC}$$` | Dynamic Script Localisation | `common/scripted_localisation/` |
 
-## 1.7. 🗂️ Component Matrix: Technical Foundations
+## 🗂️ Component Matrix: Art Assets & Memory Variables
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring art assets or runtime data blocks.
 
 | Acronym Key | Type Meaning | Paradox Engine Directory Target |
 | :--- | :--- | :--- |
-| `GFX` | Sprite & Interface Art Assets| `interface/` (.gfx definitions) |
-| `SOUND` | Sound Effects & Music Hooks | `sound/` (.sfx / asset blocks) |
-| `GLOBALVAR` | Scripted Global Variable | `common/scripted_variables/` (@xxx) |
-| `LOCALVAR` | Scripted Local Variable | File-bound localized macro string (@xxx) |
-| `VARIABLE` | Scope Saved Variable | Dynamic runtime tracking variables |
-| `GLOBALFLAG` | Engine Global Flag | Galaxy-wide binary game-state switches |
-| `SCOPEFLAG` | Context Scope Flag | Entity-locked binary state switches |
-| `GLOBALTARGET`| Global Event Target | Persistent multi-event pointer memory |
-| `TEMPTARGET` | Temporary Event Target | Volatile block-isolated pointer memory |
-| `EVENTCHAIN` | Event Chain Tracking Blocks | `common/event_chains/` |
+| `$$\textcolor{aqua}{GFX}$$` | Interface Art Definition | `interface/` (.gfx asset maps) |
+| `$$\textcolor{aqua}{SOUND}$$` | Sound Effects / Music Hooks | `sound/` (.sfx references) |
+| `$$\textcolor{aqua}{GLOBALVAR}$$` | Scripted Global Variable Constant| `common/scripted_variables/` (@xxx) |
+| `$$\textcolor{aqua}{LOCALVAR}$$` | Scripted Local Variable Macro | File-bound macro string block |
+| `$$\textcolor{aqua}{VARIABLE}$$` | Scope Saved Variable | Dynamic runtime tracking variables |
+| `$$\textcolor{aqua}{GLOBALFLAG}$$` | Engine Global Flag | Galaxy-wide binary game-state switches |
+| `$$\textcolor{aqua}{SCOPEFLAG}$$` | Context Scope Flag | Entity-locked binary state switches |
+| `$$\textcolor{aqua}{GLOBALTARGET}$$`| Global Event Target | Persistent multi-event pointer memory |
+| `$$\textcolor{aqua}{TEMPTARGET}$$` | Temporary Event Target | Volatile block-isolated pointer memory |
+| `$$\textcolor{aqua}{EVENTCHAIN}$$` | Event Chain Tracking Blocks | `common/event_chains/` |
 
-## 1.8. 🗂️ Component Matrix: Structural Databases
+## 🗂️ Component Matrix: Structural Databases
 
 Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infrastructure.
 
 | Acronym Key | Database Target Type | Paradox Directory Reference |
 | :--- | :--- | :--- |
-| `POLICY` | Empire-Wide Policies | `common/policies/` |
-| `BUILDING` | Planetary Infrastructure | `common/buildings/` |
-| `JOB` | Pop Job Classes | `common/pop_jobs/` |
-| `DISTRICT` | Economy World Districts | `common/districts/` |
-| `DEPOSIT` | Planetary Resource Deposits | `common/deposits/` |
-| `RESOURCE` | Strategic/Custom Resources | `common/strategic_resources/` |
-| `MARKET` | Galactic Market Configuration| `common/galactic_market/` |
-| `STARBASE` | Starbase Modules & Buildings| `common/starbase_modules/` |
-| `RESOLUTION` | Galactic Community Laws | `common/resolution_categories/` |
+| `$$\textcolor{aqua}{POLICY}$$` | Empire-Wide Legal Policies | `common/policies/` |
+| `$$\textcolor{aqua}{BUILDING}$$` | Planetary Infrastructure | `common/buildings/` |
+| `$$\textcolor{aqua}{JOB}$$` | Pop Job Classes | `common/pop_jobs/` |
+| `$$\textcolor{aqua}{DISTRICT}$$` | Economy World Districts | `common/districts/` |
+| `$$\textcolor{aqua}{DEPOSIT}$$` | Planetary Resource Deposits | `common/deposits/` |
+| `$$\textcolor{aqua}{RESOURCE}$$` | Strategic Trade Commodities | `common/strategic_resources/` |
+| `$$\textcolor{aqua}{MARKET}$$` | Galactic Market Configuration| `common/galactic_market/` |
+| `$$\textcolor{aqua}{ECONOMICCAT}$$`| Resource Modifier Category Rules| `common/economic_categories/` |
 
-## 1.9. 🗂️ Component Matrix: Gameplay Progression & Unlock Frameworks
+## 🗂️ Component Matrix: Fleet & System Rules
 
-Use these definitions when introducing progression paths, dynamic mechanics, and empire adjustments.
+Use these identifiers for the `<OBJECT_TYPE>` slot when declaring naval rules, system vectors, or logic overrides.
+
+| Acronym Key | Database Target Type | Paradox Directory Reference |
+| :--- | :--- | :--- |
+| `$$\textcolor{aqua}{STARBASE}$$` | Starbase Modules & Buildings| `common/starbase_modules/` |
+| `$$\textcolor{aqua}{RESOLUTION}$$` | Galactic Community Laws | `common/resolution_categories/` |
+| `$$\textcolor{aqua}{FLEETTEMPL}$$` | Automated Fleet Behavior Maps | `common/fleet_templates/` |
+| `$$\textcolor{aqua}{THREATTYPE}$$` | Inter-Empire Threat Metrics | `common/threat_types/` |
+| `$$\textcolor{aqua}{GAMERULE}$$` | Hardcoded Core Engine Laws | `common/game_rules/` |
+| `$$\textcolor{aqua}{MESSAGE}$$` | Diplomatic & Game Alerts | `common/message_types/` |
+| `$$\textcolor{aqua}{SOLSYSTEM}$$` | Star System Map Initializers | `common/solar_system_initializers/` |
+| `$$\textcolor{aqua}{SECTOR}$$` | Sector Cluster Infrastructure | `common/sectors/` |
+| `$$\textcolor{aqua}{CALENDAR}$$` | Game Ticking Speed Matrix | `common/game_speed/` |
+
+## 🗂️ Component Matrix: Unlock Elements & Council Systems
+
+Use these definitions when introducing character sheets, council positions, and development unlocks.
 
 | Acronym Key | Gameplay Component | Engine Registry Target |
 | :--- | :--- | :--- |
-| `EDICT` | Empire Decrees & Edicts | `common/edicts/` |
-| `DECISION` | Planetary Decisions | `common/decisions/` |
-| `SITUATION` | Dynamic Situation Engine | `common/situations/` |
-| `TECHNOLOGY` | Research Technologies | `common/technology/` |
-| `TRADITION` | Tradition Tree Branches | `common/traditions/` |
-| `PERK` | Ascension Perks Tree | `common/ascension_perks/` |
-| `CIVIC` | Government Empire Civics | `common/government/civics/` |
-| `ORIGIN` | Empire Starting Origins | `common/governments/origins/` |
-| `TRAIT` | Leader or Species Traits | `common/traits/` |
-| `RELIC` | Collectible Relics / Trophies | `common/relics/` |
-| `AGENDA` | Council Agenda Actions | `common/council_agendas/` |
+| `$$\textcolor{aqua}{EDICT}$$` | Empire Decrees & Edicts | `common/edicts/` |
+| `$$\textcolor{aqua}{DECISION}$$` | Planetary Long-Term Decisions| `common/decisions/` |
+| `$$\textcolor{aqua}{SITUATION}$$` | Dynamic Situation Framework | `common/situations/` |
+| `$$\textcolor{aqua}{SITUATIONMOD}$$`| Situation Modifier Categories| `common/situation_modifier_categories/` |
+| `$$\textcolor{aqua}{TECHNOLOGY}$$` | Research Technologies Tree | `common/technology/` |
+| `$$\textcolor{aqua}{TRADITION}$$` | Tradition Tree Branches | `common/traditions/` |
+| `$$\textcolor{aqua}{PERK}$$` | Ascension Perks Matrix | `common/ascension_perks/` |
+| `$$\textcolor{aqua}{CIVIC}$$` | Government Empire Civics | `common/government/civics/` |
+| `$$\textcolor{aqua}{ORIGIN}$$` | Empire Starting Origins | `common/governments/origins/` |
+| `$$\textcolor{aqua}{RELIC}$$` | Collectible Relics / Trophies | `common/relics/` |
+| `$$\textcolor{aqua}{COUNCILAGENDA}$$`| Council Agenda System Unlocks | `common/council_agendas/` |
+| `$$\textcolor{aqua}{MANDATE}$$` | Democratic Ruler Objectives | `common/mandates/` |
+| `$$\textcolor{aqua}{COUNCILPOSITION}$$`| Council Member Seat Types | `common/councilor_positions/` |
 
-## 1.10. 🗂️ Component Matrix: Exploration & Warfare Operations
+## 🗂️ Component Matrix: Leaders, Exploits, Diplomatic Treaties & Warfare Operations
 
-Use these definitions when creating planetary anomalies, cosmic storms, ship components, or spy actions.
+Use these definitions when designing characters, anomaly systems, ship modules, or spy actions.
 
 | Acronym Key | Gameplay Component | Engine Registry Target |
 | :--- | :--- | :--- |
-| `SPYOPERATION`| Espionage Operations | `common/espionage_operation_types/` |
-| `ASTRALRIFT` | Astral Rifts Mechanics | `common/astral_rifts/` |
-| `ANOMALY` | Exploration Space Anomalies | `common/anomalies/` |
-| `ARCHAEOLOGY` | Planetary Digsites Layers | `common/archaeological_sites/` |
-| `WEATHER` | Space Hazards / Cosmic Storms| `common/cosmic_storms/` |
-| `COMPONENT` | Ship Core/Utility Modules | `common/component_templates/` |
-| `CLOAKING` | Cloaking Module Rules | `common/component_templates/` |
-| `MEGABUILD` | Megastructure Construction Block| `common/megastructures/` |
-| `COUNCILOR` | Council Member Seats | `common/councilor_positions/` |
-| `FACTION` | Internal Pop Political Factions| `common/pop_factions/` |
+| `$$\textcolor{aqua}{LEADERROLE}$$` | Leadership Core Assignments | `common/leader_roles/` |
+| `$$\textcolor{aqua}{LEADERCLASS}$$`| Character Classes Modifiers | `common/leader_classes/` |
+| `$$\textcolor{aqua}{LEADERBACK}$$` | Leader Background Origins | `common/leader_backgrounds/` |
+| `$$\textcolor{aqua}{PERSONALITY}$$`| Leader Sheet Personality Traits| `common/leader_personality_traits/` |
+| `$$\textcolor{aqua}{TRAIT}$$` | Leader or Species Traits | `common/traits/` |
+| `$$\textcolor{aqua}{SPYOPERATION}$$`| Espionage Network Actions | `common/espionage_operation_types/` |
+| `$$\textcolor{aqua}{ASTRALRIFT}$$` | Astral Rifts Sub-Systems | `common/astral_rifts/` |
+| `$$\textcolor{aqua}{RIFTINHABIT}$$`| Astral Plane Entity Types | `common/rift_inhabitants/` |
+| `$$\textcolor{aqua}{ANOMALY}$$` | Exploration Space Anomalies | `common/anomalies/` |
+| `$$\textcolor{aqua}{ARCHAEOLOGY}$$` | Planetary Digsites Layers | `common/archaeological_sites/` |
+| `$$\textcolor{aqua}{SPECIALPROJ}$$`| Mid-Game Project Tech Trees | `common/special_projects/` |
+| `$$\textcolor{aqua}{WEATHER}$$` | Space Hazards / Cosmic Storms| `common/cosmic_storms/` |
+| `$$\textcolor{aqua}{WEAPONCOMP}$$` | Tactical Weapon Attachments | `common/component_templates/` |
+| `$$\textcolor{aqua}{UTILITYCOMP}$$`| Shield/Armor Utility Assets | `common/component_templates/` |
+| `$$\textcolor{aqua}{COMPONENTSET}$$`| Ship Module Structural Sets | `common/component_sets/` |
+| `$$\textcolor{aqua}{CLOAKING}$$` | Cloaking Module Framework Rules| `common/component_templates/` |
+| `$$\textcolor{aqua}{MEGABUILD}$$` | Megastructure Construct Stages| `common/megastructures/` |
+| `$$\textcolor{aqua}{FACTION}$$` | Internal Pop Political Groups | `common/pop_factions/` |
+| `$$\textcolor{aqua}{AGREEMENT}$$` | Subject Agreement Treaties | `common/agreements/` |
+| `$$\textcolor{aqua}{BAZAAR}$$` | Merchant Enclave Tradeposts | `common/bazaars/` |
 
-## 1.11. 🗂️ Context Matrix: Execution Scopes
+## 🗂️ Context Matrix: Execution Scopes (Entity Pointers - 1/2)
 
-Use these specific designators inside the `<USAGE_SCOPE>` slot to lock logic targets.
+Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script block contexts.
 
 | Acronym Key | Stellaris Engine Context | Scope Target Details |
 | :--- | :--- | :--- |
-| `NOSCOPE` | Absolute Global Space | Game Engine Root / Multiple Target Blocks |
-| `GLOBAL` | Galaxy Map Layer | Galaxy Setup / Star System Initializers |
-| `COUNTRY` | Sovereign Empire Focus | Government / Factions / Council |
-| `SECTOR` | Sub-Regional Administration | Core & Frontier Sector Layouts |
-| `SYSTEM` | Star System Coordinates | Solar Coordinates / Starbases |
-| `PLANET` | Celestial Worlds / Habitats | Planetary Surface Layer / Districts |
-| `MEGASTRUCTURE`| Megastructures Structures | Dyson Spheres / Ringworld Segments |
-| `FLEET` | Combined Flotillas | Organized Fleets / Armadas |
-| `SHIP` | Single Vessel Asset | Ship Hulls / Section Slot Math |
-| `LEADER` | Appointed Character Entities| Scientists / Admirals / Paragons |
-| `SPECIES` | Biological/Synthetic DNA | Species Archetypes / Subspecies |
-| `POP` | Working Class Subunits | Pop Jobs / Faction Strata |
-| `AGENTS` | Espionage Infiltration Units| Spy Networks / Assets |
-| `RIFTSPACE` | Astral Plane Layer Context | Rift Dimensions |
+| `$$\textcolor{orange}{NOSCOPE}$$` | Absolute Global Space | Game Engine Root / Multiple Target Blocks |
+| `$$\textcolor{orange}{GLOBAL}$$` | Galaxy Map Layer | Galaxy Setup / Star System Initializers |
+| `$$\textcolor{orange}{COUNTRY}$$` | Sovereign Empire Focus | Government / Sovereign Empires |
+| `$$\textcolor{orange}{COUNCIL}$$` | Imperial Central Government | Ruler Cabinets / Council Positions |
+| `$$\textcolor{orange}{SECTOR}$$` | Sub-Regional Administration | Core & Frontier Sector Layouts |
+| `$$\textcolor{orange}{SYSTEM}$$` | Star System Coordinates | Solar Coordinates / Starbases |
+| `$$\textcolor{orange}{PLANET}$$` | Celestial Worlds / Habitats | Planetary Surface Layer / Districts |
+| `$$\textcolor{orange}{MEGASTRUCTURE}$$`| Megastructures Structures | Dyson Spheres / Ringworld Segments |
+| `$$\textcolor{orange}{FLEET}$$` | Combined Flotillas | Organized Fleets / Armadas / Strike Groups |
+| `$$\textcolor{orange}{SHIP}$$` | Single Vessel Asset | Ship Hulls / Section Slot Math / Hangar Modules |
+| `$$\textcolor{orange}{LEADER}$$` | Appointed Character Entities| Scientists / Admirals / Paragons / Officials |
+| `$$\textcolor{orange}{SPECIES}$$` | Biological/Synthetic DNA | Species Archetypes / Subspecies Templates |
 
-## 1.12. 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS
+## 🗂️ Context Matrix: Execution Scopes (Systemic Pointers - 2/2)
+
+Use these explicit designators inside the `<USAGE_SCOPE>` slot to define scope logic targets.
+
+| Acronym Key | Stellaris Engine Context | Scope Target Details |
+| :--- | :--- | :--- |
+| `$$\textcolor{orange}{POP}$$` | Working Class Subunits | Pop Jobs / Faction Strata / Habitability |
+| `$$\textcolor{orange}{AGENTS}$$` | Espionage Infiltration Units| Asset Operations / Active Infiltrators |
+| `$$\textcolor{orange}{ESPIONAGE}$$` | Empire Intelligence Networks | Global Spy Network Containers |
+| `$$\textcolor{orange}{FEDERATION}$$` | Multilateral Alliances | Federation Types / Joint Level Progress |
+| `$$\textcolor{orange}{GALACTICCOMMUNITY}$$`| Galactic Senate Assembly | Senate Sanctions / Imperium Resolutions |
+| `$$\textcolor{orange}{ARCHAEOLOGICALSITE}$$`| Excavation Sites Context | Chapter Ticks / Site Modifiers |
+| `$$\textcolor{orange}{RIFTSPACE}$$` | Astral Plane Layer Context | Rift Dimensions / Astral Choices |
+
+> [!IMPORTANT]
+> **SCOPE VERIFICATION LAW**
+> Passing an event or effect call into an _invalid target scope context_ will immediately crash execution 
+> for that block or generate game engine "null pointer" exceptions in the background logs. 
+> Verify target contexts using the CWTools validation layer prior to branch commits.
+
+## 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS
 
 Stellaris uses highly specific file compilation algorithms. How you override base content 
 depends strictly on the **Folder Type**. Understanding these rules prevents broken scripts!
 
-### 1.12.1. 📊 Directory Loading Rules Table
+### 📊 Directory Loading Rules Table
 
 | Overriding Type | Logic Rule Definition | Paradox Folder/File Application |
 | :--- | :--- | :--- |
 | **FIOS** (First In Only Served) | The file loaded **first** via mod load order wins. Duplicate variables/keys processed later are entirely skipped. | Interface Asset files (`.gfx`), `common/graphical_culture/`, `common/scripted_variables/`, `common/scripted_localisation/`, `music/` |
-| **LIOS** (Last In Only Served) | The file loaded **last** via mod load order wins. Duplicate files completely replace earlier versions. | Game Rules (`common/game_rules/`), Scripted Triggers (`common/scripted_triggers/`) |
-| **Object Merging** | Individual entries inside distinct files append together. Duplicate specific internal block IDs overwrite using load priority. | `events/`, `common/buildings/`, `common/traits/`, `common/edicts/` |
+| **LIOS** (Last In Only Served) | The file loaded **last** via mod load order wins. Duplicate files completely replace earlier versions. | Scripted Triggers (`common/scripted_triggers/`), `common/threat_types/`, `common/leader_personality_traits/`, `common/fleet_templates/` |
+| **Object Merging** | Individual entries inside distinct files append together. Duplicate specific internal block IDs overwrite using load priority. | `events/`, `common/buildings/`, `common/traits/`, `common/edicts/`, `common/game_rules/` |
 
 > [!CAUTION]
-> **THE SCRIPTED LOGIC OVERWRITE TRAPS**
-> 1. `common/scripted_variables/` and `common/scripted_localisation/` are strictly **FIOS (First In Wins)**! To override values, your mod file name must load alphabetically prior to vanilla (e.g., prefix your file as `!_DEBCF_vars.txt`).
-> 2. `localisation/` overrides do not merge via simple file layout grouping. You MUST drop your key edits inside a nested **`localisation/replace/english/`** subfolder architecture to force the engine to switch to a reliable LIOS override logic path.
+> **THE REPLACEMENT DIRECTORY RULE (RED HIGH-PRIORITY)**
+> `localisation/` processing merges text keys non-destructively. Custom mod layout translation keys go in `localisation/english/` directly. 
+> To forcibly override or alter raw vanilla localization content strings, you MUST place your duplicate keys strictly within a nested **`localisation/replace/english/`** subfolder layout to call the engine's internal LIOS structural replacement routine.
 
-## 1.13. 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES
+## 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES
 
 Because folder compilation acts strictly on alphabetical order, your physical text 
 filenames dictate whether your mechanics apply before or after vanilla assets.
 
-### 1.13.1. 📁 Load Priority Filename Blueprints
+### 📁 Load Priority Filename Blueprints
 * **`!_DEBCF_core_variables.txt`**
-  * *Priority:* Absolute First (Wins FIOS directories).
-  * *Use Case:* Forcing global macro variables or scripted localisations to lock first.
+  * *Priority:* Absolute First.
+  * *Use Case:* Forcing global macro variables or scripted localisations to lock first via FIOS mechanics.
 * **`00_DEBCF_overrides.txt`**
   * *Priority:* Standard High Overrule.
   * *Use Case:* Ensuring custom definitions load cleanly prior to vanilla layout tables.
@@ -273,34 +297,61 @@ filenames dictate whether your mechanics apply before or after vanilla assets.
   * *Priority:* Standard Native.
   * *Use Case:* Normal assets (Events, Unlocks, Situations) that append without overwriting.
 * **`z_DEBCF_extensible_framework.txt`** or **`zz_DEBCF_ui_core.txt`**
-  * *Priority:* Dead Last / Submissive Load Order position.
-  * *Use Case 1 (Extension Compatibility):* Intentionally letting patch mods, sub-mods, or companion frameworks overwrite your custom elements.
-  * *Use Case 2 (Dynamic Interoperability):* Using high-priority mods to populate `GLOBALVAR` flags or register distinct `INLINE` scripts. Lower-priority framework files loaded last can check for these flags at runtime and dynamically adjust layouts, scale interface components, or switch fallback scripting paths depending on the player's active mod list.
+  * *Priority:* Dead Last / Lower Override Priority.
+  * *Use Case 1 (Modular Extensibility):* Intentionally allowing sub-mods, compatibility patches, or companion frameworks to overwrite your baseline functions.
+  * *Use Case 2 (Dynamic Interaction Loops):* High-priority mods populate global variables or flag triggers. Your low-priority base file, loading last, scans for their presence at runtime to alter script execution paths or scale specific interface frames automatically.
 
-## 1.14. 💡 Comprehensive Blueprint Examples Across Mod Layers
+## 🗤 ADVANCED LOCALISATION STRATEGY FOR FRAMEWORKS
 
-### 1.14.1. Technical Framework & Explorations
-* `namespace = DEBCF_EVENT_COUNTRY_nanite_collapse`
-* `DEBCF_EVENTCHAIN_COUNTRY_synth_rebellion_chain`
-* `DEBCF_ANOMALY_SYSTEM_broken_dyson_sphere`
-* `DEBCF_WEATHER_GLOBAL_cosmic_hyperflare_storm`
-* `spriteType = { name = "DEBCF_GFX_NOSCOPE_crisis_icon" texturefile = "..." }`
-* `custom_ui = "DEBCF_GUI_NOSCOPE_market_terminal"`
-* `DEBCF_LOCALISATION_NOSCOPE_mod_version_label:0 "v1.4.0 Build"`
-* `DEBCF_SCRIPTEDLOC_GLOBAL_get_emperor_pronoun`
-* `@DEBCF_GLOBALVAR_GLOBAL_hyperlane_cooldown = 15`
+Because **DEBCF** acts as a structural framework, localization strings must remain modular so child mods 
+or integration expansions can dynamically pull or format content blocks safely. 
 
-### 1.14.2. Economy, Unlocks, & Politics
-* `DEBCF_BUILDING_PLANET_quantum_manufacturing_hub`
-* `DEBCF_RESOURCE_GLOBAL_dark_essence`
-* `DEBCF_MARKET_GLOBAL_contraband_trade_hub`
-* `DEBCF_SITUATION_COUNTRY_android_rebellion`
-* `DEBCF_TECHNOLOGY_NOSCOPE_dark_matter_harvesting`
-* `DEBCF_CIVIC_COUNTRY_corporate_slavers`
-* `DEBCF_ORIGIN_COUNTRY_shattered_homeworld`
-* `DEBCF_RELIC_COUNTRY_matrix_core`
-* `DEBCF_SPYOPERATION_AGENTS_sabotage_starbase_thrusters`
-* `DEBCF_ASTRALRIFT_RIFTSPACE_forgotten_void_nexus`
-* `DEBCF_MEGABUILD_GLOBAL_stellar_lifter_stage_one`
-* `DEBCF_COMPONENT_SHIP_tachyon_shroud_generator`
-* `DEBCF_FACTION_COUNTRY_synthetic_supremacists`
+### 🗂️ Contextual Suffix Blueprint Blueprint
+When building out translation arrays inside your `.yml` files, adhere to these structural suffixes for text keys:
+
+*   **`_name`** -> Absolute display title of the game database entity.
+    * *Example:* `DEBCF_CIVIC_COUNTRY_synthetic_purifiers_name:0 "Synthetic Purifiers"`
+*   **`_desc`** -> Long-form narrative history or structural flavor description.
+    * *Example:* `DEBCF_ORIGIN_COUNTRY_shattered_homeworld_desc:0 "A dying world forces immediate mechanical adaptation."`
+*   **`_tooltip`** -> Dynamic mouseover text displaying mechanics, weights, or requirements.
+    * *Example:* `DEBCF_PERK_NOSCOPE_voidborn_architects_tooltip:0 "Unlocks structural frame algorithms."`
+*   **`_delayed`** -> Delayed secondary popups providing background lore for choices.
+    * *Example:* `DEBCF_EVENT_COUNTRY_nanite_collapse_delayed:0 "The diagnostic matrix registers a cascading system break."`
+*   **`_error`** -> <ins>Underlined Red warning alert fallback layouts</ins> triggered when a framework operation fails.
+    * *Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: DEBCF Framework dependency array corrupted!§!"`
+
+## 🔌 DYNAMIC INTEROPERABILITY & MOD DETECTION LOOPS
+
+Using our lower priority alphabetical overrides (`z_DEBCF_` / `zz_DEBCF_`), the framework can dynamically scale, 
+re-route scripting chains, or inject UI elements depending on what other mods are active in a player's playset.
+
+### 🗺️ Using Scripted Variables & Inline Scripts for Mod Compatibility
+Convention is **1** for a present mod, **0** for an absent mod. These variables can be used to create content conditional on other mods as follows (credit to **TTFTCUTS** from the _Stellaris Modding Den_ Discord Server for this invention):
+
+```text
+inline_script = {
+    script = example_conditional_script
+    CASE = @example_mod_compat_var
+}
+```
+
+In `common/inline_scripts/example_conditional_script.txt`:
+```text
+inline_script = example_conditional_script_$CASE$
+```
+
+In `common/inline_scripts/example_conditional_script_1.txt`:
+```text
+# script (possibly blank) to include if the mod is present
+```
+
+In `common/inline_scripts/example_conditional_script_0.txt`:
+```text
+# script (possibly blank) to include if the mod is absent
+```
+
+More complicated logic is also possible:
+```text
+CASE = @[1-(example_mod_compat_var * example_mod_compat_var_2)]
+```
+This would implement case 1 if neither of two mods was present and case 0 otherwise, for example. Some mods use flexible generic conditional scripts which also take a `CONTENTS` parameter containing the script to implement in case 1; Scripted Trigger undercoat provides one such set of generic conditional scripts in the `stu` subfolder.
