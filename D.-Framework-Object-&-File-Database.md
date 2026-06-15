@@ -1,6 +1,28 @@
 # Table of Contents
 
 <!-- toc -->
+
+- [1. Developer Code Conventions: DEBCF Mod Project](#1-developer-code-conventions-debcf-mod-project)
+  * [1.1. 📌 Global Prefix Rule](#11-%F0%9F%93%8C-global-prefix-rule)
+    + [1.1.1. Core Rules](#111-core-rules)
+  * [1.2. ⚖️ MANDATORY DEVELOPMENT CORE RULES](#12-%E2%9A%96%EF%B8%8F-mandatory-development-core-rules)
+  * [1.3. 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS](#13-%F0%9F%92%A1-best-practice-naming-scheme-recommendations)
+  * [1.4. ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS](#14-%E2%9A%A0%EF%B8%8F-critical-engine-limitations--design-warnings)
+  * [1.5. 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES](#15-%F0%9F%90%A7-critical-cross-platform-compatibility-rules)
+  * [1.6. 🗂️ Component Matrix: Logic Foundations](#16-%F0%9F%97%82%EF%B8%8F-component-matrix-logic-foundations)
+  * [1.7. 🗂️ Component Matrix: Technical Foundations](#17-%F0%9F%97%82%EF%B8%8F-component-matrix-technical-foundations)
+  * [1.8. 🗂️ Component Matrix: Structural Databases](#18-%F0%9F%97%82%EF%B8%8F-component-matrix-structural-databases)
+  * [1.9. 🗂️ Component Matrix: Gameplay Progression & Unlock Frameworks](#19-%F0%9F%97%82%EF%B8%8F-component-matrix-gameplay-progression--unlock-frameworks)
+  * [1.10. 🗂️ Component Matrix: Exploration & Warfare Operations](#110-%F0%9F%97%82%EF%B8%8F-component-matrix-exploration--warfare-operations)
+  * [1.11. 🗂️ Context Matrix: Execution Scopes](#111-%F0%9F%97%82%EF%B8%8F-context-matrix-execution-scopes)
+  * [1.12. 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS](#112-%F0%9F%94%84-understanding-engine-overriding-mechanisms)
+    + [1.12.1. 📊 Directory Loading Rules Table](#1121-%F0%9F%93%8A-directory-loading-rules-table)
+  * [1.13. 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES](#113-%F0%9F%94%84-important-mod-load-order-filename-strategies)
+    + [1.13.1. 📁 Load Priority Filename Blueprints](#1131-%F0%9F%93%81-load-priority-filename-blueprints)
+  * [1.14. 💡 Comprehensive Blueprint Examples Across Mod Layers](#114-%F0%9F%92%A1-comprehensive-blueprint-examples-across-mod-layers)
+    + [1.14.1. Technical Framework & Explorations](#1141-technical-framework--explorations)
+    + [1.14.2. Economy, Unlocks, & Politics](#1142-economy-unlocks--politics)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -19,25 +41,25 @@ The DEBCF uses a mix of `Scripted Effects`/`Triggers` -that uses the 1st Naming 
 
 TODO
 
-# Developer Code Conventions: DEBCF Mod Project
+# 1. Developer Code Conventions: DEBCF Mod Project
 
 Welcome to the centralized naming database layout for the **DEBCF** Mod Project. 
 To guarantee modular stability, maximize human readability during cross-team debugging, 
 and fully eliminate mod compatibility file-overwrite conflicts, follow this structure.
 
-## 📌 Global Prefix Rule
+## 1.1. 📌 Global Prefix Rule
 Every script filename, dynamic variable pointer, custom user interface element, and localized text key 
 MUST adhere to this precise layout:
 
 `DEBCF_<OBJECT_TYPE>_<USAGE_SCOPE>_<detailed_purpose>`
 
-### Core Rules
+### 1.1.1. Core Rules
 1. **Case Contrast Requirement:** Structural metadata keys (`DEBCF`, `OBJECT_TYPE`, `USAGE_SCOPE`) 
    MUST stay strictly UPPERCASE. The trailing `detailed_purpose` custom logic string MUST be lowercase.
 2. **No Segment Chaining Underscores:** Do not use internal underscores inside tags (use `GLOBALVAR`, not `GLOBAL_VAR`). 
    Underscores are reserved strictly to separate the main modular segments.
 
-## ⚖️ MANDATORY DEVELOPMENT CORE RULES
+## 1.2. ⚖️ MANDATORY DEVELOPMENT CORE RULES
 
 To ensure flawless runtime execution, every developer on the **DEBCF** project 
 must adhere to these engine stability laws:
@@ -51,7 +73,7 @@ must adhere to these engine stability laws:
 4. **Trigger Validation:** Every custom `EFFECT` script that manipulates economy values or moves fleets 
    MUST be wrapped in an explicit `TRIGGER` validation block to prevent sudden crash-to-desktop errors.
 
-## 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS
+## 1.3. 💡 BEST PRACTICE NAMING SCHEME RECOMMENDATIONS
 
 > [!NOTE]
 > **THE TRAILING ACTION ANCHOR**
@@ -71,7 +93,7 @@ must adhere to these engine stability laws:
 > Sticking to single underscores ensures clean parsing by third-party syntax tools like CWTools 
 > and keeps your code visually uncluttered, maximizing your total character budget headroom.
 
-## ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS
+## 1.4. ⚠️ CRITICAL ENGINE LIMITATIONS & DESIGN WARNINGS
 
 > [!WARNING]
 > **THE 64-CHARACTER MEMORY TRUNCATION CLIFF**
@@ -93,7 +115,7 @@ must adhere to these engine stability laws:
 > * **Good Structure:** `DEBCF_EVENT_COUNTRY_fleet_spawn`
 > * **Bad Structure:** `DEBCF_EVENT_COUNTRY_spawn_a_fleet`
 
-## 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES
+## 1.5. 🐧 CRITICAL CROSS-PLATFORM COMPATIBILITY RULES
 
 Because many players use Linux or Steam Deck (SteamOS), your code must adhere to strict filesystem constraints. 
 Windows is case-insensitive, while Linux is aggressively case-sensitive.
@@ -111,7 +133,7 @@ Windows is case-insensitive, while Linux is aggressively case-sensitive.
 > Vanilla parsing compilation on Linux treats raw UTF-8 files as unreadable garbage, causing layout strings to break 
 > and display raw code anchors to the player. Enforce UTF-8 with BOM inside your text editor.
 
-## 🗂️ Component Matrix: Logic Foundations
+## 1.6. 🗂️ Component Matrix: Logic Foundations
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring baseline engine rules.
 
@@ -128,7 +150,7 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring b
 | `LOCALISATION`| General Localisation Strings | `localisation/` |
 | `SCRIPTEDLOC` | Dynamic Script Localisation | `common/scripted_localisation/` |
 
-## 🗂️ Component Matrix: Technical Foundations
+## 1.7. 🗂️ Component Matrix: Technical Foundations
 
 Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring art assets or runtime data blocks.
 
@@ -145,7 +167,7 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring a
 | `TEMPTARGET` | Temporary Event Target | Volatile block-isolated pointer memory |
 | `EVENTCHAIN` | Event Chain Tracking Blocks | `common/event_chains/` |
 
-## 🗂️ Component Matrix: Structural Databases
+## 1.8. 🗂️ Component Matrix: Structural Databases
 
 Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infrastructure.
 
@@ -161,7 +183,7 @@ Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infras
 | `STARBASE` | Starbase Modules & Buildings| `common/starbase_modules/` |
 | `RESOLUTION` | Galactic Community Laws | `common/resolution_categories/` |
 
-## 🗂️ Component Matrix: Gameplay Progression & Unlock Frameworks
+## 1.9. 🗂️ Component Matrix: Gameplay Progression & Unlock Frameworks
 
 Use these definitions when introducing progression paths, dynamic mechanics, and empire adjustments.
 
@@ -179,7 +201,7 @@ Use these definitions when introducing progression paths, dynamic mechanics, and
 | `RELIC` | Collectible Relics / Trophies | `common/relics/` |
 | `AGENDA` | Council Agenda Actions | `common/council_agendas/` |
 
-## 🗂️ Component Matrix: Exploration & Warfare Operations
+## 1.10. 🗂️ Component Matrix: Exploration & Warfare Operations
 
 Use these definitions when creating planetary anomalies, cosmic storms, ship components, or spy actions.
 
@@ -196,7 +218,7 @@ Use these definitions when creating planetary anomalies, cosmic storms, ship com
 | `COUNCILOR` | Council Member Seats | `common/councilor_positions/` |
 | `FACTION` | Internal Pop Political Factions| `common/pop_factions/` |
 
-## 🗂️ Context Matrix: Execution Scopes
+## 1.11. 🗂️ Context Matrix: Execution Scopes
 
 Use these specific designators inside the `<USAGE_SCOPE>` slot to lock logic targets.
 
@@ -217,12 +239,12 @@ Use these specific designators inside the `<USAGE_SCOPE>` slot to lock logic tar
 | `AGENTS` | Espionage Infiltration Units| Spy Networks / Assets |
 | `RIFTSPACE` | Astral Plane Layer Context | Rift Dimensions |
 
-## 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS
+## 1.12. 🔄 UNDERSTANDING ENGINE OVERRIDING MECHANISMS
 
 Stellaris uses highly specific file compilation algorithms. How you override base content 
 depends strictly on the **Folder Type**. Understanding these rules prevents broken scripts!
 
-### 📊 Directory Loading Rules Table
+### 1.12.1. 📊 Directory Loading Rules Table
 
 | Overriding Type | Logic Rule Definition | Paradox Folder/File Application |
 | :--- | :--- | :--- |
@@ -235,12 +257,12 @@ depends strictly on the **Folder Type**. Understanding these rules prevents brok
 > 1. `common/scripted_variables/` and `common/scripted_localisation/` are strictly **FIOS (First In Wins)**! To override values, your mod file name must load alphabetically prior to vanilla (e.g., prefix your file as `!_DEBCF_vars.txt`).
 > 2. `localisation/` overrides do not merge via simple file layout grouping. You MUST drop your key edits inside a nested **`localisation/replace/english/`** subfolder architecture to force the engine to switch to a reliable LIOS override logic path.
 
-## 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES
+## 1.13. 🔄 IMPORTANT: MOD LOAD ORDER FILENAME STRATEGIES
 
 Because folder compilation acts strictly on alphabetical order, your physical text 
 filenames dictate whether your mechanics apply before or after vanilla assets.
 
-### 📁 Load Priority Filename Blueprints
+### 1.13.1. 📁 Load Priority Filename Blueprints
 * **`!_DEBCF_core_variables.txt`**
   * *Priority:* Absolute First (Wins FIOS directories).
   * *Use Case:* Forcing global macro variables or scripted localisations to lock first.
@@ -255,9 +277,9 @@ filenames dictate whether your mechanics apply before or after vanilla assets.
   * *Use Case 1 (Extension Compatibility):* Intentionally letting patch mods, sub-mods, or companion frameworks overwrite your custom elements.
   * *Use Case 2 (Dynamic Interoperability):* Using high-priority mods to populate `GLOBALVAR` flags or register distinct `INLINE` scripts. Lower-priority framework files loaded last can check for these flags at runtime and dynamically adjust layouts, scale interface components, or switch fallback scripting paths depending on the player's active mod list.
 
-## 💡 Comprehensive Blueprint Examples Across Mod Layers
+## 1.14. 💡 Comprehensive Blueprint Examples Across Mod Layers
 
-### 1. Technical Framework & Explorations
+### 1.14.1. Technical Framework & Explorations
 * `namespace = DEBCF_EVENT_COUNTRY_nanite_collapse`
 * `DEBCF_EVENTCHAIN_COUNTRY_synth_rebellion_chain`
 * `DEBCF_ANOMALY_SYSTEM_broken_dyson_sphere`
@@ -268,7 +290,7 @@ filenames dictate whether your mechanics apply before or after vanilla assets.
 * `DEBCF_SCRIPTEDLOC_GLOBAL_get_emperor_pronoun`
 * `@DEBCF_GLOBALVAR_GLOBAL_hyperlane_cooldown = 15`
 
-### 2. Economy, Unlocks, & Politics
+### 1.14.2. Economy, Unlocks, & Politics
 * `DEBCF_BUILDING_PLANET_quantum_manufacturing_hub`
 * `DEBCF_RESOURCE_GLOBAL_dark_essence`
 * `DEBCF_MARKET_GLOBAL_contraband_trade_hub`
