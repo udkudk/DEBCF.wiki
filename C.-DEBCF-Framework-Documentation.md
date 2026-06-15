@@ -36,17 +36,11 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# 1. The Name Scheme for Objects and Files in DEBCF
+# 1. The Name Scheme for Files and Objects in DEBCF
 
-The DEBCF uses the same File Name scheme everywhere.
+The DEBCF uses the same File & Name scheme everywhere.
 
-It however has 2 different Object Name schemes:
-* a very easy to understand Name Scheme that's designed for use by other Mods that uses this Framework's features
-* a more complex and longer Name Scheme to enable the Framework Developers to understand the Object Type, Usage Scopes and Purpose with a glance
-
-The DEBCF uses a mix of `Scripted Effects`/`Triggers` -that uses the 1st Naming Scheme- etc to prevent the Other Mod's developers from interfacing with this Second type of Objects directly.
-
-For more details, please read the [D. Framework Object & File Database](https://github.com/udkudk/DEBCF/wiki/D.-Framework-Object-&-File-Database) wiki page.
+You can see The Database of all existing Files and Objects in [D. Framework Object & File Database](https://github.com/udkudk/DEBCF/wiki/D.-Framework-Object-&-File-Database) wiki page.
 
 ## 1.1. Developer Code Conventions: DEBCF Mod Project
 
