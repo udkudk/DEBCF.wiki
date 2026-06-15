@@ -26,7 +26,6 @@
     + [1.17.1. Contextual Suffix Blueprint Blueprint](#1171-contextual-suffix-blueprint-blueprint)
   * [1.18. Dynamic Interoperability and Mod Detection Loops](#118-dynamic-interoperability-and-mod-detection-loops)
     + [1.18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility](#1181-using-scripted-variables-and-inline-scripts-for-mod-compatibility)
-- [4. TODO](#4-todo)
 
 <!-- tocstop -->
 
@@ -358,6 +357,3 @@ More complicated logic is also possible:
 CASE = @[1-(example_mod_compat_var * example_mod_compat_var_2)]
 ```
 This would implement case 1 if neither of two mods was present and case 0 otherwise, for example. Some mods use flexible generic conditional scripts which also take a `CONTENTS` parameter containing the script to implement in case 1; Scripted Trigger undercoat provides one such set of generic conditional scripts in the `stu` subfolder.
-
-
-# 4. TODO
