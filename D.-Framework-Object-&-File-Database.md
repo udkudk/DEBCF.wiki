@@ -311,20 +311,20 @@ Because **DEBCF** acts as a structural framework, localization strings must rema
 ### 1.16.1. Contextual Suffix Blueprint Blueprint
 When building out translation arrays inside your `.yml` files, adhere to these structural suffixes for text keys:
 
-$$\text{\textcolor{cyan}{\_name \space \rightarrow}}$$ Display title of the game database entity.
-* *Example:* `DEBCF_CIVIC_COUNTRY_synthetic_purifiers_name:0 "Synthetic Purifiers"`
+* $$\textnormal{\textcolor{cyan}{\\_name}} \normalsize \rightarrow$$ Display title of the game database entity.
+*Example:* `DEBCF_CIVIC_COUNTRY_synthetic_purifiers_name:0 "Synthetic Purifiers"`
 
-$$\text{\textcolor{cyan}{\_desc \space \rightarrow}}$$ Long-form narrative history or structural flavor description.
-* *Example:* `DEBCF_ORIGIN_COUNTRY_shattered_homeworld_desc:0 "A world forces mechanical adaptation."`
+* $$\textnormal{\textcolor{cyan}{\\_desc}} \normalsize \rightarrow$$ Long-form narrative history or structural flavor description.
+*Example:* `DEBCF_ORIGIN_COUNTRY_shattered_homeworld_desc:0 "A world forces mechanical adaptation."`
 
-$$\text{\textcolor{cyan}{\_tooltip \space \rightarrow}}$$ Dynamic mouseover text displaying mechanics or requirements.
-* *Example:* `DEBCF_PERK_NOSCOPE_voidborn_architects_tooltip:0 "Unlocks structural frame algorithms."`
+* $$\textnormal{\textcolor{cyan}{\\_tooltip}} \normalsize \rightarrow$$ Dynamic mouseover text displaying mechanics or requirements.
+*Example:* `DEBCF_PERK_NOSCOPE_voidborn_architects_tooltip:0 "Unlocks structural frame algorithms."`
 
-$$\text{\textcolor{cyan}{\_delayed \space \rightarrow}}$$ Delayed secondary popups providing background lore for choices.
-* *Example:* `DEBCF_EVENT_COUNTRY_nanite_collapse_delayed:0 " Cascading system break registered."`
+* $$\textnormal{\textcolor{cyan}{\\_delayed}} \normalsize \rightarrow$$ Delayed secondary popups providing background lore for choices.
+*Example:* `DEBCF_EVENT_COUNTRY_nanite_collapse_delayed:0 " Cascading system break registered."`
 
-$$\text{\textcolor{red}{\_error \space \rightarrow}}$$ Warning alert fallback layouts triggered when a framework operation fails.
-* *Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: dependency array corrupted!§!"`
+* $$\textnormal{\textcolor{cyan}{\\_error}} \normalsize \rightarrow$$ Warning alert fallback layouts triggered when a framework operation fails.
+*Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: dependency array corrupted!§!"`
 
 ## 1.17. Dynamic Interoperability and Mod Detection Loops
 
