@@ -2,7 +2,7 @@
 
 <!-- toc -->
 
-- [1. The Name Scheme for Objects and Files in DEBCF](#1-the-name-scheme-for-objects-and-files-in-debcf)
+- [1. The Name Scheme for Files and Objects in DEBCF](#1-the-name-scheme-for-files-and-objects-in-debcf)
   * [1.1. Developer Code Conventions: DEBCF Mod Project](#11-developer-code-conventions-debcf-mod-project)
   * [1.2. Prefix Global Architecture Rule](#12-prefix-global-architecture-rule)
     + [1.2.1. Core Rules](#121-core-rules)
