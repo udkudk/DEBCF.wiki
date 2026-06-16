@@ -726,3 +726,861 @@ This layer houses the structural database entry types that define policies, buil
 >    | Build Limit Type: | [Define construction rule caps: planet execution maximums or capital requirements] |
 >    | Details: | [Log construction timelines, planetary requirement condition statements, and structural functionality updates.] |
 > ```
+
+# 2. Structural Databases: Progress, Unlocks & Galactic Leadership Matrix
+This layer governs the structural object types handling government form choices, tree pathways, technology gating indices, and galactic character traits.
+
+## Government Authority Civics (CIVIC)
+* Paradox Target Directory: `common/governments/civics/`
+* Rule Reminder: Checked at empire validation boundaries. Swapping custom civics mid-game requires variable cleanup sequences to prevent empire modifier caching errors.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_CIVIC_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/governments/civics/DEBCF_civics.txt` |
+>     | Pick Requirement: | Authority checks and trait condition blocks |
+>     | Empire Modifier: | Modifiers yielding unity bonuses or assembly scales |
+>     | AI Pick Weight: | Value sorting parameters guiding AI choices |
+>     | Details: | Cultural or political trait signatures applied at empire construction or reform screens to alter system logic. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_CIVIC_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/governments/civics/DEBCF_civics.txt` |
+>    | Pick Requirement: | [List ethics or authority limits needed to validate availability] |
+>    | Empire Modifier: | [Specify scalar bonuses added globally to the country scope] |
+>    | AI Pick Weight: | [Define base weight rules adjusted by current ethics conditions] |
+>    | Details: | [Detail localized resource outputs change matrices, custom government types unlocked, and mechanic switches.] |
+> ```
+
+## Scientific Tree Advancements (TECHNOLOGY)
+* Paradox Target Directory: `common/technology/`
+* Rule Reminder: Uses objective tree configurations. Assigning deep tier flags without configuring weight modifiers will cause technology alternative selection arrays to freeze.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_TECHNOLOGY_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/technology/DEBCF_tech.txt` |
+>     | Tech Area Tier: | Physics / Society / Engineering tier level categories |
+>     | Research Price: | Foundational point requirement baseline factors |
+>     | Feature Unlock: | Buildings, space modules, or system traits gated by completion |
+>     | Details: | Structural research nodes mapped directly to weight-based selection pools that control empire tech progress pacing. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_TECHNOLOGY_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/technology/DEBCF_tech.txt` |
+>    | Tech Area Tier: | [Specify area and tier index numerical constraints: e.g., engineering, tier = 3] |
+>    | Research Price: | [Define baseline research cost scalar requirements] |
+>    | Feature Unlock: | [List building keys or component templates unlocked by this node] |
+>    | Details: | [Document background weight factors, prerequisite dependencies tree logic, and feature flags enabled.] |
+> ```
+
+## Ideological Trait Progression Trees (TRADITION)
+* Paradox Target Directory: `common/traditions/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_TRADITION_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/traditions/DEBCF_traditions.txt` |
+>     | Category Block: | Associated tree grouping matrix anchors |
+>     | Node Grid Vector: | Positional rendering index variables inside layouts |
+>     | Modifier Yield: | Node validation rewards applied upon purchase checks |
+>     | Details: | Sequential unlock slots grouped inside structural ideological categories that shape mid-game economy and defense specializations. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_TRADITION_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/traditions/DEBCF_traditions.txt` |
+>    | Category Block: | [Reference matching parent tree template structure identifiers] |
+>    | Node Grid Vector: | [Define UI interface display coordinates inside the tree grid context] |
+>    | Modifier Yield: | [List bonuses enabled once purchased via internal code effects] |
+>    | Details: | [Outline tree structure connectivity limits, completion condition blocks, and specific asset hooks.] |
+> ```
+
+## Ultimate Evolutionary Achievements (PERK)
+* Paradox Target Directory: `common/ascension_perks/`
+* Rule Reminder: Tradition completion limits must validate safely before the engine clears an slot for selection parameters.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_PERK_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/ascension_perks/DEBCF_perks.txt` |
+>     | Prerequisite Tech: | Technology gating items checked for validation |
+>     | Dynamic AI Choice: | Weight adjustments scoring current interstellar threats |
+>     | Global Shift Mod: | High-level modifier blocks tracking empire mechanics |
+>     | Details: | Strategic choices that grant sweeping empire modifiers, reveal custom mega-infrastructure options, or reshape species biology models. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_PERK_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/ascension_perks/DEBCF_perks.txt` |
+>    | Prerequisite Tech: | [List technology object signatures checked prior to option boots] |
+>    | Dynamic AI Choice: | [Define value modifiers steering AI choices towards this target] |
+>    | Global Shift Mod: | [Specify high-level country parameters altered globally] |
+>    | Details: | [Document path adjustments tracking species changes, diplomatic option modifications, and logic unlocks.] |
+> ```
+
+## Generational Civilization Origins (ORIGIN)
+* Paradox Target Directory: `common/governments/origins/`
+* Rule Reminder: Hardcoded starting parameters restrict empires to exactly one single origin slot. Duplicate selections generate immediate game startup crashes.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_ORIGIN_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/governments/origins/DEBCF_origins.txt` |
+>     | System Generation: | Linked system initializer map blueprints |
+>     | Species Alteration: | Hardcoded trait combinations forced upon startup traits |
+>     | Mod Description Key: | Localization pointers routing intro screen summaries |
+>     | Details: | Foundational world-history settings that build starting planet matrices, map stellar neighborhoods, and configure early game story elements. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_ORIGIN_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/governments/origins/DEBCF_origins.txt` |
+>    | System Generation: | [Reference valid system initializer target IDs used for home mapping] |
+>    | Species Alteration: | [List forced trait records locked during nation setup screens] |
+>    | Mod Description Key: | [Link localization keys storing introduction interface text strings] |
+>    | Details: | [Outline starting modifier changes, AI country layout limits, and initial story event routines.] |
+> ```
+
+## Exotic Historical Treasures (RELIC)
+* Paradox Target Directory: `common/relics/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_RELIC_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/relics/DEBCF_relics.txt` |
+>     | Passive Modifier: | Ongoing country bonus values activated permanently |
+>     | Triumph Upkeep Cost: | Material investment consumed during manual activations |
+>     | Triumph Benefit: | Instant temporary boost logic sequences or resource gains |
+>     | Details: | Rare artifacts tracked via custom collection menus, offering continuous passive bonuses and powerful short-term effects when manually activated. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_RELIC_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/relics/DEBCF_relics.txt` |
+>    | Passive Modifier: | [List permanent bonus changes applied upon addition to item cache] |
+>    | Triumph Upkeep Cost: | [Specify cooldown price: e.g., unity = 500, minor_artifacts = 50] |
+>    | Triumph Benefit: | [Detail the short-term event logic or stockpile updates executed] |
+>    | Details: | [Document dynamic background collection counts constraints, asset illustration maps, and unlock sites.] |
+> ```
+
+## Imperial Ministry Objectives (COUNCILAGENDA)
+* Paradox Target Directory: `common/council_agendas/`
+* Rule Reminder: Agendas run on a multi-year preparation timeline. Setting excessive progress cost thresholds without balancing agenda speed modifiers will cause the AI to stall its government pacing.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_COUNCILAGENDA_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/council_agendas/DEBCF_agendas.txt` |
+>     | Preparation Weight: | Base progress requirement modifier constants |
+>     | Active Modifier: | Mid-term country bonuses applied during execution |
+>     | Finish Effect: | Permanent modifier scales or immediate resource dumps |
+>     | Details: | Long-term legislative objectives selected within the government council menu, altering empire performance dynamics over a fixed cycle. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_COUNCILAGENDA_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/council_agendas/DEBCF_agendas.txt` |
+>    | Preparation Weight: | [Define base activation cost factor adjustments] |
+>    | Active Modifier: | [List temporary scalar bonuses active while agenda is rolling] |
+>    | Finish Effect: | [Detail specific code blocks or resource updates triggered on unlock] |
+>    | Details: | [Outline selection prerequisites, AI priority criteria, and tracking localization logs.] |
+> ```
+
+## Ruler Election Platforms (MANDATE)
+* Paradox Target Directory: `common/mandates/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_MANDATE_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/mandates/DEBCF_mandates.txt` |
+>     | Verification Script: | Condition triggers evaluated at election cycle ends |
+>     | Success Payout: | Unity metrics or resource stockpile awards |
+>     | Government Restriction: | Democratic or electoral authority constraint filters |
+>     | Details: | Societal promises generated by elected state leaders, rewarding the empire upon successful completion of specified infrastructure or system criteria. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_MANDATE_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/mandates/DEBCF_mandates.txt` |
+>    | Verification Script: | [Specify trigger metrics checked: e.g., building_count >= 4] |
+>    | Success Payout: | [Define resource block modifications rewarded upon resolution checks] |
+>    | Government Restriction: | [Set matching political authority profile tracking tokens] |
+>    | Details: | [Document setup configurations, tracking flags, and failure penalties.] |
+> ```
+
+## Strategic Cabinet Seating (COUNCILPOSITION)
+* Paradox Target Directory: `common/councilor_positions/`
+* Rule Reminder: Council positions scale their bonuses directly based on the assigned leader's raw skill level. Ensure fallback traits are specified to prevent blank fields on UI panels.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_COUNCILPOSITION_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/councilor_positions/DEBCF_positions.txt` |
+>     | Cabinet Class: | Civic-dependent or authority-dependent visibility triggers |
+>     | Base Modifier: | Flat empire enhancements active while chair is filled |
+>     | Scale Modifier: | Multiplier values calculation per leader level point |
+>     | Details: | Ministerial chairs inside the government interface, granting scaling bonuses determined by the traits and levels of assigned leaders. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_COUNCILPOSITION_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/councilor_positions/DEBCF_positions.txt` |
+>    | Cabinet Class: | [Define structural requirements: e.g., unlocked by specific civic] |
+>    | Base Modifier: | [List flat static bonuses active upon assignment completion] |
+>    | Scale Modifier: | [Specify character level scale factors: e.g., modifier * councilor_level] |
+>    | Details: | [Outline fallback character assignment options, replacement cooldown boundaries, and localization setups.] |
+> ```
+
+# Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix
+This final infrastructure database layer handles character behaviors, operational espionage trees, space combat mechanics, anomalies, and galaxy features.
+
+## Dynamic Character Functions (LEADERROLE)
+* Paradox Target Directory: `common/leader_roles/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_LEADERROLE_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/leader_roles/DEBCF_roles.txt` |
+>     | Valid Assignment: | Entity task destinations limits (Fleets / Sectors / Science) |
+>     | UI Frame Anchor: | Texture coordinate offsets inside portrait windows |
+>     | Core Target Group: | Base level trait selection bucket index allocations |
+>     | Details: | Behavioral role frameworks assigning specialized traits, positioning filters, and core responsibilities to recruited characters. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_LEADERROLE_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/leader_roles/DEBCF_roles.txt` |
+>    | Valid Assignment: | [Specify permitted assignments: e.g., ship commands, planet oversight] |
+>    | UI Frame Anchor: | [Link interface GFX layout background asset coordinates] |
+>    | Core Target Group: | [Set initial selection priority tags matching baseline lists] |
+>    | Details: | [Detail role-change logic loops, custom assignment criteria, and death replacement checks.] |
+> ```
+
+## Specialized Character Archetypes (LEADERCLASS)
+* Paradox Target Directory: `common/leader_classes/`
+* Rule Reminder: Standardizing custom classes requires explicit configuration of associated background profiles, otherwise level up trait loops will generate background errors.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_LEADERCLASS_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/leader_classes/DEBCF_classes.txt` |
+>     | Base Level Matrix: | Experience thresholds tracking generation curves |
+>     | Trait Selection Box: | Branch choice layouts parsing skill distribution pathways |
+>     | Recruitment Pool: | Fleet academy pricing parameters and replenishment metrics |
+>     | Details: | Archetype classification modules (e.g., Commander, Scientist, Official) determining leader trait cards, leveling speeds, and recruitment limits. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_LEADERCLASS_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/leader_classes/DEBCF_classes.txt` |
+>    | Base Level Matrix: | [Define level up scaling factors and mathematical curve caps] |
+>    | Trait Selection Box: | [Reference database indices filtering trait card drops] |
+>    | Recruitment Pool: | [Set core cost calculations: e.g., initial energy, monthly change ticks] |
+>    | Details: | [Log specialized UI menu hooks, level up triggers, and custom death fallback scripts.] |
+> ```
+
+## Biographical Character Histories (LEADERBACK)
+* Paradox Target Directory: `common/leader_backgrounds/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_LEADERBACK_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/leader_backgrounds/DEBCF_backgrounds.txt` |
+>     | Starting Trait: | Flat starting bonus traits applied during origin setup steps |
+>     | Spawning Filter: | Nation type checklist constraints sorting options |
+>     | Exclusivity Lock: | Origin constraints validation variables |
+>     | Details: | Historic origin settings for generated leaders that inject custom starter traits, ethics tendencies, and distinct localization descriptions. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_LEADERBACK_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/leader_backgrounds/DEBCF_backgrounds.txt` |
+>    | Starting Trait: | [Specify initial trait keys added to newly spawned characters] |
+>    | Spawning Filter: | [List country conditions required to permit background entry drops] |
+>    | Exclusivity Lock: | [Map to specific origin IDs to create unique selection pools] |
+>    | Details: | [Log localized interface story blocks, personality adjustments, and dialog modifiers.] |
+> ```
+
+## Empire AI Disposition Vectors (PERSONALITY)
+* Paradox Target Directory: `common/leader_personalities/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_PERSONALITY_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/leader_personalities/DEBCF_personalities.txt` |
+>     | Aggression Scalar: | War declaration probability values calculation parameters |
+>     | Trade Willingness: | Exchange threshold criteria scaling diplomacy matrices |
+>     | Alliance Multiplier: | Federation interest calculation scoring trends |
+>     | Details: | AI behavior modules parsing sector priorities, military threat levels, fleet sizing configurations, and diplomatic responses to adjust empire strategies. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_PERSONALITY_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/leader_personalities/DEBCF_personalities.txt` |
+>    | Aggression Scalar: | [Set willingness tracking variable metrics: values from 0.0 to 3.0] |
+>    | Trade Willingness: | [Define deal acceptance offsets modifying raw trade calculations] |
+>    | Alliance Multiplier: | [Set diplomatic validation parameters steering federation weights] |
+>    | Details: | [Outline sector development weights, fleet composition behaviors, and peace agreement logic filters.] |
+> ```
+
+## Character Modifier Qualities (TRAIT)
+* Paradox Target Directory: `common/traits/`
+* Rule Reminder: Trait modifier tracking values append smoothly via character scopes. Passing an incorrect scope context into a trait modification block will break character level calculations.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_TRAIT_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/traits/DEBCF_traits.txt` |
+>     | Component Modifier: | Direct attribute changes applied while context is active |
+>     | Councilor Bonus: | Special council matrix modifier fields tracking seats |
+>     | Cost Evaluation: | Trait point allocations checked at generation steps |
+>     | Details: | Core character modifiers that alter fleet combat stats, planetary economy throughputs, research speeds, or council agenda progress rates. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_TRAIT_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/traits/DEBCF_traits.txt` |
+>    | Component Modifier: | [List standard local bonuses added via this skill signature] |
+>    | Councilor Bonus: | [List global country bonuses active while seated on the council] |
+>    | Cost Evaluation: | [Define point costs or tier level designations: e.g., tier = leader_trait_tier_1] |
+>    | Details: | [Log trait exclusions lists, level ascension prerequisites, and custom unlock event triggers.] |
+> ```
+
+## Covert Subversion Operations (SPYOPERATION)
+* Paradox Target Directory: `common/espionage_operation_types/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_SPYOPERATION_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/espionage_operation_types/DEBCF_espionage.txt` |
+>     | Infiltration Gate: | Spy network power levels checks required to boot |
+>     | Progression Pacing: | Difficulty parameters scaling cycle phase loops |
+>     | Outcome Event: | Termination script routing targeted fallout results |
+>     | Details: | Infiltration quest tracks requiring active asset allocations, driving secret ops like stealing tech data or dropping local infrastructure health. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_SPYOPERATION_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/espionage_operation_types/DEBCF_espionage.txt` |
+>    | Infiltration Gate: | [Specify minimum network level required to trigger the project] |
+>    | Progression Pacing: | [Define difficulty steps and dynamic asset risk modifiers] |
+>    | Outcome Event: | [Link to the final logic event handling success/failure states] |
+>    | Details: | [Document text stage maps, network maintenance cost values, and counter-intel profiles.] |
+> ```
+
+## Dimensional Convergence Portals (ASTRALRIFT)
+* Paradox Target Directory: `common/astral_rifts/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_ASTRALRIFT_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/astral_rifts/DEBCF_rifts.txt` |
+>     | Difficulty Scalar: | Science unit skill check requirement baseline levels |
+>     | Layer Script Sequence: | Multi-stage dialog logic steering choices |
+>     | Artifact Generation: | Loot drop tables sorting reward assets |
+>     | Details: | Spatially isolated anomalies requiring specialized survey ship operations, unfolding interactive choice menus that yield rare resources or unique items. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_ASTRALRIFT_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/astral_rifts/DEBCF_rifts.txt` |
+>    | Difficulty Scalar: | [Define baseline difficulty integers and tracking hazard levels] |
+>    | Layer Script Sequence: | [Link the sequence of event file IDs handling interactive stages] |
+>    | Artifact Generation: | [Reference item drop parameters unlocked upon site termination] |
+>    | Details: | [Outline star system spawning dependencies, interface graphic maps, and exploration text strings.] |
+> ```
+
+## Extra-Dimensional Entity Registries (RIFTINHABIT)
+* Paradox Target Directory: `common/rift_inhabitants/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_RIFTINHABIT_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/rift_inhabitants/DEBCF_inhabitants.txt` |
+>     | Communication Key: | Diplomatic interaction screen interface panel links |
+>     | Trading Stock Matrix: | Item stock profiles listing available exchanges |
+>     | Combat Hull Matrix: | Unique ship assembly blueprint records |
+>     | Details: | Entity profiles for entities found past portal boundaries, controlling their dialog windows, trading setups, and fleet layout metrics. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_RIFTINHABIT_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/rift_inhabitants/DEBCF_inhabitants.txt` |
+>    | Communication Key: | [Reference interface file keys loading custom dialogue trees] |
+>    | Trading Stock Matrix: | [List available resource exchange conversion rules] |
+>    | Combat Hull Matrix: | [Link ship layout templates used if conflict logic initializes] |
+>    | Details: | [Log entity opinion scale tracks, special event alert links, and fallback behavior script matrices.] |
+> ```
+
+## Local Celestial Unconformities (ANOMALY)
+* Paradox Target Directory: `common/anomalies/`
+* Rule Reminder: Custom anomaly drop weights must register within matching category links, or the engine map generator will fail to distribute points on system boots.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_ANOMALY_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/anomalies/DEBCF_anomalies.txt` |
+>     | Category Pointer: | System category reference sorting items |
+>     | Scanning Baseline: | Survey time metrics scaling calculation blocks |
+>     | Resolution Script: | Phase loop termination routing event entries |
+>     | Details: | Volatile planet features detected during sector survey cycles, locking the target entity until resolved by a science fleet. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_ANOMALY_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/anomalies/DEBCF_anomalies.txt` |
+>    | Category Pointer: | [Link to explicit anomaly category grouping signatures: e.g., de_space_anomaly_cat] |
+>    | Scanning Baseline: | [Set base processing time factors and skill floor restrictions] |
+>    | Resolution Script: | [Link to the event structure processing discovery rewards] |
+>    | Details: | [Document spawning biome limit parameters, tracking localization chains, and failure risk models.] |
+> ```
+
+## Planetary Subsurface Ruins (ARCHAEOLOGY)
+* Paradox Target Directory: `common/archaeological_sites/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_ARCHAEOLOGY_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/archaeological_sites/DEBCF_sites.txt` |
+>     | Layer Page Count: | Dig phase milestone counts tracking chapters |
+>     | Difficulty Factor: | Iterative roll constraints modifying progression |
+>     | Exhumation Loot: | Stockpile reward references matching termination states |
+>     | Details: | Multi-chapter survey structures tied to surface locations, tracking excavation rolls to advance historical storylines and unlock rewards. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_ARCHAEOLOGY_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/archaeological_sites/DEBCF_sites.txt` |
+>    | Layer Page Count: | [Specify the number of sequential layout chapters required] |
+>    | Difficulty Factor: | [Define target roll check thresholds: values from 1 to 10] |
+>    | Exhumation Loot: | [Link to completion rewards, custom relic IDs, or global modifiers] |
+>    | Details: | [Document page text localization lookups, event branch intercept structures, and coordinate mappings.] |
+> ```
+
+## Focused Research Ventures (SPECIALPROJ)
+* Paradox Target Directory: `common/special_projects/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_SPECIALPROJ_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/special_projects/DEBCF_projects.txt` |
+>     | Allocation Price: | Required research resource points cost fields |
+>     | Fleet Asset Need: | Science ship presence validation checklist items |
+>     | Expiration Timer: | Calendar date limit trackers routing fallbacks |
+>     | Details: | High-priority tracking actions triggered via event logs, locking active research production pipelines or ship movements until completed. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_SPECIALPROJ_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/special_projects/DEBCF_projects.txt` |
+>    | Allocation Price: | [List engineering/physics/society point expenditure pools needed] |
+>    | Fleet Asset Need: | [Toggle requirements: science ship needed at coordinate location / global project] |
+>    | Expiration Timer: | [Define standard lifetime limits in days before auto-abortion occurs] |
+>    | Details: | [Log script finish triggers, tracking map pinning markers, and abort cleanup handlers.] |
+> ```
+
+## Spatial Grid Phenoms (WEATHER)
+* Paradox Target Directory: `common/cosmic_storms/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_WEATHER_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/cosmic_storms/DEBCF_storms.txt` |
+>     | System Radius Area: | Hyperlink jump connection footprint limits |
+>     | Penalty Modifiers: | Shield health dampening and tracking speed cuts |
+>     | Move Vector Rules: | Galactic grid step calculation vectors |
+>     | Details: | Moving system phenomena that travel across hyperlanes, introducing severe ship combat penalties and planetary performance modifiers. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_WEATHER_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/cosmic_storms/DEBCF_storms.txt` |
+>    | System Radius Area: | [Define spatial scale: e.g., system context / 3-jump radius footprint] |
+>    | Penalty Modifiers: | [List localized environmental modifier shifts applied inside the perimeter] |
+>    | Move Vector Rules: | [Specify pacing parameters and directional routing logic arrays] |
+>    | Details: | [Outline spawning criteria coefficients, interface layer texture maps, and dissipation rules.] |
+> ```
+
+## Tactical Offense Hardware (WEAPONCOMP)
+* Paradox Target Directory: `common/component_templates/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_WEAPONCOMP_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/component_templates/DEBCF_weapons.txt` |
+>     | Damage Yield Calc: | Hull damage scaling integers and shield penetration indexes |
+>     | Fire Rate Timing: | Cooldown frame calculation variables |
+>     | Power Grid Draw: | Core ship layout consumption parameters |
+>     | Details: | Offensive module specifications matching ship designer slots, defining damage calculations, firing speeds, power draws, and custom status modifiers. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_WEAPONCOMP_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/component_templates/DEBCF_weapons.txt` |
+>    | Damage Yield Calc: | [Specify damage bounds, hit accuracy base percentages, and type damage bonuses] |
+>    | Fire Rate Timing: | [Set execution timing speed frames tracking volley spacing] |
+>    | Power Grid Draw: | [Define reactor consumption costs matching hull validation rules] |
+>    | Details: | [Log slot size classification requirements, visual particle beam path maps, and technology gating keys.] |
+> ```
+
+## Defensive Utility Hardening (UTILITYCOMP)
+* Paradox Target Directory: `common/component_templates/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_UTILITYCOMP_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/component_templates/DEBCF_utilities.txt` |
+>     | Shield Capacity: | Static layer replenishment threshold metrics |
+>     | Armor Hardening: | Flat damage deduction reduction variables |
+>     | Assembly Cost: | Material mineral data inputs and alloy price matrix tracking |
+>     | Details: | Defensive hull enhancements (shields, armor, auxiliary tracking blocks) installed via the ship designer to optimize fleet health pools. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_UTILITYCOMP_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/component_templates/DEBCF_utilities.txt` |
+>    | Shield Capacity: | [Define structural points added or passive recharge rates calculations] |
+>    | Armor Hardening: | [Specify absolute health extensions or penetration mitigation scales] |
+>    | Assembly Cost: | [List production materials required per unit deployment] |
+>    | Details: | [Document equipment size limits, custom background energy shifts, and tech requirements.] |
+> ```
+
+## Component Category Groups (COMPONENTSET)
+* Paradox Target Directory: `common/component_sets/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_COMPONENTSET_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/component_sets/DEBCF_component_sets.txt` |
+>     | Base Component Tag: | Core grouping index identifiers |
+>     | Upgrade Pathway: | Technology index tracking linear progression lines |
+>     | Icon Atlas Mapping: | Interface file display coordinates references |
+>     | Details: | Groups individual component levels into single upgrade pathways, enabling the ship auto-upgrade routine to update components smoothly. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_COMPONENTSET_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/component_sets/DEBCF_component_sets.txt` |
+>    | Base Component Tag: | [Define baseline categorization anchor key for reference tracking] |
+>    | Upgrade Pathway: | [List tier sequencing tracking indicators guiding automatic changes] |
+>    | Icon Atlas Mapping: | [Link to matching interface display coordinates maps] |
+>    | Details: | [Outline component type exclusions laws, AI parsing behaviors, and display categorization switches.] |
+> ```
+
+## Hull Signature Dampening (CLOAKING)
+* Paradox Target Directory: `common/component_templates/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_CLOAKING_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/component_templates/DEBCF_cloaking.txt` |
+>     | Stealth Level Stat: | Operational cloaking tracking threshold integers |
+>     | Upkeep Fuel Draw: | Special dark matter or liquid fuel resource upkeeps |
+>     | Speed Decay Factor: | Fleet map movement velocity deduction parameters |
+>     | Details: | Specialized utility drives that hide fleet positions on the galaxy map, bypassing starbase scanners until countered by detection structures. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_CLOAKING_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/component_templates/DEBCF_cloaking.txt` |
+>    | Stealth Level Stat: | [Set integer factor checking scanning counters: values from 1 to 10] |
+>    | Upkeep Fuel Draw: | [List running resource deductions active during toggle states] |
+>    | Speed Decay Factor: | [Specify travel speed penalty percentage scales applied to the fleet] |
+>    | Details: | [Log tactical decloak weapon boost event parameters, visibility script overrides, and tech locks.] |
+> ```
+
+## Mega-Infrastructure Projects (MEGABUILD)
+* Paradox Target Directory: `common/megastructures/`
+* Rule Reminder: Build locations use coordinate system parameters. Attempting to build inside a binary star mesh without valid coordinate parameters will freeze visual rendering loops.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_MEGABUILD_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/megastructures/DEBCF_megastructures.txt` |
+>     | Stage Build Steps: | Progression construction milestone block indexes |
+>     | Turn Investment: | Engineering point requirements and alloy expenditure levels |
+>     | System Lock Rule: | Placement conditions checking celestial body types |
+>     | Details: | Multi-stage mega-projects (e.g., Dyson Spheres, Ringworlds) that grant massive economic resource packages, research yields, or strategic fleet command scales. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_MEGABUILD_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/megastructures/DEBCF_megastructures.txt` |
+>    | Stage Build Steps: | [Specify total construction chapters and structural intermediate state IDs] |
+>    | Turn Investment: | [List cost calculations per phase: e.g., step_alloys = 5000, step_days = 3600] |
+>    | System Lock Rule: | [Define validation constraints checking astronomical body criteria matches] |
+>    | Details: | [Document final bonus updates tracking tables, spatial asset models orientation paths, and background events triggers.] |
+> ```
+
+## Political Special Interest Groups (FACTION)
+* Paradox Target Directory: `common/pop_factions/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_FACTION_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/pop_factions/DEBCF_factions.txt` |
+>     | Approval Multiplier: | Policy checklist condition parameters tracking happiness |
+>     | Attraction Weight: | Species trait alignments scoring calculation criteria |
+>     | Production Reward: | Influence income yields scaling on approval rates |
+>     | Details: | Ideological political bodies formed by pops, tracking faction approval to generate state influence currencies or shift stability metrics. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_FACTION_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/pop_factions/DEBCF_factions.txt` |
+>    | Approval Multiplier: | [List conditions driving support: e.g., tracking active policy settings true/false] |
+>    | Attraction Weight: | [Define environmental modifiers pulling citizen pops into this party group] |
+>    | Production Reward: | [Specify maximum political currencies granted when satisfaction scores hit peak values] |
+>    | Details: | [Log localized interface name lines, rebellion trigger threshold parameters, and dynamic drift rules.] |
+> ```
+
+## Inter-Empire Bilateral Treaties (AGREEMENT)
+* Paradox Target Directory: `common/agreements/`
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_AGREEMENT_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/agreements/DEBCF_agreements.txt` |
+>     | Resource Taxation: | Subject resource deduction contribution rules |
+>     | Loyalty Variance: | Monthly relationship trust trend parameters |
+>     | Overwrite Model: | Safe non-destructive modification layout |
+>     | Details: | Subjugation and alliance treaty profiles, managing resource taxes, dynamic loyalty tracking, military assistance pacts, and research share metrics. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_AGREEMENT_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/agreements/DEBCF_agreements.txt` |
+>    | Resource Taxation: | [Define material percentage lines pulled from secondary state markets] |
+>    | Loyalty Variance: | [Specify tracking variables adjusting target alignment scores monthly] |
+>    | Overwrite Model: | Safe non-destructive modification layout |
+>    | Details: | [Log interaction validation prerequisites check formulas, contract renegotiation cooldown timings, and diplomatic limits.] |
+> ```
+
+## Mercenary Outpost Exchanges (BAZAAR)
+* Paradox Target Directory: `common/bazaars/` or specialized salvage paths
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_BAZAAR_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/bazaars/DEBCF_bazaars.txt` |
+>     | Transaction Ledger: | Localized currency conversion formulas and commission tax matrices |
+>     | Availability Filters: | System access triggers checking diplomatic relations or distance |
+>     | Commodity Allocation: | Rare planetary bodies, fleets, or strategic elements up for exchange |
+>     | Details: | Asynchronous planetary commerce interfaces or systemic black markets where independent factions exchange military and infrastructural assets dynamically. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_BAZAAR_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/bazaars/DEBCF_bazaars.txt` |
+>    | Transaction Ledger: | [Specify active pricing variables, inflation step multipliers, and transaction fees] |
+>    | Availability Filters: | [List prerequisites, sensor range checks, or diplomatic validation statements] |
+>    | Commodity Allocation: | [Define dynamic lists of trade inventory items: e.g., slave pops, auxiliary cruisers] |
+>    | Details: | [Document AI trading decision weights, local warehouse inventory restock ticks, and closure triggers.] |
+> ```
+
