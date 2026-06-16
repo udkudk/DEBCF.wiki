@@ -1,6 +1,11 @@
 # Table of Contents
 
 <!-- toc -->
+
+- [1. Architectural Layer: Omnipresent Runtime Hooks & Memory States](#1-architectural-layer-omnipresent-runtime-hooks--memory-states)
+  * [1.1. Scripted Global Variable Constants (GLOBALVAR)](#11-scripted-global-variable-constants-globalvar)
+      - [1.1.0.1. Template For New Entries](#1101-template-for-new-entries)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -14,10 +19,10 @@ You can see The Name Convention for these Files and Objects in [[Framework Name 
 
 ---
 
-# Architectural Layer: Omnipresent Runtime Hooks & Memory States
+# 1. Architectural Layer: Omnipresent Runtime Hooks & Memory States
 This foundational infrastructure holds global engine pointers, mathematical script constraints, and systemic memory registries accessible across all scopes.
 
-## Scripted Global Variable Constants (GLOBALVAR)
+## 1.1. Scripted Global Variable Constants (GLOBALVAR)
 * Paradox Target Directory: `common/scripted_variables/`
 * Rule Reminder: Loaded via FIOS rules. Must be prefixed with `@` inside scripts. The trailing custom purpose string block must stay strictly lowercase and under 20 characters to preserve parsing memory footprints.
 
@@ -38,7 +43,7 @@ Example: (Must leave 4 spaces to keep the table in the list)
     | Persistence: | Static baseline compile register |
     | Context Summary & Implementation Details: | [Log the fixed mathematical float value, integer constant, or static mod check parameter defined for global file parsing usage.] |
 
-#### Template For New Entries
+#### 1.1.0.1. Template For New Entries
 ```markdown
 * File Location & Properties:
   * Path: `common/scripted_variables/!_DEBCF_core_variables.txt`
