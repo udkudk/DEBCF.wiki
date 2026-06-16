@@ -28,6 +28,37 @@
 - [5. Architectural Layer: Core Economy Infrastructure & Space Colony Matrices](#5-architectural-layer-core-economy-infrastructure--space-colony-matrices)
   * [5.1. Government Operating Policies (POLICY)](#51-government-operating-policies-policy)
   * [5.2. Planetary Infrastructure Structures (BUILDING)](#52-planetary-infrastructure-structures-building)
+- [6. Structural Databases: Progress, Unlocks & Galactic Leadership Matrix](#6-structural-databases-progress-unlocks--galactic-leadership-matrix)
+  * [6.1. Government Authority Civics (CIVIC)](#61-government-authority-civics-civic)
+  * [6.2. Scientific Tree Advancements (TECHNOLOGY)](#62-scientific-tree-advancements-technology)
+  * [6.3. Ideological Trait Progression Trees (TRADITION)](#63-ideological-trait-progression-trees-tradition)
+  * [6.4. Ultimate Evolutionary Achievements (PERK)](#64-ultimate-evolutionary-achievements-perk)
+  * [6.5. Generational Civilization Origins (ORIGIN)](#65-generational-civilization-origins-origin)
+  * [6.6. Exotic Historical Treasures (RELIC)](#66-exotic-historical-treasures-relic)
+  * [6.7. Imperial Ministry Objectives (COUNCILAGENDA)](#67-imperial-ministry-objectives-councilagenda)
+  * [6.8. Ruler Election Platforms (MANDATE)](#68-ruler-election-platforms-mandate)
+  * [6.9. Strategic Cabinet Seating (COUNCILPOSITION)](#69-strategic-cabinet-seating-councilposition)
+- [7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix](#7-structural-databases-character-profiles-tactical-modules--warfare-matrix)
+  * [7.1. Dynamic Character Functions (LEADERROLE)](#71-dynamic-character-functions-leaderrole)
+  * [7.2. Specialized Character Archetypes (LEADERCLASS)](#72-specialized-character-archetypes-leaderclass)
+  * [7.3. Biographical Character Histories (LEADERBACK)](#73-biographical-character-histories-leaderback)
+  * [7.4. Empire AI Disposition Vectors (PERSONALITY)](#74-empire-ai-disposition-vectors-personality)
+  * [7.5. Character Modifier Qualities (TRAIT)](#75-character-modifier-qualities-trait)
+  * [7.6. Covert Subversion Operations (SPYOPERATION)](#76-covert-subversion-operations-spyoperation)
+  * [7.7. Dimensional Convergence Portals (ASTRALRIFT)](#77-dimensional-convergence-portals-astralrift)
+  * [7.8. Extra-Dimensional Entity Registries (RIFTINHABIT)](#78-extra-dimensional-entity-registries-riftinhabit)
+  * [7.9. Local Celestial Unconformities (ANOMALY)](#79-local-celestial-unconformities-anomaly)
+  * [7.10. Planetary Subsurface Ruins (ARCHAEOLOGY)](#710-planetary-subsurface-ruins-archaeology)
+  * [7.11. Focused Research Ventures (SPECIALPROJ)](#711-focused-research-ventures-specialproj)
+  * [7.12. Spatial Grid Phenoms (WEATHER)](#712-spatial-grid-phenoms-weather)
+  * [7.13. Tactical Offense Hardware (WEAPONCOMP)](#713-tactical-offense-hardware-weaponcomp)
+  * [7.14. Defensive Utility Hardening (UTILITYCOMP)](#714-defensive-utility-hardening-utilitycomp)
+  * [7.15. Component Category Groups (COMPONENTSET)](#715-component-category-groups-componentset)
+  * [7.16. Hull Signature Dampening (CLOAKING)](#716-hull-signature-dampening-cloaking)
+  * [7.17. Mega-Infrastructure Projects (MEGABUILD)](#717-mega-infrastructure-projects-megabuild)
+  * [7.18. Political Special Interest Groups (FACTION)](#718-political-special-interest-groups-faction)
+  * [7.19. Inter-Empire Bilateral Treaties (AGREEMENT)](#719-inter-empire-bilateral-treaties-agreement)
+  * [7.20. Mercenary Outpost Exchanges (BAZAAR)](#720-mercenary-outpost-exchanges-bazaar)
 
 <!-- tocstop -->
 
@@ -727,10 +758,10 @@ This layer houses the structural database entry types that define policies, buil
 >    | Details: | [Log construction timelines, planetary requirement condition statements, and structural functionality updates.] |
 > ```
 
-# 2. Structural Databases: Progress, Unlocks & Galactic Leadership Matrix
+# 6. Structural Databases: Progress, Unlocks & Galactic Leadership Matrix
 This layer governs the structural object types handling government form choices, tree pathways, technology gating indices, and galactic character traits.
 
-## Government Authority Civics (CIVIC)
+## 6.1. Government Authority Civics (CIVIC)
 * Paradox Target Directory: `common/governments/civics/`
 * Rule Reminder: Checked at empire validation boundaries. Swapping custom civics mid-game requires variable cleanup sequences to prevent empire modifier caching errors.
 
@@ -760,7 +791,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Detail localized resource outputs change matrices, custom government types unlocked, and mechanic switches.] |
 > ```
 
-## Scientific Tree Advancements (TECHNOLOGY)
+## 6.2. Scientific Tree Advancements (TECHNOLOGY)
 * Paradox Target Directory: `common/technology/`
 * Rule Reminder: Uses objective tree configurations. Assigning deep tier flags without configuring weight modifiers will cause technology alternative selection arrays to freeze.
 
@@ -790,7 +821,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document background weight factors, prerequisite dependencies tree logic, and feature flags enabled.] |
 > ```
 
-## Ideological Trait Progression Trees (TRADITION)
+## 6.3. Ideological Trait Progression Trees (TRADITION)
 * Paradox Target Directory: `common/traditions/`
 
 ---
@@ -819,7 +850,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline tree structure connectivity limits, completion condition blocks, and specific asset hooks.] |
 > ```
 
-## Ultimate Evolutionary Achievements (PERK)
+## 6.4. Ultimate Evolutionary Achievements (PERK)
 * Paradox Target Directory: `common/ascension_perks/`
 * Rule Reminder: Tradition completion limits must validate safely before the engine clears an slot for selection parameters.
 
@@ -849,7 +880,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document path adjustments tracking species changes, diplomatic option modifications, and logic unlocks.] |
 > ```
 
-## Generational Civilization Origins (ORIGIN)
+## 6.5. Generational Civilization Origins (ORIGIN)
 * Paradox Target Directory: `common/governments/origins/`
 * Rule Reminder: Hardcoded starting parameters restrict empires to exactly one single origin slot. Duplicate selections generate immediate game startup crashes.
 
@@ -879,7 +910,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline starting modifier changes, AI country layout limits, and initial story event routines.] |
 > ```
 
-## Exotic Historical Treasures (RELIC)
+## 6.6. Exotic Historical Treasures (RELIC)
 * Paradox Target Directory: `common/relics/`
 
 ---
@@ -908,7 +939,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document dynamic background collection counts constraints, asset illustration maps, and unlock sites.] |
 > ```
 
-## Imperial Ministry Objectives (COUNCILAGENDA)
+## 6.7. Imperial Ministry Objectives (COUNCILAGENDA)
 * Paradox Target Directory: `common/council_agendas/`
 * Rule Reminder: Agendas run on a multi-year preparation timeline. Setting excessive progress cost thresholds without balancing agenda speed modifiers will cause the AI to stall its government pacing.
 
@@ -938,7 +969,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline selection prerequisites, AI priority criteria, and tracking localization logs.] |
 > ```
 
-## Ruler Election Platforms (MANDATE)
+## 6.8. Ruler Election Platforms (MANDATE)
 * Paradox Target Directory: `common/mandates/`
 
 ---
@@ -967,7 +998,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document setup configurations, tracking flags, and failure penalties.] |
 > ```
 
-## Strategic Cabinet Seating (COUNCILPOSITION)
+## 6.9. Strategic Cabinet Seating (COUNCILPOSITION)
 * Paradox Target Directory: `common/councilor_positions/`
 * Rule Reminder: Council positions scale their bonuses directly based on the assigned leader's raw skill level. Ensure fallback traits are specified to prevent blank fields on UI panels.
 
@@ -997,10 +1028,10 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline fallback character assignment options, replacement cooldown boundaries, and localization setups.] |
 > ```
 
-# Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix
+# 7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix
 This final infrastructure database layer handles character behaviors, operational espionage trees, space combat mechanics, anomalies, and galaxy features.
 
-## Dynamic Character Functions (LEADERROLE)
+## 7.1. Dynamic Character Functions (LEADERROLE)
 * Paradox Target Directory: `common/leader_roles/`
 
 ---
@@ -1029,7 +1060,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Detail role-change logic loops, custom assignment criteria, and death replacement checks.] |
 > ```
 
-## Specialized Character Archetypes (LEADERCLASS)
+## 7.2. Specialized Character Archetypes (LEADERCLASS)
 * Paradox Target Directory: `common/leader_classes/`
 * Rule Reminder: Standardizing custom classes requires explicit configuration of associated background profiles, otherwise level up trait loops will generate background errors.
 
@@ -1059,7 +1090,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log specialized UI menu hooks, level up triggers, and custom death fallback scripts.] |
 > ```
 
-## Biographical Character Histories (LEADERBACK)
+## 7.3. Biographical Character Histories (LEADERBACK)
 * Paradox Target Directory: `common/leader_backgrounds/`
 
 ---
@@ -1088,7 +1119,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log localized interface story blocks, personality adjustments, and dialog modifiers.] |
 > ```
 
-## Empire AI Disposition Vectors (PERSONALITY)
+## 7.4. Empire AI Disposition Vectors (PERSONALITY)
 * Paradox Target Directory: `common/leader_personalities/`
 
 ---
@@ -1117,7 +1148,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Outline sector development weights, fleet composition behaviors, and peace agreement logic filters.] |
 > ```
 
-## Character Modifier Qualities (TRAIT)
+## 7.5. Character Modifier Qualities (TRAIT)
 * Paradox Target Directory: `common/traits/`
 * Rule Reminder: Trait modifier tracking values append smoothly via character scopes. Passing an incorrect scope context into a trait modification block will break character level calculations.
 
@@ -1147,7 +1178,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log trait exclusions lists, level ascension prerequisites, and custom unlock event triggers.] |
 > ```
 
-## Covert Subversion Operations (SPYOPERATION)
+## 7.6. Covert Subversion Operations (SPYOPERATION)
 * Paradox Target Directory: `common/espionage_operation_types/`
 
 ---
@@ -1176,7 +1207,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Document text stage maps, network maintenance cost values, and counter-intel profiles.] |
 > ```
 
-## Dimensional Convergence Portals (ASTRALRIFT)
+## 7.7. Dimensional Convergence Portals (ASTRALRIFT)
 * Paradox Target Directory: `common/astral_rifts/`
 
 ---
@@ -1205,7 +1236,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Outline star system spawning dependencies, interface graphic maps, and exploration text strings.] |
 > ```
 
-## Extra-Dimensional Entity Registries (RIFTINHABIT)
+## 7.8. Extra-Dimensional Entity Registries (RIFTINHABIT)
 * Paradox Target Directory: `common/rift_inhabitants/`
 
 ---
@@ -1234,7 +1265,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log entity opinion scale tracks, special event alert links, and fallback behavior script matrices.] |
 > ```
 
-## Local Celestial Unconformities (ANOMALY)
+## 7.9. Local Celestial Unconformities (ANOMALY)
 * Paradox Target Directory: `common/anomalies/`
 * Rule Reminder: Custom anomaly drop weights must register within matching category links, or the engine map generator will fail to distribute points on system boots.
 
@@ -1264,7 +1295,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Document spawning biome limit parameters, tracking localization chains, and failure risk models.] |
 > ```
 
-## Planetary Subsurface Ruins (ARCHAEOLOGY)
+## 7.10. Planetary Subsurface Ruins (ARCHAEOLOGY)
 * Paradox Target Directory: `common/archaeological_sites/`
 
 ---
@@ -1293,7 +1324,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Document page text localization lookups, event branch intercept structures, and coordinate mappings.] |
 > ```
 
-## Focused Research Ventures (SPECIALPROJ)
+## 7.11. Focused Research Ventures (SPECIALPROJ)
 * Paradox Target Directory: `common/special_projects/`
 
 ---
@@ -1322,7 +1353,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log script finish triggers, tracking map pinning markers, and abort cleanup handlers.] |
 > ```
 
-## Spatial Grid Phenoms (WEATHER)
+## 7.12. Spatial Grid Phenoms (WEATHER)
 * Paradox Target Directory: `common/cosmic_storms/`
 
 ---
@@ -1351,7 +1382,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Outline spawning criteria coefficients, interface layer texture maps, and dissipation rules.] |
 > ```
 
-## Tactical Offense Hardware (WEAPONCOMP)
+## 7.13. Tactical Offense Hardware (WEAPONCOMP)
 * Paradox Target Directory: `common/component_templates/`
 
 ---
@@ -1380,7 +1411,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log slot size classification requirements, visual particle beam path maps, and technology gating keys.] |
 > ```
 
-## Defensive Utility Hardening (UTILITYCOMP)
+## 7.14. Defensive Utility Hardening (UTILITYCOMP)
 * Paradox Target Directory: `common/component_templates/`
 
 ---
@@ -1409,7 +1440,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Document equipment size limits, custom background energy shifts, and tech requirements.] |
 > ```
 
-## Component Category Groups (COMPONENTSET)
+## 7.15. Component Category Groups (COMPONENTSET)
 * Paradox Target Directory: `common/component_sets/`
 
 ---
@@ -1438,7 +1469,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Outline component type exclusions laws, AI parsing behaviors, and display categorization switches.] |
 > ```
 
-## Hull Signature Dampening (CLOAKING)
+## 7.16. Hull Signature Dampening (CLOAKING)
 * Paradox Target Directory: `common/component_templates/`
 
 ---
@@ -1467,7 +1498,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log tactical decloak weapon boost event parameters, visibility script overrides, and tech locks.] |
 > ```
 
-## Mega-Infrastructure Projects (MEGABUILD)
+## 7.17. Mega-Infrastructure Projects (MEGABUILD)
 * Paradox Target Directory: `common/megastructures/`
 * Rule Reminder: Build locations use coordinate system parameters. Attempting to build inside a binary star mesh without valid coordinate parameters will freeze visual rendering loops.
 
@@ -1497,7 +1528,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Document final bonus updates tracking tables, spatial asset models orientation paths, and background events triggers.] |
 > ```
 
-## Political Special Interest Groups (FACTION)
+## 7.18. Political Special Interest Groups (FACTION)
 * Paradox Target Directory: `common/pop_factions/`
 
 ---
@@ -1526,7 +1557,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log localized interface name lines, rebellion trigger threshold parameters, and dynamic drift rules.] |
 > ```
 
-## Inter-Empire Bilateral Treaties (AGREEMENT)
+## 7.19. Inter-Empire Bilateral Treaties (AGREEMENT)
 * Paradox Target Directory: `common/agreements/`
 
 ---
@@ -1555,7 +1586,7 @@ This final infrastructure database layer handles character behaviors, operationa
 >    | Details: | [Log interaction validation prerequisites check formulas, contract renegotiation cooldown timings, and diplomatic limits.] |
 > ```
 
-## Mercenary Outpost Exchanges (BAZAAR)
+## 7.20. Mercenary Outpost Exchanges (BAZAAR)
 * Paradox Target Directory: `common/bazaars/` or specialized salvage paths
 
 ---
