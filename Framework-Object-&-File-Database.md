@@ -1028,6 +1028,63 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline fallback character assignment options, replacement cooldown boundaries, and localization setups.] |
 > ```
 
+## Dynamic Narrative Progression Escalations (SITUATION)
+* Paradox Target Directory: `common/situations/`
+* Rule Reminder: Situations run on monthly ticking logic steps using progression intervals. Ensure all intermediate approach blocks map valid modifiers to prevent thread stalls when an empire changes its situational strategy mid-cycle.
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_SITUATION_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/situations/DEBCF_situations.txt` |
+>     | Startup Trigger: | Target condition statements initializing the event window |
+>     | Stage Stages Array: | Progression point intervals tracking escalation milestones |
+>     | Active Approach Block: | Selectable operational methods mapping resource impacts |
+>     | Details: | Dynamic country or planetary crisis trackers tracking ticking progression speeds, triggering interactive choices, and applying escalatory modifiers. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_SITUATION_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/situations/DEBCF_situations.txt` |
+>    | Startup Trigger: | [List prerequisites or event flags spawning this scenario] |
+>    | Stage Stages Array: | [Define numerical break thresholds tracking milestone point steps] |
+>    | Active Approach Block: | [List policy choices or cost upkeeps tied to alternative methods] |
+>    | Details: | [Document passive ticker scaling rates, monthly point calculations, and resolution loops.] |
+> ```
+
+## Narrative Escalation Modifiers (SITUATIONMOD)
+* Paradox Target Directory: `common/situation_modifiers/` or embedded in category lists
+
+---
+
+> [!IMPORTANT]
+> Entry Fields:
+> * `DEBCF_SITUATIONMOD_<SCOPE>_<purpose>`
+>     |  |  |
+>     | :--- | :--- |
+>     | File Path: | `common/situation_modifiers/DEBCF_situation_modifiers.txt` |
+>     | Scale Multiplier: | Progression-dependent value scaling parameters |
+>     | Modifier Target: | Specific entity metrics changed (e.g., stability, output) |
+>     | Details: | Specialized component modifiers that dynamically amplify or decrease their output scales based on the current stage of an active situation. |
+
+> [!TIP]
+> Template For New Entries
+> ```markdown
+> * `DEBCF_SITUATIONMOD_<SCOPE>_<purpose>`
+>    |  |  |
+>    | :--- | :--- |
+>    | File Path: | `common/situation_modifiers/DEBCF_situation_modifiers.txt` |
+>    | Scale Multiplier: | [Specify math curves multiplying baseline stats per progression step] |
+>    | Modifier Target: | [List targeted modifiers altered: e.g., planet_stability_add] |
+>    | Details: | [Log value parameters, situational condition tracking locks, and fallback behaviors.] |
+> ```
+
 # 7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix
 This final infrastructure database layer handles character behaviors, operational espionage trees, space combat mechanics, anomalies, and galaxy features.
 
