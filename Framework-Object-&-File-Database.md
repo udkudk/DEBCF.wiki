@@ -1,6 +1,34 @@
 # Table of Contents
 
 <!-- toc -->
+
+- [1. Vanilla Overwrites, Engine Adjustments & Defs (OVERWRITE)](#1-vanilla-overwrites-engine-adjustments--defs-overwrite)
+- [2. Architectural Layer: Omnipresent Runtime Hooks & Memory States](#2-architectural-layer-omnipresent-runtime-hooks--memory-states)
+  * [2.1. Scripted Global Variable Constants (GLOBALVAR)](#21-scripted-global-variable-constants-globalvar)
+  * [2.2. Scripted Local Variable Macros (LOCALVAR)](#22-scripted-local-variable-macros-localvar)
+  * [2.3. Dynamic Scope Saved Variables (VARIABLE)](#23-dynamic-scope-saved-variables-variable)
+  * [2.4. Galaxy Game-State Switches (GLOBALFLAG)](#24-galaxy-game-state-switches-globalflag)
+  * [2.5. Scoped Entity Operational Flags (SCOPEFLAG)](#25-scoped-entity-operational-flags-scopeflag)
+  * [2.6. Persistent Global Event Targets (GLOBALTARGET)](#26-persistent-global-event-targets-globaltarget)
+  * [2.7. Volatile Scoped Event Targets (TEMPTARGET)](#27-volatile-scoped-event-targets-temptarget)
+- [3. Architectural Layer: Core Logic & Scripting Engines](#3-architectural-layer-core-logic--scripting-engines)
+  * [3.1. Asynchronous Logic Routines (EVENT)](#31-asynchronous-logic-routines-event)
+  * [3.2. Engine Pulse & Lifecycle Hooks (ACTION)](#32-engine-pulse--lifecycle-hooks-action)
+  * [3.3. Structural Snippet Replicators (INLINE)](#33-structural-snippet-replicators-inline)
+  * [3.4. Parametric Command Blocks (SCEFFECT)](#34-parametric-command-blocks-sceffect)
+  * [3.5. Conditional Engine Evaluators (SCTRIGGER)](#35-conditional-engine-evaluators-sctrigger)
+  * [3.6. Diagnostic Failure Output Codes (ERROR)](#36-diagnostic-failure-output-codes-error)
+- [4. Architectural Layer: Graphic Assets & Interface Systems](#4-architectural-layer-graphic-assets--interface-systems)
+  * [4.1. Low-Level Texture Mapping Indexes (GFX)](#41-low-level-texture-mapping-indexes-gfx)
+  * [4.2. Sound Environment Matrices (SOUND)](#42-sound-environment-matrices-sound)
+  * [4.3. Window Canvas Container Forms (GUI)](#43-window-canvas-container-forms-gui)
+  * [4.4. Clickable Interface Triggers (BUTTON)](#44-clickable-interface-triggers-button)
+  * [4.5. Direct Text Entry Strings (LOCKEY)](#45-direct-text-entry-strings-lockey)
+  * [4.6. Dynamic Script-Driven Translation Tables (SCRIPTEDLOC)](#46-dynamic-script-driven-translation-tables-scriptedloc)
+- [5. Architectural Layer: Core Economy Infrastructure & Space Colony Matrices](#5-architectural-layer-core-economy-infrastructure--space-colony-matrices)
+  * [5.1. Government Operating Policies (POLICY)](#51-government-operating-policies-policy)
+  * [5.2. Planetary Infrastructure Structures (BUILDING)](#52-planetary-infrastructure-structures-building)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -14,7 +42,7 @@ You can see The Name Convention for these Files and Objects in [[Framework Name 
 
 ---
 
-# Vanilla Overwrites, Engine Adjustments & Defs (OVERWRITE)
+# 1. Vanilla Overwrites, Engine Adjustments & Defs (OVERWRITE)
 * Paradox Target Directories: `common/defines/` or direct filename targeting in structural folders
 * Rule Reminder: Modifying core system defines alters baseline values like calculations, ship commands, or path tracking limits globally. Defs adjustments load via FIOS rules; naming your override file with a top-priority alphabetical sorting token (e.g., `!_DEBCF_defines.txt`) ensures the parser applies your framework settings cleanly over default parameters.
 
@@ -47,10 +75,10 @@ You can see The Name Convention for these Files and Objects in [[Framework Name 
 >    | Details: | [Log precise default variables changed, modified values used, performance thread impact notes, and script dependency paths.] |
 > ```
 
-# Architectural Layer: Omnipresent Runtime Hooks & Memory States
+# 2. Architectural Layer: Omnipresent Runtime Hooks & Memory States
 This foundational infrastructure holds global engine pointers, mathematical script constraints, and systemic memory registries accessible across all scopes.
 
-## Scripted Global Variable Constants (GLOBALVAR)
+## 2.1. Scripted Global Variable Constants (GLOBALVAR)
 * Paradox Target Directory: `common/scripted_variables/`
 * Rule Reminder: Loaded via FIOS rules. Must be prefixed with `@` inside scripts. The trailing custom purpose string block must stay strictly lowercase and under 20 characters to preserve parsing memory footprints.
 
@@ -80,7 +108,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Log the fixed mathematical float value, integer constant, or static mod check parameter defined for global file parsing usage.] |
 > ```
 
-## Scripted Local Variable Macros (LOCALVAR)
+## 2.2. Scripted Local Variable Macros (LOCALVAR)
 * Rule Reminder: Local macros are file-bound string block replacements parsed dynamically during scope setup routines.
 
 ---
@@ -111,7 +139,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## Dynamic Scope Saved Variables (VARIABLE)
+## 2.3. Dynamic Scope Saved Variables (VARIABLE)
 * Rule Reminder: Clear out runtime `VARIABLE` inputs systematically before execution leaves a scope block to protect stability. Keep purpose under 20 characters to respect the 64-character limit.
 
 ---
@@ -140,7 +168,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Specify runtime persistence details, what scripts modify this value, and scope context rules needed to fetch this parameter accurately.] |
 > ```
 
-## Galaxy Game-State Switches (GLOBALFLAG)
+## 2.4. Galaxy Game-State Switches (GLOBALFLAG)
 * Rule Reminder: Global flags persist engine-wide. Overuse impacts memory lookup indexes; ensure unique naming formats to prevent naming collisions with other mods.
 
 ---
@@ -171,7 +199,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## Scoped Entity Operational Flags (SCOPEFLAG)
+## 2.5. Scoped Entity Operational Flags (SCOPEFLAG)
 * Rule Reminder: Flags tied to specific entities clear automatically if the parent object is destroyed or annexed by script instructions.
 
 ---
@@ -200,7 +228,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Detail boolean behavior, condition requirements, lifetime limits, and modification scopes.] |
 > ```
 
-## Persistent Global Event Targets (GLOBALTARGET)
+## 2.6. Persistent Global Event Targets (GLOBALTARGET)
 * Rule Reminder: Target references remain valid until explicitly overridden or wiped out via background clean script loops.
 
 ---
@@ -231,7 +259,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## Volatile Scoped Event Targets (TEMPTARGET)
+## 2.7. Volatile Scoped Event Targets (TEMPTARGET)
 * Rule Reminder: Wiping local targets before events or script triggers finish running prevents severe engine object leak loops.
 
 ---
@@ -260,10 +288,10 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Detail brief usage patterns, sorting criteria, and immediate target validation scopes.] |
 > ```
 
-# Architectural Layer: Core Logic & Scripting Engines
+# 3. Architectural Layer: Core Logic & Scripting Engines
 This layer houses the foundational execution files, triggers, macros, diagnostic outputs, and text compilation mechanics that process the calculations of the framework.
 
-## Asynchronous Logic Routines (EVENT)
+## 3.1. Asynchronous Logic Routines (EVENT)
 * Paradox Target Directory: `events/`
 * Rule Reminder: Every event file must declare an all-uppercase namespace matching its prefix.
 
@@ -295,7 +323,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 ***
 
-## Engine Pulse & Lifecycle Hooks (ACTION)
+## 3.2. Engine Pulse & Lifecycle Hooks (ACTION)
 * Paradox Target Directory: `common/on_actions/`
 
 ---
@@ -324,7 +352,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 >    | Details: | [Insert description of the engine hook being utilized, what event arrays it executes, and whether it overwrites or appends to vanilla core game loops.] |
 > ```
 
-## Structural Snippet Replicators (INLINE)
+## 3.3. Structural Snippet Replicators (INLINE)
 * Paradox Target Directory: `common/inline_scripts/`
 
 ---
@@ -355,7 +383,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 ***
 
-## Parametric Command Blocks (SCEFFECT)
+## 3.4. Parametric Command Blocks (SCEFFECT)
 * Paradox Target Directory: `common/scripted_effects/`
 * Rule Reminder: Every custom effect script manipulating economic balances or moving fleets must be wrapped in an explicit trigger validation layer to secure engine threads.
 
@@ -385,7 +413,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 >    | Details: | [Provide a breakdown of the inputs required, the logic math applied, and validation targets to prevent unexpected null pointer crashes.] |
 > ```
 
-## Conditional Engine Evaluators (SCTRIGGER)
+## 3.5. Conditional Engine Evaluators (SCTRIGGER)
 * Paradox Target Directory: `common/scripted_triggers/`
 * Rule Reminder: Triggers load using LIOS (Last In Only Served) rules. Duplicate file entries completely overwrite earlier definitions.
 
@@ -417,7 +445,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 ***
 
-## Diagnostic Failure Output Codes (ERROR)
+## 3.6. Diagnostic Failure Output Codes (ERROR)
 * Rule Reminder: Explicitly called via the native `log_error` effect block mechanism. Helps debug state breaks safely across the engineering team.
 
 ---
@@ -446,10 +474,10 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 >    | Details: | [Log the fallback warning format, script break trap coordinates, or corrupted index registry information tied to this alert hook.] |
 > ```
 
-# Architectural Layer: Graphic Assets & Interface Systems
+# 4. Architectural Layer: Graphic Assets & Interface Systems
 This layer handles the visual representation, rendering setups, clickable canvas blocks, and multi-lingual translation arrays.
 
-## Low-Level Texture Mapping Indexes (GFX)
+## 4.1. Low-Level Texture Mapping Indexes (GFX)
 * Paradox Target Directory: `interface/` (.gfx maps)
 * Rule Reminder: Loaded via FIOS rules. Filenames and scripts must adhere to standard lowercase file extensions to pass strict cross-platform filesystem validation checks.
 
@@ -481,7 +509,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 
 ***
 
-## Sound Environment Matrices (SOUND)
+## 4.2. Sound Environment Matrices (SOUND)
 * Paradox Target Directory: `sound/`
 * Rule Reminder: Loaded via FIOS rules. File tracks must retain standard case precision inside scripts to pass Linux filesystem checks.
 
@@ -511,7 +539,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 >    | Details: | [Log sound registry IDs, track mixing parameters, volume thresholds, and attenuation falloff patterns.] |
 > ```
 
-## Window Canvas Container Forms (GUI)
+## 4.3. Window Canvas Container Forms (GUI)
 * Paradox Target Directory: `interface/`
 * Rule Reminder: Interface configuration files load using FIOS rules. Duplicate visual components or variables loaded later are skipped by the parser.
 
@@ -543,7 +571,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 
 ***
 
-## Clickable Interface Triggers (BUTTON)
+## 4.4. Clickable Interface Triggers (BUTTON)
 * Paradox Target Directory: `interface/`
 
 ---
@@ -572,7 +600,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 >    | Details: | [Outline precise trigger box boundaries, cursor states, sound triggers, and calling script connections.] |
 > ```
 
-## Direct Text Entry Strings (LOCKEY)
+## 4.5. Direct Text Entry Strings (LOCKEY)
 * Paradox Target Directory: `localisation/english/`
 * Rule Reminder: Every file MUST use `UTF-8 with BOM` file encoding patterns to protect multi-language setups from breaking Linux execution pipelines. Alterations targeting base game text keys must reside in `localisation/replace/english/` subfolders to activate the engine's LIOS structural replacement routine.
 
@@ -604,7 +632,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 
 ***
 
-## Dynamic Script-Driven Translation Tables (SCRIPTEDLOC)
+## 4.6. Dynamic Script-Driven Translation Tables (SCRIPTEDLOC)
 * Paradox Target Directory: `common/scripted_localisation/`
 * Rule Reminder: Loaded via FIOS rules.
 
@@ -634,10 +662,10 @@ This layer handles the visual representation, rendering setups, clickable canvas
 >    | Details: | [Detail logic arrays evaluating data conditions to output translated keywords on the fly based on current target status.] |
 > ```
 
-# Architectural Layer: Core Economy Infrastructure & Space Colony Matrices
+# 5. Architectural Layer: Core Economy Infrastructure & Space Colony Matrices
 This layer houses the structural database entry types that define policies, build limits, dynamic resource pop consumption filters, and economic scale parameters.
 
-## Government Operating Policies (POLICY)
+## 5.1. Government Operating Policies (POLICY)
 * Paradox Target Directory: `common/policies/`
 * Rule Reminder: Safely handles multi-mod scaling non-destructively through standard Object Merging behaviors. Duplicate specific policy option components will overwrite structural arrays using index execution order rules.
 
@@ -669,7 +697,7 @@ This layer houses the structural database entry types that define policies, buil
 
 ***
 
-## Planetary Infrastructure Structures (BUILDING)
+## 5.2. Planetary Infrastructure Structures (BUILDING)
 * Paradox Target Directory: `common/buildings/`
 * Rule Reminder: Checked via background planet tile sweeps. Ensure custom building destruction modifiers pass dynamic trigger filters cleanly during system annex events to eliminate layout exceptions.
 
