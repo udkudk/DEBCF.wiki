@@ -38,6 +38,8 @@
   * [6.7. Imperial Ministry Objectives (COUNCILAGENDA)](#67-imperial-ministry-objectives-councilagenda)
   * [6.8. Ruler Election Platforms (MANDATE)](#68-ruler-election-platforms-mandate)
   * [6.9. Strategic Cabinet Seating (COUNCILPOSITION)](#69-strategic-cabinet-seating-councilposition)
+  * [6.10. Dynamic Narrative Progression Escalations (SITUATION)](#610-dynamic-narrative-progression-escalations-situation)
+  * [6.11. Narrative Escalation Modifiers (SITUATIONMOD)](#611-narrative-escalation-modifiers-situationmod)
 - [7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix](#7-structural-databases-character-profiles-tactical-modules--warfare-matrix)
   * [7.1. Dynamic Character Functions (LEADERROLE)](#71-dynamic-character-functions-leaderrole)
   * [7.2. Specialized Character Archetypes (LEADERCLASS)](#72-specialized-character-archetypes-leaderclass)
@@ -1028,7 +1030,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Outline fallback character assignment options, replacement cooldown boundaries, and localization setups.] |
 > ```
 
-## Dynamic Narrative Progression Escalations (SITUATION)
+## 6.10. Dynamic Narrative Progression Escalations (SITUATION)
 * Paradox Target Directory: `common/situations/`
 * Rule Reminder: Situations run on monthly ticking logic steps using progression intervals. Ensure all intermediate approach blocks map valid modifiers to prevent thread stalls when an empire changes its situational strategy mid-cycle.
 
@@ -1058,7 +1060,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document passive ticker scaling rates, monthly point calculations, and resolution loops.] |
 > ```
 
-## Narrative Escalation Modifiers (SITUATIONMOD)
+## 6.11. Narrative Escalation Modifiers (SITUATIONMOD)
 * Paradox Target Directory: `common/situation_modifiers/` or embedded in category lists
 
 ---
