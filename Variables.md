@@ -112,7 +112,8 @@ We can now use variables in a lot of different places:
 * Ordered script lists: scope to the country with the highest (or 3rd highest, or lowest) value for a variable or trigger.
 * In locs: if you refer to `[This.my_variable]`, it will print the value of the variable, so long as the variable is set.
 
-# 4. From (Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))
+# 4. From Discord (Stellaris Modding Den)
+See Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))
 
 ## 4.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:
 
