@@ -7,6 +7,7 @@ This Section is for Generic Wiki Pages. Copy & Paste in a new wiki file and don'
 # Table of Contents
 
 <!-- toc -->
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -31,6 +32,7 @@ If a section will not be used, simply delete that section.
 # Table of Contents
 
 <!-- toc -->
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
