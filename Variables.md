@@ -25,10 +25,12 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# 1. Wiki Section:
+# 1. Wiki Section
 See https://stellaris.paradoxwikis.com/Variables
 
-# 2. From `common/scripted_variables/00_scripted_variables.txt`
+# 2. From Stellaris Game Files
+
+## `common/scripted_variables/00_scripted_variables.txt`
 
 Add global variables here (`common/scripted_variables/`) that will be available in all script files.
 
@@ -36,14 +38,14 @@ Add global variables here (`common/scripted_variables/`) that will be available 
 
 They can be overridden in each normal script file.
 
-# 3. From `events/000_how_to_use_variables_in_script.txt`
+## 3. From `events/000_how_to_use_variables_in_script.txt`
 
-## 3.1. THE GRAND VARIABLES GUIDE
+### 3.1. THE GRAND VARIABLES GUIDE
 
 As of version 3.1, you can now do fancy things with variables in script. This is a short write-up of what exactly you can do.
 (For exact formatting of effects and triggers mentioned, see `logs/scripting_documentation`)
 
-## 3.2. Checking Variable Values
+### 3.2. Checking Variable Values
 
 * When you are using the value of a variable, you can now use dot scoping. E.g. `value = owner.capital_scope.my_variable`
 * You can also directly refer to the value of a trigger, e.g. `value = trigger:pop_amount`
@@ -52,7 +54,7 @@ As of version 3.1, you can now do fancy things with variables in script. This is
 * And you can use script values defined in `common/script_values` via `value:my_value`
 * This works almost everywhere where you are using variables. The exception is in the basic variable effects and triggers where you are specifying which variable to check or change.
 
-## 3.3. Setting Variables
+### 3.3. Setting Variables
 
 You can make a variable out of various numbers. The easiest is set_variable and change_variable, but you can also do:
 * `get_galaxy_setup_value`: galaxy setup options
@@ -60,7 +62,7 @@ You can make a variable out of various numbers. The easiest is set_variable and 
 * `export_modifier_to_variable`: the sum of the specific modifier applying to this scope, e.g. the amount of pop_citizen_happiness that a pop is gaining from all sources (including any country and planet modifiers).
 * `export_resource_income_to_variable`, `export_resource_stockpile_to_variable`: country's monthly income or current stockpile of a resource
 
-## 3.4. Manipulating Variables
+### 3.4. Manipulating Variables
 
 Once the variable is set, you can then alter it with standard mathematical operations: `change_variable (addition, subtraction), multiply/divide/modulo_variable`, etc.
 
@@ -78,7 +80,7 @@ Once you are done with a variable, you can clear it using `clear_variable`.
 
 Also worth noting: if you need to manipulate a variable in a trigger, you can use the `check_variable_arithmetic` trigger (which now supports an unlimited number of add/subtract/divide/multiply/modulo operations)
 
-## 3.5. Using Variables - The Wheres
+### 3.5. Using Variables - The Wheres
 
 We can now use variables in a lot of different places:
 * Any trigger that is comparing a single number, including ones with  . E.g. `pop_amount > my_variable`, `intel = { who = from value < trigger:pop_amount }`
