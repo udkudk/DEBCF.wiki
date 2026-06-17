@@ -141,7 +141,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Log the fixed mathematical float value, integer constant, or static mod check parameter defined for global file parsing usage.] |
 > ```
 
-* DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod
+* DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod = 1
    |  |  |
    | :--- | :--- |
    | File Path: | `common/scripted_variables/00_DEBCF_core_scripted_variables.txt` |
