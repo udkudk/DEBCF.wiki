@@ -121,9 +121,10 @@ We can now use variables in a lot of different places:
 * In locs: if you refer to `[This.my_variable]`, it will print the value of the variable, so long as the variable is set.
 
 # 3. From Discord (Stellaris Modding Den)
-See Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))
+See Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt)
 
 ## 3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:
+Source: [This Post](https://discord.com/channels/378985949373399040/1385448934910201946)
 
 Convention is 1 for a present mod, 0 for an absent mod.
 
