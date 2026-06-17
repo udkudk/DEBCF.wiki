@@ -1,3 +1,21 @@
+# Table of Contents
+
+<!-- toc -->
+
+<!-- tocstop -->
+
+<!--Horizontal Line-->
+---
+<!--Horizontal Line-->
+---
+
+This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.4.*`
+
+<!--Horizontal Line-->
+---
+<!--Horizontal Line-->
+---
+
 While creating examples of code via code blocks with 3 tilde, make sure to properly format it with `python` for `.txt`, and `cs` for localisation `.yml` files.
 
 # 1. Generic Wiki Page Template
