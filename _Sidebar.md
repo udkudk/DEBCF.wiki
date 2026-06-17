@@ -21,6 +21,7 @@
 
 * [Stellaris Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Stellaris-Tools-for-Modding-&-Gaming)
 * [Stellaris Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Stellaris-Modding-Documentation)
+    * [Variables](https://github.com/udkudk/DEBCF/wiki/Variables)
 
 <!--Horizontal Line-->
 ---
