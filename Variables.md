@@ -25,7 +25,8 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# 1. Wiki Section: https://stellaris.paradoxwikis.com/Variables
+# 1. Wiki Section:
+See https://stellaris.paradoxwikis.com/Variables
 
 # 2. From `common/scripted_variables/00_scripted_variables.txt`
 
