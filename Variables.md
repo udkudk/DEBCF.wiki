@@ -2,7 +2,7 @@
 
 <!-- toc -->
 
-- [1. Wiki Section: https://stellaris.paradoxwikis.com/Variables](#1-wiki-section-httpsstellarisparadoxwikiscomvariables)
+- [1. Wiki Section:](#1-wiki-section)
 - [2. From `common/scripted_variables/00_scripted_variables.txt`](#2-from-commonscripted_variables00_scripted_variablestxt)
 - [3. From `events/000_how_to_use_variables_in_script.txt`](#3-from-events000_how_to_use_variables_in_scripttxt)
   * [3.1. THE GRAND VARIABLES GUIDE](#31-the-grand-variables-guide)
