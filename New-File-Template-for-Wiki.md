@@ -14,7 +14,9 @@ This Section is for Generic Wiki Pages. Copy & Paste in a new wiki file and don'
 ---
 <!--Horizontal Line-->
 ---
+
 This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.4.*`
+
 <!--Horizontal Line-->
 ---
 <!--Horizontal Line-->
@@ -39,7 +41,9 @@ If a section will not be used, simply delete that section.
 ---
 <!--Horizontal Line-->
 ---
+
 This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.4.*`
+
 <!--Horizontal Line-->
 ---
 <!--Horizontal Line-->
