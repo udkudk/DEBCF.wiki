@@ -1,6 +1,18 @@
 # Table of Contents
 
 <!-- toc -->
+
+- [1. Wiki Section: https://stellaris.paradoxwikis.com/Variables](#1-wiki-section-httpsstellarisparadoxwikiscomvariables)
+- [2. From `common/scripted_variables/00_scripted_variables.txt`](#2-from-commonscripted_variables00_scripted_variablestxt)
+- [3. From `events/000_how_to_use_variables_in_script.txt`](#3-from-events000_how_to_use_variables_in_scripttxt)
+  * [3.1. THE GRAND VARIABLES GUIDE](#31-the-grand-variables-guide)
+  * [3.2. Checking Variable Values](#32-checking-variable-values)
+  * [3.3. Setting Variables](#33-setting-variables)
+  * [3.4. Manipulating Variables](#34-manipulating-variables)
+  * [3.5. Using Variables - The Wheres](#35-using-variables---the-wheres)
+- [4. From (Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))](#4-from-discord--stellaris-modding-denhttpsdiscordggcujjaqzutt--this-posthttpsdiscordcomchannels3789859493733990401385448934910201946)
+  * [4.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#41-using-scripted-variables--inline-scripts-for-mod-compatibility)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -9,9 +21,9 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# Wiki Section: https://stellaris.paradoxwikis.com/Variables
+# 1. Wiki Section: https://stellaris.paradoxwikis.com/Variables
 
-# From `common/scripted_variables/00_scripted_variables.txt`
+# 2. From `common/scripted_variables/00_scripted_variables.txt`
 
 Add global variables here (`common/scripted_variables/`) that will be available in all script files.
 
@@ -19,14 +31,14 @@ Add global variables here (`common/scripted_variables/`) that will be available 
 
 They can be overridden in each normal script file.
 
-# From `events/000_how_to_use_variables_in_script.txt`
+# 3. From `events/000_how_to_use_variables_in_script.txt`
 
-## THE GRAND VARIABLES GUIDE
+## 3.1. THE GRAND VARIABLES GUIDE
 
 As of version 3.1, you can now do fancy things with variables in script. This is a short write-up of what exactly you can do.
 (For exact formatting of effects and triggers mentioned, see `logs/scripting_documentation`)
 
-## Checking Variable Values
+## 3.2. Checking Variable Values
 
 * When you are using the value of a variable, you can now use dot scoping. E.g. `value = owner.capital_scope.my_variable`
 * You can also directly refer to the value of a trigger, e.g. `value = trigger:pop_amount`
@@ -35,15 +47,15 @@ As of version 3.1, you can now do fancy things with variables in script. This is
 * And you can use script values defined in `common/script_values` via `value:my_value`
 * This works almost everywhere where you are using variables. The exception is in the basic variable effects and triggers where you are specifying which variable to check or change.
 
-## Setting Variables
+## 3.3. Setting Variables
 
 You can make a variable out of various numbers. The easiest is set_variable and change_variable, but you can also do:
 * `get_galaxy_setup_value`: galaxy setup options
-* `export_trigger_value_to_variable`: the value of a trigger (e.g. number of pops in the empire). Should work for all triggers that are comparing a single numerical value. For triggers with { }, you can specify parameters = { }
+* `export_trigger_value_to_variable`: the value of a trigger (e.g. number of pops in the empire). Should work for all triggers that are comparing a single numerical value. For triggers with  , you can specify parameters =  
 * `export_modifier_to_variable`: the sum of the specific modifier applying to this scope, e.g. the amount of pop_citizen_happiness that a pop is gaining from all sources (including any country and planet modifiers).
 * `export_resource_income_to_variable`, `export_resource_stockpile_to_variable`: country's monthly income or current stockpile of a resource
 
-## Manipulating Variables
+## 3.4. Manipulating Variables
 
 Once the variable is set, you can then alter it with standard mathematical operations: `change_variable (addition, subtraction), multiply/divide/modulo_variable`, etc.
 
@@ -61,11 +73,11 @@ Once you are done with a variable, you can clear it using `clear_variable`.
 
 Also worth noting: if you need to manipulate a variable in a trigger, you can use the `check_variable_arithmetic` trigger (which now supports an unlimited number of add/subtract/divide/multiply/modulo operations)
 
-## Using Variables - The Wheres
+## 3.5. Using Variables - The Wheres
 
 We can now use variables in a lot of different places:
-* Any trigger that is comparing a single number, including ones with { }. E.g. `pop_amount > my_variable`, `intel = { who = from value < trigger:pop_amount }`
-* Any effect using a single number, including ones with { }. E.g. `add_experience = my_variable`.
+* Any trigger that is comparing a single number, including ones with  . E.g. `pop_amount > my_variable`, `intel = { who = from value < trigger:pop_amount }`
+* Any effect using a single number, including ones with  . E.g. `add_experience = my_variable`.
 * The count parameter of `while` loops!
 * Certain effects let you input variables for various reasons. E.g. multiplier on `add_modifier` (the modifier's bonuses will be multiplied by the variable), mult on `add_resource` (multiplies all resources granted by that effect)
 * Triggered resource tables can take a `multiplier = <variable>`:
@@ -100,9 +112,9 @@ We can now use variables in a lot of different places:
 * Ordered script lists: scope to the country with the highest (or 3rd highest, or lowest) value for a variable or trigger.
 * In locs: if you refer to `[This.my_variable]`, it will print the value of the variable, so long as the variable is set.
 
-# From (Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))
+# 4. From (Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))
 
-## Using Scripted Variables & Inline Scripts for Mod Compatibility:
+## 4.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:
 
 Convention is 1 for a present mod, 0 for an absent mod.
 
