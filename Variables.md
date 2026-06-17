@@ -39,7 +39,7 @@ Add global variables here (`common/scripted_variables/`) that will be available 
 
 They can be overridden in each normal script file.
 
-## 2.2. From `events/000_how_to_use_variables_in_script.txt`
+## 2.2. `events/000_how_to_use_variables_in_script.txt`
 
 ### 2.2.1. THE GRAND VARIABLES GUIDE
 
