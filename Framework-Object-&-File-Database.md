@@ -141,6 +141,15 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Log the fixed mathematical float value, integer constant, or static mod check parameter defined for global file parsing usage.] |
 > ```
 
+* DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod
+   |  |  |
+   | :--- | :--- |
+   | File Path: | `common/scripted_variables/00_DEBCF_core_scripted_variables.txt` |
+   | Calling Reference Format: | `@DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod` |
+   | Target Scope: | Global script compilation layer |
+   | Persistence: | Static baseline compile register |
+   | Details: | This Mod Compatibility Variable is saved in the [Stellaris Modding Den discord, Spreadsheet of mod compatibility variables file](https://docs.google.com/spreadsheets/d/1wbKhAVczL0By2F2D9dDy5WC-do3XqguNuj-dms9vzIo/edit?gid=0#gid=0). <br> <br>  The reason we use global scripted variables is because they are loaded during Game Engine Launch. <br> <br>  Together with usage of Inline Scripts, you can configure normally unmodifiable files (such as buildings, districts etc...) to customise themselves according to existence of other mods. |
+
 ## 2.2. Scripted Local Variable Macros (LOCALVAR)
 * Rule Reminder: Local macros are file-bound string block replacements parsed dynamically during scope setup routines.
 
