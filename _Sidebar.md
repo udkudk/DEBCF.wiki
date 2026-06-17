@@ -19,24 +19,24 @@
 
 ## Stellaris Modding & Gaming
 
-* [Stellaris Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Stellaris-Modding-Documentation)
 * [Stellaris Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Stellaris-Tools-for-Modding-&-Gaming)
+* [Stellaris Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Stellaris-Modding-Documentation)
 
 <!--Horizontal Line-->
 ---
 
 ## Paradox Games Modding & Gaming
 
-* [Paradox Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Paradox-Modding-Documentation)
 * [Paradox Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Paradox-Tools-for-Modding-&-Gaming)
+* [Paradox Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Paradox-Modding-Documentation)
 
 <!--Horizontal Line-->
 ---
 
 ## Generic Modding & Gaming
 
-* [Generic Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Generic-Modding-Documentation)
 * [Generic Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Generic-Tools-for-Modding-&-Gaming)
+* [Generic Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Generic-Modding-Documentation)
 
 <!--Horizontal Line-->
 ---
