@@ -10,7 +10,7 @@
   * [3.3. Setting Variables](#33-setting-variables)
   * [3.4. Manipulating Variables](#34-manipulating-variables)
   * [3.5. Using Variables - The Wheres](#35-using-variables---the-wheres)
-- [4. From (Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt) > [This Post](https://discord.com/channels/378985949373399040/1385448934910201946))](#4-from-discord--stellaris-modding-denhttpsdiscordggcujjaqzutt--this-posthttpsdiscordcomchannels3789859493733990401385448934910201946)
+- [4. From Discord (Stellaris Modding Den)](#4-from-discord-stellaris-modding-den)
   * [4.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#41-using-scripted-variables--inline-scripts-for-mod-compatibility)
 
 <!-- tocstop -->
