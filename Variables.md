@@ -5,7 +5,7 @@
 - [1. Wiki Section](#1-wiki-section)
 - [2. From Stellaris Game Files](#2-from-stellaris-game-files)
   * [2.1. `common/scripted_variables/00_scripted_variables.txt`](#21-commonscripted_variables00_scripted_variablestxt)
-  * [2.2. From `events/000_how_to_use_variables_in_script.txt`](#22-from-events000_how_to_use_variables_in_scripttxt)
+  * [2.2. `events/000_how_to_use_variables_in_script.txt`](#22-events000_how_to_use_variables_in_scripttxt)
     + [2.2.1. THE GRAND VARIABLES GUIDE](#221-the-grand-variables-guide)
     + [2.2.2. Checking Variable Values](#222-checking-variable-values)
     + [2.2.3. Setting Variables](#223-setting-variables)
