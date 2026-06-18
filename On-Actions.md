@@ -81,24 +81,64 @@ on_action_name = {
 }
 ```
 
-## 2.2. `File Path 2`
-
-## 2.3. `File Path 3...`
-
-# 3. From Discord (Stellaris Modding Den)
-See Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt)
-
-## 3.1. TOPIC 1:
-Source: [This Post](DISCORD-POST-LINK)
-
-## 3.2. TOPIC 2:
-Source: [This Post](DISCORD-POST-LINK)
-
-## 3.3. TOPIC 3:
-Source: [This Post](DISCORD-POST-LINK)
-
 # 4. From by Github Contributors to the Project
 
-## 4.1. Contributor Name or Topic
+## How to use `fire_on_actions` and configure it's scope configurations
 
-TODO
+When you use `fire_on_action` to run either a `Vanilla` or a `Custom On_Action`, the Engine automatically assigns `ROOT` for on_action to the Scope you run `fire_on_action` from.
+
+And `PREV, PREVPREV` etc also work as if you're running an effect from the scope you run 'fire_on_action' from.
+
+This simplifies things a lot. For most on_action's, you don't need to play with scope overrides.
+
+However, if an `on_action` needs a specific Scope to specifically be something else (most likely to be a `Vanilla on_action`, as custom on_actions can be properly designed with those use cases you're using them for), you need to use Scope Overrides to manually assign scope(s).
+
+Here is an example of `fire_on_action`. Pay attention to the `scopes = {}` field:
+```python
+fire_on_action = {
+    on_action = on_ship_built
+    scopes = {
+        from = root.from OR prev.from		#	Planet Scope transfer (makes new Event's 'from' scope; this event's root's (the original ship) from)
+        }
+    }
+```
+
+The left side of (=) is the scope that will be used for the `on_action` that you run via `fire_on_action`.
+
+If you override the `from` scope as you did in here, `non-global event_targets` will not be available in the fired events. (as the `from` scope relation breaks, thus game can't track `non-global event_targets` while running the `on_action`)
+
+The right side of (=) is the scope you're transferring.
+
+Take note that this side assumes `fire_on_action` effect's scope as `prev` scope. (`THIS` if you're not overriding scopes, thus not using `scopes = {}` code block.)
+
+Take note that in this scope, only while you're overriding scopes, `fire_on_action` counts as a scope despite not being a scope. So you need to use either `root` to bypass it, or use an additional `prev` to access the scope that runs `fire_on_action`, and other scopes from that.
+* (e.g. instead of `from = from`, use `from = prev.from`)
+* (e.g. instead of `from = prev`, use `from = prev.prev`)
+* (e.g. instead of `from = prevprev`, use `from = prevprevprev`)
+You can also transfer `Global Event Targets`.
+
+## Basic Usage and Documentation of On Actions
+
+While Using/Creating Vanilla & Custom On Actions, use them in following syntax below, and also don't forget to add scope info to the file in comments.
+```python
+DEBCF_ACTION_<SCOPE>_<purpose> = {
+    events = {
+        <event-id>
+    }
+    random_events = {	#	Based on weights and in-event 'weight_multiplier = {}' code blocks, only runs 1 event.
+        <event-id>
+    }
+}
+```
+
+## Execution Order of Vanilla On Actions while the Game is initializing for First Time
+
+After you selected your Empire, Set-up Galaxy Generation Settings, and Clicked `NEXT` button, the Game starts to Generate the Game while following this sequence of Vanilla On Actions:
+
+| Step | On Action | Scope | What It Does? |
+| :---: | :--- | :--- | :--- |
+| 1 | empire_init_add_technologies | country | ??? TODO ??? |
+| 2 | empire_init_capital_planet | 
+| 3 | Target Scope: | Global script compilation layer |
+| 4 | Persistence: | Static baseline compile register |
+| 5 | Details: | Hardcoded float or integer constants evaluated globally during script loading routines to override game engine behaviors dynamically. |
