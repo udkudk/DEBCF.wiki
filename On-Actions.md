@@ -7,14 +7,10 @@
   * [2.1. `common/on_actions/99_README_ON_ACTIONS.txt`](#21-commonon_actions99_readme_on_actionstxt)
     + [2.1.1. GOOD PRACTICES FOR EVENTS FIRED BY ON ACTIONS](#211-good-practices-for-events-fired-by-on-actions)
     + [2.1.2. EXAMPLE:](#212-example)
-  * [2.2. `File Path 2`](#22-file-path-2)
-  * [2.3. `File Path 3...`](#23-file-path-3)
-- [3. From Discord (Stellaris Modding Den)](#3-from-discord-stellaris-modding-den)
-  * [3.1. TOPIC 1:](#31-topic-1)
-  * [3.2. TOPIC 2:](#32-topic-2)
-  * [3.3. TOPIC 3:](#33-topic-3)
-- [4. From by Github Contributors to the Project](#4-from-by-github-contributors-to-the-project)
-  * [4.1. Contributor Name or Topic](#41-contributor-name-or-topic)
+- [3. From by Github Contributors to the Project](#3-from-by-github-contributors-to-the-project)
+  * [3.1. How to use `fire_on_actions` and configure it's scope configurations](#31-how-to-use-fire_on_actions-and-configure-its-scope-configurations)
+  * [3.2. Basic Usage and Documentation of On Actions](#32-basic-usage-and-documentation-of-on-actions)
+  * [3.3. Execution Order of Vanilla On Actions while the Game is initializing for First Time](#33-execution-order-of-vanilla-on-actions-while-the-game-is-initializing-for-first-time)
 
 <!-- tocstop -->
 
@@ -81,9 +77,9 @@ on_action_name = {
 }
 ```
 
-# 4. From by Github Contributors to the Project
+# 3. From by Github Contributors to the Project
 
-## How to use `fire_on_actions` and configure it's scope configurations
+## 3.1. How to use `fire_on_actions` and configure it's scope configurations
 
 When you use `fire_on_action` to run either a `Vanilla` or a `Custom On_Action`, the Engine automatically assigns `ROOT` for on_action to the Scope you run `fire_on_action` from.
 
@@ -117,7 +113,7 @@ Take note that in this scope, only while you're overriding scopes, `fire_on_acti
 * (e.g. instead of `from = prevprev`, use `from = prevprevprev`)
 You can also transfer `Global Event Targets`.
 
-## Basic Usage and Documentation of On Actions
+## 3.2. Basic Usage and Documentation of On Actions
 
 While Using/Creating Vanilla & Custom On Actions, use them in following syntax below, and also don't forget to add scope info to the file in comments.
 ```python
@@ -131,7 +127,7 @@ DEBCF_ACTION_<SCOPE>_<purpose> = {
 }
 ```
 
-## Execution Order of Vanilla On Actions while the Game is initializing for First Time
+## 3.3. Execution Order of Vanilla On Actions while the Game is initializing for First Time
 
 After you selected your Empire, Set-up Galaxy Generation Settings, and Clicked `NEXT` button, the Game starts to Generate the Game while following this sequence of Vanilla On Actions:
 
