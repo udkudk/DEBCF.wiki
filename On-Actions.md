@@ -12,7 +12,7 @@
   * [3.2. Basic Usage and Documentation of On Actions](#32-basic-usage-and-documentation-of-on-actions)
   * [3.3. Execution Order of Events within On Actions (both Vanilla & Custom)](#33-execution-order-of-events-within-on-actions-both-vanilla--custom)
   * [3.4. Execution Order of Vanilla On Actions while the Game is initializing for First Time](#34-execution-order-of-vanilla-on-actions-while-the-game-is-initializing-for-first-time)
-  * [3.5. Other Useful Vanilla On Actions](#35-other-useful-vanilla-on-actions)
+  * [3.5. Various Useful Vanilla On Actions](#35-various-useful-vanilla-on-actions)
   * [3.6. Useful Template for Creation of new On Action Files (Delete unneeded things while using)](#36-useful-template-for-creation-of-new-on-action-files-delete-unneeded-things-while-using)
 
 <!-- tocstop -->
