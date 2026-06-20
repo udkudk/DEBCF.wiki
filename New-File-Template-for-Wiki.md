@@ -2,6 +2,9 @@
 
 <!-- toc -->
 
+- [1. Generic Wiki Page Template](#1-generic-wiki-page-template)
+- [2. Modding Documentation Page Template](#2-modding-documentation-page-template)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
