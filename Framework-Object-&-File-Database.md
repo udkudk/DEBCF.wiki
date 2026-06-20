@@ -37,7 +37,7 @@
   * [6.6. Exotic Historical Treasures (RELIC)](#66-exotic-historical-treasures-relic)
   * [6.7. Imperial Ministry Objectives (CAGENDA)](#67-imperial-ministry-objectives-cagenda)
   * [6.8. Ruler Election Platforms (MANDATE)](#68-ruler-election-platforms-mandate)
-  * [6.9. Strategic Cabinet Seating (CPOSITION)](#69-strategic-cabinet-seating-CPOSITION)
+  * [6.9. Strategic Cabinet Seating (CPOSITION)](#69-strategic-cabinet-seating-cposition)
   * [6.10. Dynamic Narrative Progression Escalations (SITUATION)](#610-dynamic-narrative-progression-escalations-situation)
   * [6.11. Narrative Escalation Modifiers (SITUATIONMOD)](#611-narrative-escalation-modifiers-situationmod)
 - [7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix](#7-structural-databases-character-profiles-tactical-modules--warfare-matrix)

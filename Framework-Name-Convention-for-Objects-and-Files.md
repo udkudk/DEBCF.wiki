@@ -15,15 +15,15 @@
 - [10. Component Matrix Fleet and System Rules](#10-component-matrix-fleet-and-system-rules)
 - [11. Component Matrix Unlock Elements and Council Systems](#11-component-matrix-unlock-elements-and-council-systems)
 - [12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations](#12-component-matrix-leaders-exploits-diplomatic-treaties-and-warfare-operations)
-- [13. Context Matrix Execution Scopes Entity Pointers 1 of 2](#13-context-matrix-execution-scopes-entity-pointers)
-- [15. Understanding Engine Overriding Mechanisms](#15-understanding-engine-overriding-mechanisms)
-  * [15.1. Directory Loading Rules Table](#151-directory-loading-rules-table)
-- [16. Important Mod Load Order Filename Strategies](#16-important-mod-load-order-filename-strategies)
-  * [16.1. Load Priority Filename Blueprints](#161-load-priority-filename-blueprints)
-- [17. Advanced Localisation Strategy for Frameworks](#17-advanced-localisation-strategy-for-frameworks)
-  * [17.1. Contextual Suffix Blueprint Blueprint](#171-contextual-suffix-blueprint-blueprint)
-- [18. Dynamic Interoperability and Mod Detection Loops](#18-dynamic-interoperability-and-mod-detection-loops)
-  * [18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility](#181-using-scripted-variables-and-inline-scripts-for-mod-compatibility)
+- [13. Context Matrix Execution Scopes Entity Pointers](#13-context-matrix-execution-scopes-entity-pointers)
+- [14. Understanding Engine Overriding Mechanisms](#14-understanding-engine-overriding-mechanisms)
+  * [14.1. Directory Loading Rules Table](#141-directory-loading-rules-table)
+- [15. Important Mod Load Order Filename Strategies](#15-important-mod-load-order-filename-strategies)
+  * [15.1. Load Priority Filename Blueprints](#151-load-priority-filename-blueprints)
+- [16. Advanced Localisation Strategy for Frameworks](#16-advanced-localisation-strategy-for-frameworks)
+  * [16.1. Contextual Suffix Blueprint Blueprint](#161-contextual-suffix-blueprint-blueprint)
+- [17. Dynamic Interoperability and Mod Detection Loops](#17-dynamic-interoperability-and-mod-detection-loops)
+  * [17.1. Using Scripted Variables and Inline Scripts for Mod Compatibility](#171-using-scripted-variables-and-inline-scripts-for-mod-compatibility)
 
 <!-- tocstop -->
 
@@ -260,11 +260,11 @@ Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script bl
 > **SCOPE VERIFICATION LAW**
 > Passing an event or effect call into an _invalid target scope context_ will immediately crash execution for that block or generate game engine "null pointer" exceptions in the background logs. Verify target contexts using the CWTools validation layer prior to branch commits.
 
-# 15. Understanding Engine Overriding Mechanisms
+# 14. Understanding Engine Overriding Mechanisms
 
 Stellaris uses highly specific file compilation algorithms. How you override base content depends strictly on the **Folder Type**. Understanding these rules prevents broken scripts!
 
-## 15.1. Directory Loading Rules Table
+## 14.1. Directory Loading Rules Table
 
 | Overriding Type | Logic Rule Definition | Paradox Folder/File Application |
 | :--- | :--- | :--- |
@@ -276,11 +276,11 @@ Stellaris uses highly specific file compilation algorithms. How you override bas
 > **THE REPLACEMENT DIRECTORY RULE (RED HIGH-PRIORITY)**
 > `localisation/` processing merges text keys non-destructively. Custom mod layout translation keys go in `localisation/english/` directly. To forcibly override or alter raw vanilla localization content strings, you MUST place your duplicate keys strictly within a nested **`localisation/replace/english/`** subfolder layout to call the engine's internal LIOS structural replacement routine.
 
-# 16. Important Mod Load Order Filename Strategies
+# 15. Important Mod Load Order Filename Strategies
 
 Because folder compilation acts strictly on alphabetical order, your physical text filenames dictate whether your mechanics apply before or after vanilla assets.
 
-## 16.1. Load Priority Filename Blueprints
+## 15.1. Load Priority Filename Blueprints
 * **`!_DEBCF_core_variables.txt`**
   * *Priority:* Absolute First.
   * *Use Case:* Forcing global macro variables or scripted localisations to lock first via FIOS mechanics.
@@ -295,11 +295,11 @@ Because folder compilation acts strictly on alphabetical order, your physical te
   * *Use Case 1 (Modular Extensibility):* Intentionally allowing sub-mods, compatibility patches, or companion frameworks to overwrite your baseline functions.
   * *Use Case 2 (Dynamic Interaction Loops):* High-priority mods populate global variables or flag triggers. Your low-priority base file, loading last, scans for their presence at runtime to alter script execution paths or scale specific interface frames automatically.
 
-# 17. Advanced Localisation Strategy for Frameworks
+# 16. Advanced Localisation Strategy for Frameworks
 
 Because **DEBCF** acts as a structural framework, localization strings must remain modular so child mods or integration expansions can dynamically pull or format content blocks safely. 
 
-## 17.1. Contextual Suffix Blueprint Blueprint
+## 16.1. Contextual Suffix Blueprint Blueprint
 When building out translation arrays inside your `.yml` files, adhere to these structural suffixes for text keys:
 
 * **\_name** => Display title of the game database entity.
@@ -317,11 +317,11 @@ When building out translation arrays inside your `.yml` files, adhere to these s
 * **\_error** => Warning alert fallback layouts triggered when a framework operation fails.
 *Example:* `DEBCF_LOCKEY_NOSCOPE_dependency_missing_error:0 "§RCRITICAL ERROR: dependency array corrupted!§!"`
 
-# 18. Dynamic Interoperability and Mod Detection Loops
+# 17. Dynamic Interoperability and Mod Detection Loops
 
 Using our lower priority alphabetical overrides (`z_DEBCF_` / `zz_DEBCF_`), the framework can dynamically scale, re-route scripting chains, or inject UI elements depending on what other mods are active in a player's playset.
 
-## 18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility
+## 17.1. Using Scripted Variables and Inline Scripts for Mod Compatibility
 Convention is $$\textcolor{green}{1}$$ for a present mod, $$\textcolor{red}{0}$$ for an absent mod. These variables can be used to create content conditional on other mods as follows (credit to **TTFTCUTS** from the _Stellaris Modding Den_ Discord Server for this invention):
 
 ```text
@@ -338,12 +338,12 @@ inline_script = example_conditional_script_$CASE$
 
 In `common/inline_scripts/example_conditional_script_1.txt`:
 ```text
-# 19. script (possibly blank) to include if the mod is present
+# 18. script (possibly blank) to include if the mod is present
 ```
 
 In `common/inline_scripts/example_conditional_script_0.txt`:
 ```text
-# 20. script (possibly blank) to include if the mod is absent
+# 19. script (possibly blank) to include if the mod is absent
 ```
 
 More complicated logic is also possible:
