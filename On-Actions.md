@@ -121,7 +121,7 @@ You can also transfer `Global Event Targets`.
 While Using/Creating Vanilla & Custom On Actions, use them in following syntax below, and also don't forget to add scope info to the file in comments.
 ```python
 DEBCF_ACTION_<SCOPE>_<purpose> = {
-    events = {	#	Event triggers gets evaluated and all the ones that can execute gets executed according to rules in [Execution Order of Events within On Actions (both Vanilla & Custom)](TODO)
+    events = {	#	Event triggers gets evaluated and all the ones that can execute gets executed according to rules in 'Execution Order of Events within On Actions (both Vanilla & Custom)'
         <event-id>
     }
     random_events = {	#	Based on weights and in-event 'weight_multiplier = {}' code blocks, only runs 1 event.
