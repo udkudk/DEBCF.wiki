@@ -2,6 +2,9 @@
 
 <!-- toc -->
 
+- [1. Control Characters (0–31)](#1-control-characters-0%E2%80%9331)
+- [2. Printable Characters (32–127)](#2-printable-characters-32%E2%80%93127)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -20,7 +23,7 @@ Many games, including all of Paradox Games uses ASCII character table for determ
 
 Here is the Table:
 
-# Control Characters (0–31)
+# 1. Control Characters (0–31)
 The first 32 characters in the ASCII-table are unprintable control codes and are used to control peripherals such as printers.
 
 | DEC | Octal | HEX | Binary | HTML Number | HTML Name | Symbol | Description |
@@ -58,7 +61,7 @@ The first 32 characters in the ASCII-table are unprintable control codes and are
 | 30 | 036 | 1E | 00011110 | `&#30;` | - | RS | Record Separator |
 | 31 | 037 | 1F | 00011111 | `&#31;` | - | US | Unit Separator |
 
-# Printable Characters (32–127)
+# 2. Printable Characters (32–127)
 Codes 32-127 are common for all the different variations of the ASCII table, they are called printable characters, represent letters, digits, punctuation marks, and a few miscellaneous symbols. You will find almost every character on your keyboard. Character 127 represents the command DEL.
 
 | DEC | Octal | HEX | Binary | HTML Number | HTML Name | Symbol | Description |
