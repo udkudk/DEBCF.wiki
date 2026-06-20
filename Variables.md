@@ -166,8 +166,13 @@ Scripted Trigger undercoat provides one such set of generic conditional scripts 
 
 # 4. From by Github Contributors to the Project
 
-## 4.1. Execution Order of Variables
+## 4.1. Execution Order of Global and Local Variables and Overwriting them
 
 Global Variables (common/scripted_variables/*) gets loaded while Stellaris is initializing, before anything else. This allows usage of Inline Script + GLOBALVAR combination for mod compatibility (See: [3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#31-using-scripted-variables--inline-scripts-for-mod-compatibility))
 
+Global Variables load based on FIOS (First In, Only Served) and the order is based on [ASCII)](https://github.com/udkudk/DEBCF/wiki/ASCII-Table-(Useful-for-Loading-Order-Determination-in-Games)).
+To overwrite them, your File name should be changed to load before the original file.
+
 LOCALVAR's gets loaded while their relevant game file gets loaded. If a LOCALVAR's name is same as an existing GLOBALVAR, it temporarily overwrites it for that file only.
+
+You can only overwrite LOCALVAR's via a Full File Overwrite. Your file must have the exact same name, and load after the Vanilla/Mod File, which you can do by putting your mod below in Mod Order in Paradox Launcher.
