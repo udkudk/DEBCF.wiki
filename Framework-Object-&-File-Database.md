@@ -2,65 +2,7 @@
 
 <!-- toc -->
 
-- [1. Vanilla Overwrites, Engine Adjustments & Defs (OVERWRITE)](#1-vanilla-overwrites-engine-adjustments--defs-overwrite)
-- [2. Architectural Layer: Omnipresent Runtime Hooks & Memory States](#2-architectural-layer-omnipresent-runtime-hooks--memory-states)
-  * [2.1. Scripted Global Variable Constants (GLOBALVAR)](#21-scripted-global-variable-constants-globalvar)
-  * [2.2. Scripted Local Variable Macros (LOCALVAR)](#22-scripted-local-variable-macros-localvar)
-  * [2.3. Dynamic Scope Saved Variables (VARIABLE)](#23-dynamic-scope-saved-variables-variable)
-  * [2.4. Galaxy Game-State Switches (GLOBALFLAG)](#24-galaxy-game-state-switches-globalflag)
-  * [2.5. Scoped Entity Operational Flags (SCOPEFLAG)](#25-scoped-entity-operational-flags-scopeflag)
-  * [2.6. Persistent Global Event Targets (GLOBALTARGET)](#26-persistent-global-event-targets-globaltarget)
-  * [2.7. Volatile Scoped Event Targets (TEMPTARGET)](#27-volatile-scoped-event-targets-temptarget)
-- [3. Architectural Layer: Core Logic & Scripting Engines](#3-architectural-layer-core-logic--scripting-engines)
-  * [3.1. Asynchronous Logic Routines (EVENT)](#31-asynchronous-logic-routines-event)
-  * [3.2. Engine Pulse & Lifecycle Hooks (ACTION)](#32-engine-pulse--lifecycle-hooks-action)
-  * [3.3. Structural Snippet Replicators (INLINE)](#33-structural-snippet-replicators-inline)
-  * [3.4. Parametric Command Blocks (SCEFFECT)](#34-parametric-command-blocks-sceffect)
-  * [3.5. Conditional Engine Evaluators (SCTRIGGER)](#35-conditional-engine-evaluators-sctrigger)
-  * [3.6. Diagnostic Failure Output Codes (ERROR)](#36-diagnostic-failure-output-codes-error)
-- [4. Architectural Layer: Graphic Assets & Interface Systems](#4-architectural-layer-graphic-assets--interface-systems)
-  * [4.1. Low-Level Texture Mapping Indexes (GFX)](#41-low-level-texture-mapping-indexes-gfx)
-  * [4.2. Sound Environment Matrices (SOUND)](#42-sound-environment-matrices-sound)
-  * [4.3. Window Canvas Container Forms (GUI)](#43-window-canvas-container-forms-gui)
-  * [4.4. Clickable Interface Triggers (BUTTON)](#44-clickable-interface-triggers-button)
-  * [4.5. Direct Text Entry Strings (LOCKEY)](#45-direct-text-entry-strings-lockey)
-  * [4.6. Dynamic Script-Driven Translation Tables (SCRIPTEDLOC)](#46-dynamic-script-driven-translation-tables-scriptedloc)
-- [5. Architectural Layer: Core Economy Infrastructure & Space Colony Matrices](#5-architectural-layer-core-economy-infrastructure--space-colony-matrices)
-  * [5.1. Government Operating Policies (POLICY)](#51-government-operating-policies-policy)
-  * [5.2. Planetary Infrastructure Structures (BUILDING)](#52-planetary-infrastructure-structures-building)
-- [6. Structural Databases: Progress, Unlocks & Galactic Leadership Matrix](#6-structural-databases-progress-unlocks--galactic-leadership-matrix)
-  * [6.1. Government Authority Civics (CIVIC)](#61-government-authority-civics-civic)
-  * [6.2. Scientific Tree Advancements (TECHNOLOGY)](#62-scientific-tree-advancements-technology)
-  * [6.3. Ideological Trait Progression Trees (TRADITION)](#63-ideological-trait-progression-trees-tradition)
-  * [6.4. Ultimate Evolutionary Achievements (PERK)](#64-ultimate-evolutionary-achievements-perk)
-  * [6.5. Generational Civilization Origins (ORIGIN)](#65-generational-civilization-origins-origin)
-  * [6.6. Exotic Historical Treasures (RELIC)](#66-exotic-historical-treasures-relic)
-  * [6.7. Imperial Ministry Objectives (COUNCILAGENDA)](#67-imperial-ministry-objectives-councilagenda)
-  * [6.8. Ruler Election Platforms (MANDATE)](#68-ruler-election-platforms-mandate)
-  * [6.9. Strategic Cabinet Seating (COUNCILPOSITION)](#69-strategic-cabinet-seating-councilposition)
-  * [6.10. Dynamic Narrative Progression Escalations (SITUATION)](#610-dynamic-narrative-progression-escalations-situation)
-  * [6.11. Narrative Escalation Modifiers (SITUATIONMOD)](#611-narrative-escalation-modifiers-situationmod)
-- [7. Structural Databases: Character Profiles, Tactical Modules & Warfare Matrix](#7-structural-databases-character-profiles-tactical-modules--warfare-matrix)
-  * [7.1. Dynamic Character Functions (LEADERROLE)](#71-dynamic-character-functions-leaderrole)
-  * [7.2. Specialized Character Archetypes (LEADERCLASS)](#72-specialized-character-archetypes-leaderclass)
-  * [7.3. Biographical Character Histories (LEADERBACK)](#73-biographical-character-histories-leaderback)
-  * [7.4. Empire AI Disposition Vectors (PERSONALITY)](#74-empire-ai-disposition-vectors-personality)
-  * [7.5. Character Modifier Qualities (TRAIT)](#75-character-modifier-qualities-trait)
-  * [7.6. Covert Subversion Operations (SPYOPERATION)](#76-covert-subversion-operations-spyoperation)
-  * [7.7. Dimensional Convergence Portals (ASTRALRIFT)](#77-dimensional-convergence-portals-astralrift)
-  * [7.8. Extra-Dimensional Entity Registries (RIFTINHABIT)](#78-extra-dimensional-entity-registries-riftinhabit)
-  * [7.9. Local Celestial Unconformities (ANOMALY)](#79-local-celestial-unconformities-anomaly)
-  * [7.10. Planetary Subsurface Ruins (ARCHAEOLOGY)](#710-planetary-subsurface-ruins-archaeology)
-  * [7.11. Focused Research Ventures (SPECIALPROJ)](#711-focused-research-ventures-specialproj)
-  * [7.12. Spatial Grid Phenoms (WEATHER)](#712-spatial-grid-phenoms-weather)
-  * [7.13. Tactical Offense Hardware (WEAPONCOMP)](#713-tactical-offense-hardware-weaponcomp)
-  * [7.14. Defensive Utility Hardening (UTILITYCOMP)](#714-defensive-utility-hardening-utilitycomp)
-  * [7.15. Component Category Groups (COMPONENTSET)](#715-component-category-groups-componentset)
-  * [7.16. Hull Signature Dampening (CLOAKING)](#716-hull-signature-dampening-cloaking)
-  * [7.17. Mega-Infrastructure Projects (MEGABUILD)](#717-mega-infrastructure-projects-megabuild)
-  * [7.18. Political Special Interest Groups (FACTION)](#718-political-special-interest-groups-faction)
-  * [7.19. Inter-Empire Bilateral Treaties (AGREEMENT)](#719-inter-empire-bilateral-treaties-agreement)
-  * [7.20. Mercenary Outpost Exchanges (BAZAAR)](#720-mercenary-outpost-exchanges-bazaar)
+
 
 <!-- tocstop -->
 
@@ -111,7 +53,7 @@ You can see The Name Convention for these Files and Objects in [[Framework Name 
 # 2. Architectural Layer: Omnipresent Runtime Hooks & Memory States
 This foundational infrastructure holds global engine pointers, mathematical script constraints, and systemic memory registries accessible across all scopes.
 
-## 2.1. Scripted Global Variable Constants (GLOBALVAR)
+## 2.1. Scripted Global Variable Constants (GVAR)
 * Paradox Target Directory: `common/scripted_variables/`
 * Rule Reminder: Loaded via FIOS rules. Must be prefixed with `@` inside scripts. The trailing custom purpose string block must stay strictly lowercase and under 20 characters to preserve parsing memory footprints.
 
@@ -119,11 +61,11 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_GLOBALVAR_NOSCOPE_<purpose>`
+> * `DEBCF_GVAR_NOSCOPE_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | `common/scripted_variables/!_DEBCF_core_variables.txt` |
->     | Calling Reference Format: | `@DEBCF_GLOBALVAR_NOSCOPE_<purpose>` |
+>     | Calling Reference Format: | `@DEBCF_GVAR_NOSCOPE_<purpose>` |
 >     | Target Scope: | Global script compilation layer |
 >     | Persistence: | Static baseline compile register |
 >     | Details: | Hardcoded float or integer constants evaluated globally during script loading routines to override game engine behaviors dynamically. |
@@ -131,37 +73,37 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_GLOBALVAR_NOSCOPE_<purpose>`
+> * `DEBCF_GVAR_NOSCOPE_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | `common/scripted_variables/!_DEBCF_core_variables.txt` |
->    | Calling Reference Format: | `@DEBCF_GLOBALVAR_NOSCOPE_<purpose>` |
+>    | Calling Reference Format: | `@DEBCF_GVAR_NOSCOPE_<purpose>` |
 >    | Target Scope: | Global script compilation layer |
 >    | Persistence: | Static baseline compile register |
 >    | Details: | [Log the fixed mathematical float value, integer constant, or static mod check parameter defined for global file parsing usage.] |
 > ```
 
-* DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod = 1
+* DEBCF_GVAR_NOSCOPE_has_debcf_mod = 1
    |  |  |
    | :--- | :--- |
    | File Path: | `common/scripted_variables/00_DEBCF_core_scripted_variables.txt` |
-   | Calling Reference Format: | `@DEBCF_GLOBALVAR_NOSCOPE_has_debcf_mod` |
+   | Calling Reference Format: | `@DEBCF_GVAR_NOSCOPE_has_debcf_mod` |
    | Target Scope: | Global script compilation layer |
    | Persistence: | Static baseline compile register |
    | Details: | This Mod Compatibility Variable is saved in the [Stellaris Modding Den discord, Spreadsheet of mod compatibility variables file](https://docs.google.com/spreadsheets/d/1wbKhAVczL0By2F2D9dDy5WC-do3XqguNuj-dms9vzIo/edit?gid=0#gid=0). <br> <br>  The reason we use global scripted variables is because they are loaded during Game Engine Launch. <br> <br>  Together with usage of Inline Scripts, you can configure normally unmodifiable files (such as buildings, districts etc...) to customise themselves according to existence of other mods. |
 
-## 2.2. Scripted Local Variable Macros (LOCALVAR)
+## 2.2. Scripted Local Variable Macros (LVAR)
 * Rule Reminder: Local macros are file-bound string block replacements parsed dynamically during scope setup routines.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_LOCALVAR_<SCOPE>_<purpose>`
+> * `DEBCF_LVAR_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Dynamic context path placement |
->     | Calling Reference Format: | `@DEBCF_LOCALVAR_<SCOPE>_<purpose>` |
+>     | Calling Reference Format: | `@DEBCF_LVAR_<SCOPE>_<purpose>` |
 >     | Target Scope: | Local system compilation block boundary |
 >     | Persistence: | Volatile baseline script compilation layer |
 >     | Details: | Macro replacements handled instantly by the parser logic rules to optimize complex scripted triggers or effects within a single document layout. |
@@ -169,11 +111,11 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_LOCALVAR_<SCOPE>_<purpose>`
+> * `DEBCF_LVAR_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | [Insert calling component file path context here] |
->    | Calling Reference Format: | `@DEBCF_LOCALVAR_<SCOPE>_<purpose>` |
+>    | Calling Reference Format: | `@DEBCF_LVAR_<SCOPE>_<purpose>` |
 >    | Target Scope: | Local system compilation block boundary |
 >    | Persistence: | Volatile baseline script compilation layer |
 >    | Details: | [Document the local macro string substitution logic, math overrides, or conditional inline case blocks bounded to this entry.] |
@@ -181,14 +123,14 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## 2.3. Dynamic Scope Saved Variables (VARIABLE)
-* Rule Reminder: Clear out runtime `VARIABLE` inputs systematically before execution leaves a scope block to protect stability. Keep purpose under 20 characters to respect the 64-character limit.
+## 2.3. Dynamic Scope Saved Variables (SVAR)
+* Rule Reminder: Clear out runtime `SVAR` inputs systematically before execution leaves a scope block to protect stability. Keep purpose under 20 characters to respect the 64-character limit.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_VARIABLE_<SCOPE>_<purpose>`
+> * `DEBCF_SVAR_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Internal game save state memory registry |
@@ -200,7 +142,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_VARIABLE_<SCOPE>_<purpose>`
+> * `DEBCF_SVAR_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | Internal game save state memory registry |
@@ -210,14 +152,14 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Specify runtime persistence details, what scripts modify this value, and scope context rules needed to fetch this parameter accurately.] |
 > ```
 
-## 2.4. Galaxy Game-State Switches (GLOBALFLAG)
+## 2.4. Galaxy Game-State Switches (GFLAG)
 * Rule Reminder: Global flags persist engine-wide. Overuse impacts memory lookup indexes; ensure unique naming formats to prevent naming collisions with other mods.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_GLOBALFLAG_<purpose>`
+> * `DEBCF_GFLAG_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Global game state condition manager |
@@ -229,7 +171,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_GLOBALFLAG_<purpose>`
+> * `DEBCF_GFLAG_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | Global game state condition manager |
@@ -241,14 +183,14 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## 2.5. Scoped Entity Operational Flags (SCOPEFLAG)
+## 2.5. Scoped Entity Operational Flags (SFLAG)
 * Rule Reminder: Flags tied to specific entities clear automatically if the parent object is destroyed or annexed by script instructions.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_SCOPEFLAG_<SCOPE>_<purpose>`
+> * `DEBCF_SFLAG_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Entity data structure allocation bounds |
@@ -260,7 +202,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_SCOPEFLAG_<SCOPE>_<purpose>`
+> * `DEBCF_SFLAG_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | Entity data structure allocation bounds |
@@ -270,14 +212,14 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 >    | Details: | [Detail boolean behavior, condition requirements, lifetime limits, and modification scopes.] |
 > ```
 
-## 2.6. Persistent Global Event Targets (GLOBALTARGET)
+## 2.6. Persistent Global Event Targets (GTARGET)
 * Rule Reminder: Target references remain valid until explicitly overridden or wiped out via background clean script loops.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_GLOBALTARGET_<purpose>`
+> * `DEBCF_GTARGET_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Asynchronous engine global target cache |
@@ -289,7 +231,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_GLOBALTARGET_<purpose>`
+> * `DEBCF_GTARGET_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | Asynchronous engine global target cache |
@@ -301,14 +243,14 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 
 ***
 
-## 2.7. Volatile Scoped Event Targets (TEMPTARGET)
+## 2.7. Volatile Scoped Event Targets (TTARGET)
 * Rule Reminder: Wiping local targets before events or script triggers finish running prevents severe engine object leak loops.
 
 ---
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_TEMPTARGET_<purpose>`
+> * `DEBCF_TTARGET_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | Active execution block volatile buffer registers |
@@ -320,7 +262,7 @@ This foundational infrastructure holds global engine pointers, mathematical scri
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_TEMPTARGET_<purpose>`
+> * `DEBCF_TTARGET_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | Active execution block volatile buffer registers |
@@ -425,7 +367,7 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 ***
 
-## 3.4. Parametric Command Blocks (SCEFFECT)
+## 3.4. Parametric Command Blocks (SEFFECT)
 * Paradox Target Directory: `common/scripted_effects/`
 * Rule Reminder: Every custom effect script manipulating economic balances or moving fleets must be wrapped in an explicit trigger validation layer to secure engine threads.
 
@@ -433,10 +375,10 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_SCEFFECT_<SCOPE>_<purpose>`
+> * `DEBCF_SEFFECT_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
->     | File Path: | `common/scripted_effects/DEBCF_SCEFFECT_<SCOPE>_<purpose>.txt` |
+>     | File Path: | `common/scripted_effects/DEBCF_SEFFECT_<SCOPE>_<purpose>.txt` |
 >     | Variable Dependencies: | Intercepted parameters or active tracking integers |
 >     | Execution Scope: | Enforced logic target expectations |
 >     | Overwrite Model: | Safe non-destructive injection behavior |
@@ -445,17 +387,17 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_SCEFFECT_<SCOPE>_<purpose>`
+> * `DEBCF_SEFFECT_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
->    | File Path: | `common/scripted_effects/DEBCF_SCEFFECT_<SCOPE>_<purpose>.txt` |
+>    | File Path: | `common/scripted_effects/DEBCF_SEFFECT_<SCOPE>_<purpose>.txt` |
 >    | Variable Dependencies: | [List expected metrics passed or queried inside the script path] |
 >    | Execution Scope: | [Specify scope constraints: e.g., this = country, from = planet] |
 >    | Overwrite Model: | Safe non-destructive injection behavior |
 >    | Details: | [Provide a breakdown of the inputs required, the logic math applied, and validation targets to prevent unexpected null pointer crashes.] |
 > ```
 
-## 3.5. Conditional Engine Evaluators (SCTRIGGER)
+## 3.5. Conditional Engine Evaluators (STRIGGER)
 * Paradox Target Directory: `common/scripted_triggers/`
 * Rule Reminder: Triggers load using LIOS (Last In Only Served) rules. Duplicate file entries completely overwrite earlier definitions.
 
@@ -463,10 +405,10 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_SCTRIGGER_<SCOPE>_<purpose>`
+> * `DEBCF_STRIGGER_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
->     | File Path: | `common/scripted_triggers/DEBCF_SCTRIGGER_<SCOPE>_<purpose>.txt` |
+>     | File Path: | `common/scripted_triggers/DEBCF_STRIGGER_<SCOPE>_<purpose>.txt` |
 >     | Boolean Outputs: | True/False evaluation signatures |
 >     | Scope Alignment: | Explicit compiler validation layers |
 >     | Overwrite Model: | Full configuration overrides (LIOS framework) |
@@ -475,10 +417,10 @@ This layer houses the foundational execution files, triggers, macros, diagnostic
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_SCTRIGGER_<SCOPE>_<purpose>`
+> * `DEBCF_STRIGGER_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
->    | File Path: | `common/scripted_triggers/DEBCF_SCTRIGGER_<SCOPE>_<purpose>.txt` |
+>    | File Path: | `common/scripted_triggers/DEBCF_STRIGGER_<SCOPE>_<purpose>.txt` |
 >    | Boolean Outputs: | True/False evaluation signatures |
 >    | Scope Alignment: | [Specify structural bounds needed to pass validation checks safely] |
 >    | Overwrite Model: | Full configuration overrides (LIOS framework) |
@@ -674,7 +616,7 @@ This layer handles the visual representation, rendering setups, clickable canvas
 
 ***
 
-## 4.6. Dynamic Script-Driven Translation Tables (SCRIPTEDLOC)
+## 4.6. Dynamic Script-Driven Translation Tables (SLOCKEY)
 * Paradox Target Directory: `common/scripted_localisation/`
 * Rule Reminder: Loaded via FIOS rules.
 
@@ -682,10 +624,10 @@ This layer handles the visual representation, rendering setups, clickable canvas
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_SCRIPTEDLOC_<SCOPE>_<purpose>`
+> * `DEBCF_SLOCKEY_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
->     | File Path: | `common/scripted_localisation/DEBCF_SCRIPTEDLOC_<SCOPE>_<purpose>.txt` |
+>     | File Path: | `common/scripted_localisation/DEBCF_SLOCKEY_<SCOPE>_<purpose>.txt` |
 >     | Trigger Routines: | Component condition verification triggers |
 >     | Value Return Type: | Context-specific localization entry references |
 >     | Overwrite Model: | Engine layer parameter adjustments (FIOS format) |
@@ -694,10 +636,10 @@ This layer handles the visual representation, rendering setups, clickable canvas
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_SCRIPTEDLOC_<SCOPE>_<purpose>`
+> * `DEBCF_SLOCKEY_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
->    | File Path: | `common/scripted_localisation/DEBCF_SCRIPTEDLOC_<SCOPE>_<purpose>.txt` |
+>    | File Path: | `common/scripted_localisation/DEBCF_SLOCKEY_<SCOPE>_<purpose>.txt` |
 >    | Trigger Routines: | [List internal conditional validation checkpoints evaluated for text switches] |
 >    | Value Return Type: | [Specify output keys returned: e.g., active localization entry names] |
 >    | Overwrite Model: | Engine layer parameter adjustments (FIOS format) |
@@ -950,7 +892,7 @@ This layer governs the structural object types handling government form choices,
 >    | Details: | [Document dynamic background collection counts constraints, asset illustration maps, and unlock sites.] |
 > ```
 
-## 6.7. Imperial Ministry Objectives (COUNCILAGENDA)
+## 6.7. Imperial Ministry Objectives (CAGENDA)
 * Paradox Target Directory: `common/council_agendas/`
 * Rule Reminder: Agendas run on a multi-year preparation timeline. Setting excessive progress cost thresholds without balancing agenda speed modifiers will cause the AI to stall its government pacing.
 
@@ -958,7 +900,7 @@ This layer governs the structural object types handling government form choices,
 
 > [!IMPORTANT]
 > Entry Fields:
-> * `DEBCF_COUNCILAGENDA_<SCOPE>_<purpose>`
+> * `DEBCF_CAGENDA_<SCOPE>_<purpose>`
 >     |  |  |
 >     | :--- | :--- |
 >     | File Path: | `common/council_agendas/DEBCF_agendas.txt` |
@@ -970,7 +912,7 @@ This layer governs the structural object types handling government form choices,
 > [!TIP]
 > Template For New Entries
 > ```markdown
-> * `DEBCF_COUNCILAGENDA_<SCOPE>_<purpose>`
+> * `DEBCF_CAGENDA_<SCOPE>_<purpose>`
 >    |  |  |
 >    | :--- | :--- |
 >    | File Path: | `common/council_agendas/DEBCF_agendas.txt` |

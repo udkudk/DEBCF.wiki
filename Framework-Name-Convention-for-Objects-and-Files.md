@@ -2,29 +2,7 @@
 
 <!-- toc -->
 
-- [1. Developer Code Conventions: DEBCF Mod Project](#1-developer-code-conventions-debcf-mod-project)
-- [2. Prefix Global Architecture Rule](#2-prefix-global-architecture-rule)
-  * [2.1. Core Rules](#21-core-rules)
-- [3. Mandatory Development Core Rules](#3-mandatory-development-core-rules)
-- [4. Best Practice Naming Scheme Recommendations](#4-best-practice-naming-scheme-recommendations)
-- [5. Critical Engine Limitations and Design Warnings](#5-critical-engine-limitations-and-design-warnings)
-- [6. Critical Cross Platform Compatibility Rules](#6-critical-cross-platform-compatibility-rules)
-- [7. Component Matrix Logic Foundations](#7-component-matrix-logic-foundations)
-- [8. Component Matrix Art Assets and Memory Variables](#8-component-matrix-art-assets-and-memory-variables)
-- [9. Component Matrix Structural Databases](#9-component-matrix-structural-databases)
-- [10. Component Matrix Fleet and System Rules](#10-component-matrix-fleet-and-system-rules)
-- [11. Component Matrix Unlock Elements and Council Systems](#11-component-matrix-unlock-elements-and-council-systems)
-- [12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations](#12-component-matrix-leaders-exploits-diplomatic-treaties-and-warfare-operations)
-- [13. Context Matrix Execution Scopes Entity Pointers 1 of 2](#13-context-matrix-execution-scopes-entity-pointers-1-of-2)
-- [14. Context Matrix Execution Scopes Systemic Pointers 2 of 2](#14-context-matrix-execution-scopes-systemic-pointers-2-of-2)
-- [15. Understanding Engine Overriding Mechanisms](#15-understanding-engine-overriding-mechanisms)
-  * [15.1. Directory Loading Rules Table](#151-directory-loading-rules-table)
-- [16. Important Mod Load Order Filename Strategies](#16-important-mod-load-order-filename-strategies)
-  * [16.1. Load Priority Filename Blueprints](#161-load-priority-filename-blueprints)
-- [17. Advanced Localisation Strategy for Frameworks](#17-advanced-localisation-strategy-for-frameworks)
-  * [17.1. Contextual Suffix Blueprint Blueprint](#171-contextual-suffix-blueprint-blueprint)
-- [18. Dynamic Interoperability and Mod Detection Loops](#18-dynamic-interoperability-and-mod-detection-loops)
-  * [18.1. Using Scripted Variables and Inline Scripts for Mod Compatibility](#181-using-scripted-variables-and-inline-scripts-for-mod-compatibility)
+
 
 <!-- tocstop -->
 
@@ -56,7 +34,7 @@ Every script filename, dynamic variable pointer, custom user interface element, 
 
 ## 2.1. Core Rules
 1. **Case Contrast Requirement:** Structural metadata keys (`DEBCF`, `OBJECT_TYPE`, `USAGE_SCOPE`) MUST stay strictly UPPERCASE. The trailing `detailed_purpose` custom logic string MUST be lowercase.
-2. **No Segment Chaining Underscores:** Do not use internal underscores inside tags (use `GLOBALVAR`, not `GLOBAL_VAR`). Underscores are reserved strictly to separate the main modular segments.
+2. **No Segment Chaining Underscores:** Do not use internal underscores inside tags (use `GVAR`, not `GLOBAL_VAR`). Underscores are reserved strictly to separate the main modular segments.
 
 # 3. Mandatory Development Core Rules
 
@@ -64,7 +42,7 @@ To ensure flawless runtime execution, every developer on the project must adhere
 
 $$\text{\textcolor{red}{1. Namespace Declarations:}}$$ Every file inside the `events/` folder MUST establish a clean all-uppercase namespace header matching your event prefix (e.g., `namespace = DEBCF_EVENT_COUNTRY`).
 
-$$\text{\textcolor{red}{2. Dynamic Cleanup:}}$$ Any `TEMPTARGET` or runtime `VARIABLE` initialized inside an event block MUST be systematically cleared out or set to `0` once execution leaves that scope block.
+$$\text{\textcolor{red}{2. Dynamic Cleanup:}}$$ Any `TTARGET` or runtime `SVAR` initialized inside an event block MUST be systematically cleared out or set to `0` once execution leaves that scope block.
 
 $$\text{\textcolor{red}{3. No Raw Vanilla Overwrites:}}$$ Never touch vanilla mod assets directly. Use object merging or explicit load order file injections to safely introduce custom changes.
 
@@ -90,7 +68,7 @@ $$\text{\textcolor{red}{4. Trigger Validation:}}$$ Every custom `EFFECT` script 
 
 > [!WARNING]
 > $$\text{\textcolor{orange}{THE 64-CHARACTER MEMORY TRUNCATION CLIFF}}$$
-> Stellaris hardcaps dynamic string data registers at 64 characters max. While the file loader reads filenames up to 256 characters, internal runtime engines handling `GLOBALFLAG`, `SCOPEFLAG`, `VARIABLE`, and `GLOBALTARGET` silently truncate anything past 64 characters in save files.
+> Stellaris hardcaps dynamic string data registers at 64 characters max. While the file loader reads filenames up to 256 characters, internal runtime engines handling `GFLAG`, `SFLAG`, `SVAR`, and `GTARGET` silently truncate anything past 64 characters in save files.
 > Keep your lowercase `<detailed_purpose>` under 20 characters to guarantee save stability!
 > *Note: On GitHub, this Warning block is Brown; look below for severe errors.*
 
@@ -128,13 +106,13 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring b
 | EVENT | Custom Events Engine | events/ |
 | ACTION | Custom On Actions Hooks | common/on_actions/ |
 | INLINE | Inline Script Includes | common/inline_scripts/ |
-| SCEFFECT | Scripted Macro Effects | common/scripted_effects/ |
-| SCTRIGGER | Scripted Macro Triggers | common/scripted_triggers/ |
+| SEFFECT | Scripted Macro Effects | common/scripted_effects/ |
+| STRIGGER | Scripted Macro Triggers | common/scripted_triggers/ |
 | GUI | Custom Event UI Layouts | interface/ |
 | BUTTON | Clickable UI Button Assets | interface/ (Buttons / Layouts) |
 | ERROR | Diagnostic Engine Errors | Called via 'log_error' effect |
 | LOCKEY | Custom Localisation Keys | localisation/english/ |
-| SCRIPTEDLOC | Dynamic Script Localisation | common/scripted_localisation/ |
+| SLOCKEY | Dynamic Script Localisation | common/scripted_localisation/ |
 
 # 8. Component Matrix Art Assets and Memory Variables
 
@@ -144,13 +122,13 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring a
 | :--- | :--- | :--- |
 | GFX | Interface Art Definition | interface/ (.gfx asset maps) |
 | SOUND | Sound Effects / Music Hooks | sound/ (.sfx references) |
-| GLOBALVAR | Scripted Global Variable Constant | common/scripted_variables/ (@xxx) |
-| LOCALVAR | Scripted Local Variable Macro | File-bound macro string block |
-| VARIABLE | Scope Saved Variable | Dynamic runtime tracking variables |
-| GLOBALFLAG | Engine Global Flag | Galaxy-wide binary game-state switches |
-| SCOPEFLAG | Context Scope Flag | Entity-locked binary state switches |
-| GLOBALTARGET | Global Event Target | Persistent multi-event pointer memory |
-| TEMPTARGET | Temporary Event Target | Volatile block-isolated pointer memory |
+| GVAR | Scripted Global Variable Constant | common/scripted_variables/ (@xxx) |
+| LVAR | Scripted Local Variable Macro | File-bound macro string block |
+| SVAR | Scope Saved Variable | Dynamic runtime tracking variables |
+| GFLAG | Engine Global Flag | Galaxy-wide binary game-state switches |
+| SFLAG | Context Scope Flag | Entity-locked binary state switches |
+| GTARGET | Global Event Target | Persistent multi-event pointer memory |
+| TTARGET | Temporary Event Target | Volatile block-isolated pointer memory |
 | EVENTCHAIN | Event Chain Tracking Blocks | common/event_chains/ |
 
 # 9. Component Matrix Structural Databases
@@ -166,7 +144,7 @@ Use these identifiers for the `<OBJECT_TYPE>` slot when declaring economy infras
 | DEPOSIT | Planetary Resource Deposits | common/deposits/ |
 | RESOURCE | Strategic Trade Commodities | common/strategic_resources/ |
 | MARKET | Galactic Market Configuration | common/galactic_market/ |
-| ECONOMICCAT | Resource Modifier Category Rules | common/economic_categories/ |
+| ECOCAT | Resource Modifier Category Rules | common/economic_categories/ |
 
 # 10. Component Matrix Fleet and System Rules
 
@@ -200,7 +178,7 @@ Use these definitions for the `<OBJECT_TYPE>` slot when introducing character sh
 | CIVIC | Government Empire Civics | common/government/civics/ |
 | ORIGIN | Empire Starting Origins | common/governments/origins/ |
 | RELIC | Collectible Relics / Trophies | common/relics/ |
-| COUNCILAGENDA | Council Agenda System Unlocks | common/council_agendas/ |
+| CAGENDA | Council Agenda System Unlocks | common/council_agendas/ |
 | MANDATE | Democratic Ruler Objectives | common/mandates/ |
 | COUNCILPOSITION | Council Member Seat Types | common/councilor_positions/ |
 
@@ -244,7 +222,7 @@ Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script bl
 | SECTOR | Sub-Regional Administration | Core & Frontier Sector Layouts |
 | SYSTEM | Star System Coordinates | Solar Coordinates / Starbases |
 | PLANET | Celestial Worlds / Habitats | Planetary Surface Layer / Districts |
-| MEGASTRUCTURE | Megastructures Structures | Dyson Spheres / Ringworld Segments |
+| MEGASTRUC | Megastructures Structures | Dyson Spheres / Ringworld Segments |
 | FLEET | Combined Flotillas | Organized Fleets / Armadas / Strike Groups |
 | SHIP | Single Vessel Asset | Ship Hulls / Section Slot Math / Hangar Modules |
 | LEADER | Appointed Character Entities | Scientists / Admirals / Paragons / Officials |
@@ -260,8 +238,8 @@ Use these explicit designators inside the `<USAGE_SCOPE>` slot to define scope l
 | AGENTS | Espionage Infiltration Units | Asset Operations / Active Infiltrators |
 | ESPIONAGE | Empire Intelligence Networks | Global Spy Network Containers |
 | FEDERATION | Multilateral Alliances | Federation Types / Joint Level Progress |
-| GALACTICCOMMUNITY | Galactic Senate Assembly | Senate Sanctions / Imperium Resolutions |
-| ARCHAEOLOGICALSITE | Excavation Sites Context | Chapter Ticks / Site Modifiers |
+| GALCOM | Galactic Senate Assembly | Senate Sanctions / Imperium Resolutions |
+| ARCHAEOLSITE | Excavation Sites Context | Chapter Ticks / Site Modifiers |
 | RIFTSPACE | Astral Plane Layer Context | Rift Dimensions / Astral Choices |
 
 > [!IMPORTANT]

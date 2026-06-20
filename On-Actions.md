@@ -2,18 +2,7 @@
 
 <!-- toc -->
 
-- [1. Wiki Section](#1-wiki-section)
-- [2. From Stellaris Game Files](#2-from-stellaris-game-files)
-  * [2.1. `common/on_actions/99_README_ON_ACTIONS.txt`](#21-commonon_actions99_readme_on_actionstxt)
-    + [2.1.1. GOOD PRACTICES FOR EVENTS FIRED BY ON ACTIONS](#211-good-practices-for-events-fired-by-on-actions)
-    + [2.1.2. EXAMPLE:](#212-example)
-- [3. From by Github Contributors to the Project](#3-from-by-github-contributors-to-the-project)
-  * [3.1. How to use `fire_on_actions` and configure it's scope configurations](#31-how-to-use-fire_on_actions-and-configure-its-scope-configurations)
-  * [3.2. Basic Usage and Documentation of On Actions](#32-basic-usage-and-documentation-of-on-actions)
-  * [3.3. Execution Order of Events within On Actions (both Vanilla & Custom)](#33-execution-order-of-events-within-on-actions-both-vanilla--custom)
-  * [3.4. Execution Order of Vanilla On Actions while the Game is initializing for First Time](#34-execution-order-of-vanilla-on-actions-while-the-game-is-initializing-for-first-time)
-  * [3.5. Various Useful Vanilla On Actions](#35-various-useful-vanilla-on-actions)
-  * [3.6. Useful Template for Creation of new On Action Files (Delete unneeded things while using)](#36-useful-template-for-creation-of-new-on-action-files-delete-unneeded-things-while-using)
+
 
 <!-- tocstop -->
 
@@ -157,7 +146,7 @@ These doesn't have an Execution Order. They only get called when an action happe
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | `on_single_player_save_game_load` | **scope:** NOSCOPE (**!NOT GLOBAL**) | Gets executed when you load a savegame as long as you aren't in Multiplayer | 1. Scope isn't GLOBAL. It's NOSCOPE just like `on_game_start`, which means it has similar limitations and benefits. <br><br> 2. Does not run when loading MP saves due to OOS concerns <br><br> 3. Border related triggers/effects do not work. <br><br> 4. Performance efficient, but take note that this On Action runs every time you load a savegame. Be careful with events put there to not allow Player's to repeat Powerful Events infinitely.
 | 2 | `on_new_country_selected` | **This:** Newly selected Country | Gets executed when a player selects a new country during the game | NOTE: `from` scope can't scope to your previous Country. You need to use other methods instead |
-| 3 | Various Pulse On Actions (NOSCOPE): <br><br> `on_monthly_pulse` <br> `on_yearly_pulse` <br> `on_bi_yearly_pulse` <br> `on_five_year_pulse` <br> `on_decade_pulse` | **scope:** NOSCOPE (**!NOT GLOBAL**) | Gets Executed repeatedly. The time between each execution is based on their Pulse type. | 1. Scope isn't GLOBAL. It's NOSCOPE just like `on_game_start`, which means it has similar limitations and benefits. <br><br> 2. Pulse On Actions aren't executed based on MTTH. They get executed again and again on exactly their Pulse Duration. <br><br> 3. Most performance efficient type of Pulse On Actions. If you need to target only 1 Country, mark it with a GLOBALTARGET, and use these instead of Country scope Pulses. |
+| 3 | Various Pulse On Actions (NOSCOPE): <br><br> `on_monthly_pulse` <br> `on_yearly_pulse` <br> `on_bi_yearly_pulse` <br> `on_five_year_pulse` <br> `on_decade_pulse` | **scope:** NOSCOPE (**!NOT GLOBAL**) | Gets Executed repeatedly. The time between each execution is based on their Pulse type. | 1. Scope isn't GLOBAL. It's NOSCOPE just like `on_game_start`, which means it has similar limitations and benefits. <br><br> 2. Pulse On Actions aren't executed based on MTTH. They get executed again and again on exactly their Pulse Duration. <br><br> 3. Most performance efficient type of Pulse On Actions. If you need to target only 1 Country, mark it with a GTARGET, and use these instead of Country scope Pulses. |
 | 4 | Various Pulse On Actions (Country): <br><br> `on_monthly_pulse_country` <br> `on_yearly_pulse_country` <br> `on_bi_yearly_pulse_country` <br> `on_five_year_pulse_country` <br> `on_decade_pulse_country` | **scope:** country (every) | Gets Executed repeatedly. The time between each execution is based on their Pulse type. <br><br> **Note:** to prevent Game Freezes, Country Pulses trigger 1 Country each day instead of doing everything in one Game Day | 1. Only `country_types` with `has_pulse_events = yes` will get these events. Notably, Fallen/Awakened Empires will not get these events. <br><br> 2. Very Performance Costly because it runs in every Country in the game. |
 | 5 | Various Pulse On Actions (Colony): <br><br> `on_colony_monthly_pulse` <br> `on_colony_yearly_pulse` <br> `on_colony_5_year_pulse` <br> `on_colony_10_year_pulse` | **scope:** colony (every) | Gets Executed for each Colony every PULSE duration (counting up from colonisation date, includes home colony) | Most Performance Costly Pulse Actions belong to this category. Use `Pre-triggers` extensively to reduce performance impact. | 
 | 6 | Various Random On Actions <br><br>  e.g. <br> `on_cyberization_situation_random_events_list` <br> `on_colony_10_year_pulse_random_pop_events_list` <br> `on_five_year_random_pulse_country_fe_list` | **scope:** Scope of their Parent On Action | Usually gets executed by their Parent On Actions to provide additional `random_events = {}` blocks to Vanilla On Actions and fire multiple random events instead of just one. | 1. These are fired by Vanilla Events via `fire_on_action = {}` to provide additional `random_events = {}` blocks to Vanilla On Actions and fire multiple random events instead of just one. They usually have parent On Actions. <br><br> 2. They vary in Execution scopes, look for their Parent On Actions <br><br> 3. You can create your own easily via `fire_on_action` |
