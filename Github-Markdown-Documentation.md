@@ -14,61 +14,61 @@
   * [2.6. Further reading](#26-further-reading)
 - [3. Basic writing and formatting syntax in Github](#3-basic-writing-and-formatting-syntax-in-github)
   * [3.1. Headings](#31-headings)
-  * [4.2. Styling text](#42-styling-text)
-  * [4.3. Quoting text](#43-quoting-text)
-  * [4.4. Quoting code](#44-quoting-code)
-  * [4.5. Supported color models](#45-supported-color-models)
-  * [4.6. Links](#46-links)
+  * [3.2. Styling text](#32-styling-text)
+  * [3.3. Quoting text](#33-quoting-text)
+  * [3.4. Quoting code](#34-quoting-code)
+  * [3.5. Supported color models](#35-supported-color-models)
+  * [3.6. Links](#36-links)
   * [4.7. Section links](#47-section-links)
   * [6.1. Relative links](#61-relative-links)
   * [6.2. Custom anchors](#62-custom-anchors)
   * [7.1. Line breaks](#71-line-breaks)
   * [7.2. Images](#72-images)
-    + [7.2.1. The Picture element](#721-the-picture-element)
-  * [7.3. Lists](#73-lists)
-    + [7.3.1. Nested Lists](#731-nested-lists)
-  * [7.4. Task lists](#74-task-lists)
+    + [6.0.1. The Picture element](#601-the-picture-element)
+  * [6.1. Lists](#61-lists)
+    + [6.1.1. Nested Lists](#611-nested-lists)
+  * [6.2. Task lists](#62-task-lists)
   * [7.5. Mentioning people and teams](#75-mentioning-people-and-teams)
-  * [7.6. Referencing issues and pull requests](#76-referencing-issues-and-pull-requests)
-  * [7.7. Referencing external resources](#77-referencing-external-resources)
-  * [7.8. Uploading assets](#78-uploading-assets)
-  * [7.9. Using emojis](#79-using-emojis)
+  * [6.3. Referencing issues and pull requests](#63-referencing-issues-and-pull-requests)
+  * [6.4. Referencing external resources](#64-referencing-external-resources)
+  * [6.5. Uploading assets](#65-uploading-assets)
+  * [6.6. Using emojis](#66-using-emojis)
   * [7.10. Paragraphs](#710-paragraphs)
   * [7.11. Footnotes](#711-footnotes)
   * [7.12. Alerts](#712-alerts)
   * [7.13. Hiding content with comments](#713-hiding-content-with-comments)
   * [7.14. Ignoring Markdown formatting](#714-ignoring-markdown-formatting)
-  * [7.15. Disabling Markdown rendering](#715-disabling-markdown-rendering)
-  * [7.16. Further reading](#716-further-reading)
-- [8. Working with advanced formatting in Github](#8-working-with-advanced-formatting-in-github)
-  * [8.1. Organizing information with tables](#81-organizing-information-with-tables)
-    + [8.1.1. Creating a table](#811-creating-a-table)
-    + [8.1.2. Formatting content within your table](#812-formatting-content-within-your-table)
-    + [8.1.3. Further reading](#813-further-reading)
-  * [8.2. Organizing information with collapsed sections](#82-organizing-information-with-collapsed-sections)
-    + [8.2.1. Creating a collapsed section](#821-creating-a-collapsed-section)
-    + [8.3.1. Further reading](#831-further-reading)
-  * [8.4. Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks)
-    + [8.4.1. Fenced code blocks](#841-fenced-code-blocks)
-    + [8.4.2. Syntax highlighting](#842-syntax-highlighting)
-    + [8.4.3. Creating diagrams](#843-creating-diagrams)
-    + [8.4.4. Further reading](#844-further-reading)
-  * [8.5. Creating diagrams](#85-creating-diagrams)
-    + [8.5.1. About creating diagrams](#851-about-creating-diagrams)
-    + [8.5.2. Creating Mermaid diagrams](#852-creating-mermaid-diagrams)
-      - [8.5.2.1. Checking your version of Mermaid](#8521-checking-your-version-of-mermaid)
-    + [8.5.3. Creating GeoJSON and TopoJSON maps](#853-creating-geojson-and-topojson-maps)
-      - [8.5.3.1. Using GeoJSON](#8531-using-geojson)
-      - [8.5.3.2. Using TopoJSON](#8532-using-topojson)
-    + [8.5.4. Creating STL 3D models](#854-creating-stl-3d-models)
-  * [8.6. Writing mathematical expressions](#86-writing-mathematical-expressions)
-    + [8.6.1. About writing mathematical expressions](#861-about-writing-mathematical-expressions)
-    + [8.6.2. Writing inline expressions](#862-writing-inline-expressions)
-    + [8.6.3. Writing expressions as blocks](#863-writing-expressions-as-blocks)
-    + [8.6.4. Writing dollar signs in line with and within mathematical expressions](#864-writing-dollar-signs-in-line-with-and-within-mathematical-expressions)
-    + [8.6.5. Further reading](#865-further-reading)
-  * [8.7. Autolinked references and URLs](#87-autolinked-references-and-urls)
-    + [8.7.1. URLs](#871-urls)
+  * [6.7. Disabling Markdown rendering](#67-disabling-markdown-rendering)
+  * [6.8. Further reading](#68-further-reading)
+- [7. Working with advanced formatting in Github](#7-working-with-advanced-formatting-in-github)
+  * [7.1. Organizing information with tables](#71-organizing-information-with-tables)
+    + [7.1.1. Creating a table](#711-creating-a-table)
+    + [7.1.2. Formatting content within your table](#712-formatting-content-within-your-table)
+    + [7.1.3. Further reading](#713-further-reading)
+  * [7.2. Organizing information with collapsed sections](#72-organizing-information-with-collapsed-sections)
+    + [7.2.1. Creating a collapsed section](#721-creating-a-collapsed-section)
+    + [7.2.2. Further reading](#722-further-reading)
+  * [7.3. Creating and highlighting code blocks](#73-creating-and-highlighting-code-blocks)
+    + [7.3.1. Fenced code blocks](#731-fenced-code-blocks)
+    + [7.3.2. Syntax highlighting](#732-syntax-highlighting)
+    + [7.3.3. Creating diagrams](#733-creating-diagrams)
+    + [7.3.4. Further reading](#734-further-reading)
+  * [7.4. Creating diagrams](#74-creating-diagrams)
+    + [7.4.1. About creating diagrams](#741-about-creating-diagrams)
+    + [7.4.2. Creating Mermaid diagrams](#742-creating-mermaid-diagrams)
+      - [7.4.2.1. Checking your version of Mermaid](#7421-checking-your-version-of-mermaid)
+    + [7.4.3. Creating GeoJSON and TopoJSON maps](#743-creating-geojson-and-topojson-maps)
+      - [7.4.3.1. Using GeoJSON](#7431-using-geojson)
+      - [7.4.3.2. Using TopoJSON](#7432-using-topojson)
+    + [7.4.4. Creating STL 3D models](#744-creating-stl-3d-models)
+  * [7.5. Writing mathematical expressions](#75-writing-mathematical-expressions)
+    + [7.5.1. About writing mathematical expressions](#751-about-writing-mathematical-expressions)
+    + [7.5.2. Writing inline expressions](#752-writing-inline-expressions)
+    + [7.5.3. Writing expressions as blocks](#753-writing-expressions-as-blocks)
+    + [7.5.4. Writing dollar signs in line with and within mathematical expressions](#754-writing-dollar-signs-in-line-with-and-within-mathematical-expressions)
+    + [7.5.5. Further reading](#755-further-reading)
+  * [7.6. Autolinked references and URLs](#76-autolinked-references-and-urls)
+    + [7.6.1. URLs](#761-urls)
     + [8.7.2. Issues and pull requests](#872-issues-and-pull-requests)
     + [8.7.3. Labels](#873-labels)
     + [8.7.4. Commit SHAs](#874-commit-shas)
@@ -265,7 +265,7 @@ When you use two or more headings, GitHub automatically generates a table of con
 
 ![Screenshot of a README file with the drop-down menu for the table of contents exposed. The table of contents icon is outlined in dark orange.](https://docs.github.com/assets/cb-69181/mw-1440/images/help/repository/headings-toc.webp)
 
-## 4.2. Styling text
+## 3.2. Styling text
 
 You can indicate emphasis with bold, italic, strikethrough, subscript, or superscript text in comment fields and `.md` files.
 
@@ -280,7 +280,7 @@ You can indicate emphasis with bold, italic, strikethrough, subscript, or supers
 | Superscript            | `<sup> </sup>`      | None                                                                                  | `This is a <sup>superscript</sup> text`  | This is a <sup>superscript</sup> text  |                                                   |
 | Underline              | `<ins> </ins>`      | None                                                                                  | `This is an <ins>underlined</ins> text`  | This is an <ins>underlined</ins> text  |                                                   |
 
-## 4.3. Quoting text
+## 3.3. Quoting text
 
 You can quote text with a <kbd>></kbd>.
 
@@ -297,7 +297,7 @@ Quoted text is indented with a vertical line on the left and displayed using gra
 > [!NOTE]
 > When viewing a conversation, you can automatically quote text in a comment by highlighting the text, then typing <kbd>R</kbd>. You can quote an entire comment by clicking <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-kebab-horizontal" aria-label="The horizontal kebab icon" role="img"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg>, then **Quote reply**. For more information about keyboard shortcuts, see [Keyboard shortcuts](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts).
 
-## 4.4. Quoting code
+## 3.4. Quoting code
 
 You can call out code or a command within a sentence with single backticks. The text within the backticks will not be formatted. You can also press the <kbd>Command</kbd>+<kbd>E</kbd> (Mac) or <kbd>Ctrl</kbd>+<kbd>E</kbd> (Windows/Linux) keyboard shortcut to insert the backticks for a code block within a line of Markdown.
 
@@ -324,7 +324,7 @@ For more information, see [Creating and highlighting code blocks](#84-creating-a
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-## 4.5. Supported color models
+## 3.5. Supported color models
 
 In issues, pull requests, and discussions, you can call out colors within a sentence by using backticks. A supported color model within backticks will display a visualization of the color.
 
@@ -347,7 +347,7 @@ Here are the currently supported color models.
 > * A supported color model cannot have any leading or trailing spaces within the backticks.
 > * The visualization of the color is only supported in issues, pull requests, and discussions.
 
-## 4.6. Links
+## 3.6. Links
 
 You can create an inline link by wrapping link text in brackets `[ ]`, and then wrapping the URL in parentheses `( )`. You can also use the keyboard shortcut <kbd>Command</kbd>+<kbd>K</kbd> to create a link. When you have text selected, you can paste a URL from your clipboard to automatically create a link from the selection.
 
@@ -379,22 +379,22 @@ For more detailed information on the requirements of URI fragments, see [RFC 398
 The code block below demonstrates the basic rules used to generate anchors from headings in rendered content.
 
 ```markdown
-# 5. Example headings
+# 4. Example headings
 
-## 5.1. Sample Section
+## 4.1. Sample Section
 
-## 5.2. This'll be a _Helpful_ Section About the Greek Letter Θ!
+## 4.2. This'll be a _Helpful_ Section About the Greek Letter Θ!
 A heading containing characters not allowed in fragments, UTF-8 characters, two consecutive spaces between the first and second words, and formatting.
 
-## 5.3. This heading is not unique in the file
+## 4.3. This heading is not unique in the file
 
 TEXT 1
 
-## 5.4. This heading is not unique in the file
+## 4.4. This heading is not unique in the file
 
 TEXT 2
 
-# 6. Links to the example headings above
+# 5. Links to the example headings above
 
 Link to the sample section: [Link Text](#51-sample-section).
 
@@ -441,7 +441,7 @@ You can link to a custom anchor using the value of the `name` attribute you gave
 For example:
 
 ```markdown
-# 7. Section Heading
+# 6. Section Heading
 
 Some body text of this section.
 
@@ -523,11 +523,11 @@ Here are some examples for using relative links to display an image.
 
 For more information, see [Relative Links](#61-relative-links).
 
-### 7.2.1. The Picture element
+### 6.0.1. The Picture element
 
 The `<picture>` HTML element is supported.
 
-## 7.3. Lists
+## 6.1. Lists
 
 You can make an unordered list by preceding one or more lines of text with <kbd>-</kbd>, <kbd>\*</kbd>, or <kbd>+</kbd>.
 
@@ -549,7 +549,7 @@ To order your list, precede each line with a number.
 
 ![Screenshot of rendered GitHub Markdown showing a numbered list of the names of the fourth, fifth, and sixth American presidents.](https://docs.github.com/assets/cb-8162/mw-1440/images/help/writing/ordered-list-rendered.webp)
 
-### 7.3.1. Nested Lists
+### 6.1.1. Nested Lists
 
 You can create a nested list by indenting one or more list items below another item.
 
@@ -591,7 +591,7 @@ You can create multiple levels of nested lists using the same method. For exampl
 
 For more examples, see the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/#example-265).
 
-## 7.4. Task lists
+## 6.2. Task lists
 
 To create a task list, preface list items with a hyphen and space followed by `[ ]`. To mark a task as complete, use `[x]`.
 
@@ -626,21 +626,21 @@ Typing an <kbd>@</kbd> symbol will bring up a list of people or teams on a proje
 
 The autocomplete results are restricted to repository collaborators and any other participants on the thread.
 
-## 7.6. Referencing issues and pull requests
+## 6.3. Referencing issues and pull requests
 
 You can bring up a list of suggested issues and pull requests within the repository by typing <kbd>#</kbd>. Type the issue or pull request number or title to filter the list, and then press either tab or enter to complete the highlighted result.
 
 For more information, see [Autolinked references and URLs](#87-autolinked-references-and-urls).
 
-## 7.7. Referencing external resources
+## 6.4. Referencing external resources
 
 If custom autolink references are configured for a repository, then references to external resources, like a JIRA issue or Zendesk ticket, convert into shortened links. To know which autolinks are available in your repository, contact someone with admin permissions to the repository. For more information, see [Configuring autolinks to reference external resources](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources).
 
-## 7.8. Uploading assets
+## 6.5. Uploading assets
 
 You can upload assets like images by dragging and dropping, selecting from a file browser, or pasting. You can upload assets to issues, pull requests, comments, and `.md` files in your repository.
 
-## 7.9. Using emojis
+## 6.6. Using emojis
 
 You can add emoji to your writing by typing `:EMOJICODE:`, a colon followed by the name of the emoji.
 
@@ -727,7 +727,7 @@ For more information on backslashes, see Daring Fireball's [Markdown Syntax](htt
 > [!NOTE]
 > The Markdown formatting will not be ignored in the title of an issue or a pull request.
 
-## 7.15. Disabling Markdown rendering
+## 6.7. Disabling Markdown rendering
 
 When viewing a Markdown file, you can click **Code** at the top of the file to disable Markdown rendering and view the file's source instead.
 
@@ -735,25 +735,25 @@ When viewing a Markdown file, you can click **Code** at the top of the file to d
 
 Disabling Markdown rendering enables you to use source view features, such as line linking, which is not possible when viewing rendered Markdown files.
 
-## 7.16. Further reading
+## 6.8. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
 * [Working with advanced formatting](#8-working-with-advanced-formatting-in-github)
 * [Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 
-# 8. Working with advanced formatting in Github
+# 7. Working with advanced formatting in Github
 
 > [!TIP]
 > This is imported from https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
 
 Formatting like tables, syntax highlighting, and automatic linking allows you to arrange complex information clearly in your pull requests, issues, and comments.
 
-## 8.1. Organizing information with tables
+## 7.1. Organizing information with tables
 
 You can build tables to organize information in comments, issues, pull requests, and wikis.
 
-### 8.1.1. Creating a table
+### 7.1.1. Creating a table
 
 You can create tables with pipes `|` and hyphens `-`. Hyphens are used to create each column's header, while pipes separate each column. You must include a blank line before your table in order for it to correctly render.
 
@@ -782,7 +782,7 @@ Cells can vary in width and do not need to be perfectly aligned within columns. 
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-### 8.1.2. Formatting content within your table
+### 7.1.2. Formatting content within your table
 
 You can use [formatting](#3-basic-writing-and-formatting-syntax-in-github) such as links, inline code blocks, and text styling within your table:
 
@@ -817,16 +817,16 @@ To include a pipe `|` as content within your cell, use a `\` before the pipe:
 
 ![Screenshot of a Markdown table as rendered on GitHub showing how pipes, which normally close cells, are shown when prefaced by a backslash.](https://docs.github.com/assets/cb-9735/mw-1440/images/help/writing/table-escaped-character-rendered.webp)
 
-### 8.1.3. Further reading
+### 7.1.3. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
-## 8.2. Organizing information with collapsed sections
+## 7.2. Organizing information with collapsed sections
 
 You can streamline your Markdown by creating a collapsed section with the `<details>` tag.
 
-### 8.2.1. Creating a collapsed section
+### 7.2.1. Creating a collapsed section
 
 You can temporarily obscure sections of your Markdown by creating a collapsed section that the reader can choose to expand. For example, when you want to include technical details in an issue comment that may not be relevant or interesting to every reader, you can put those details in a collapsed section.
 
@@ -866,16 +866,16 @@ Optionally, to make the section display as open by default, add the `open` attri
 <details open>
 ```
 
-### 8.3.1. Further reading
+### 7.2.2. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
-## 8.4. Creating and highlighting code blocks
+## 7.3. Creating and highlighting code blocks
 
 Share samples of code with fenced code blocks and enabling syntax highlighting.
 
-### 8.4.1. Fenced code blocks
+### 7.3.1. Fenced code blocks
 
 You can create fenced code blocks by placing triple backticks <code>\`\`\`</code> before and after the code block. We recommend placing a blank line before and after code blocks to make the raw formatting easier to read.
 
@@ -906,7 +906,7 @@ Look! You can see my backticks.
 
 If you are frequently editing code snippets and tables, you may benefit from enabling a fixed-width font in all comment fields on GitHub. For more information, see [About writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github#enabling-fixed-width-fonts-in-the-editor).
 
-### 8.4.2. Syntax highlighting
+### 7.3.2. Syntax highlighting
 
 <!-- If you make changes to this feature, check whether any of the changes affect languages listed in /get-started/learning-about-github/github-language-support. If so, please update the language support article accordingly. -->
 
@@ -933,24 +933,24 @@ This will display the code block with syntax highlighting:
 
 We use [Linguist](https://github.com/github-linguist/linguist) to perform language detection and to select [third-party grammars](https://github.com/github-linguist/linguist/blob/main/vendor/README.md) for syntax highlighting. You can find out which keywords are valid in [the languages YAML file](https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml).
 
-### 8.4.3. Creating diagrams
+### 7.3.3. Creating diagrams
 
 You can also use code blocks to create diagrams in Markdown. GitHub supports Mermaid, GeoJSON, TopoJSON, and ASCII STL syntax. For more information, see [Creating diagrams](#creating-diagrams-1).
 
-### 8.4.4. Further reading
+### 7.3.4. Further reading
 
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github)
 
-## 8.5. Creating diagrams
+## 7.4. Creating diagrams
 
 Create diagrams to convey information through charts and graphs
 
-### 8.5.1. About creating diagrams
+### 7.4.1. About creating diagrams
 
 You can create diagrams in Markdown using four different syntaxes: mermaid, geoJSON, topoJSON, and ASCII STL. Diagram rendering is available in GitHub Issues, GitHub Discussions, pull requests, wikis, and Markdown files.
 
-### 8.5.2. Creating Mermaid diagrams
+### 7.4.2. Creating Mermaid diagrams
 
 Mermaid is a Markdown-inspired tool that renders text into diagrams. For example, Mermaid can render flow charts, sequence diagrams, pie charts and more. For more information, see the [Mermaid documentation](https://mermaid-js.github.io/mermaid/#/).
 
@@ -975,7 +975,7 @@ graph TD;
 > [!NOTE]
 > You may observe errors if you run a third-party Mermaid plugin when using Mermaid syntax on GitHub.
 
-#### 8.5.2.1. Checking your version of Mermaid
+#### 7.4.2.1. Checking your version of Mermaid
 
 To ensure GitHub supports your Mermaid syntax, check the Mermaid version currently in use.
 
@@ -985,11 +985,11 @@ To ensure GitHub supports your Mermaid syntax, check the Mermaid version current
 ```
 ````
 
-### 8.5.3. Creating GeoJSON and TopoJSON maps
+### 7.4.3. Creating GeoJSON and TopoJSON maps
 
 You can use GeoJSON or TopoJSON syntax to create interactive maps. To create a map, add GeoJSON or TopoJSON inside a fenced code block with the `geojson` or `topojson` syntax identifier. For more information, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
-#### 8.5.3.1. Using GeoJSON
+#### 7.4.3.1. Using GeoJSON
 
 For example, you can create a map by specifying coordinates.
 
@@ -1024,7 +1024,7 @@ For example, you can create a map by specifying coordinates.
 
 ![Screenshot of a rendered GeoJSON map of the southeastern United States with a purple rectangular overlay over parts of Alabama and Mississippi.](https://docs.github.com/assets/cb-304239/mw-1440/images/help/writing/fenced-geojson-rendered-map.webp)
 
-#### 8.5.3.2. Using TopoJSON
+#### 7.4.3.2. Using TopoJSON
 
 For example, you can create a TopoJSON map by specifying coordinates and shapes.
 
@@ -1069,7 +1069,7 @@ For example, you can create a TopoJSON map by specifying coordinates and shapes.
 
 For more information on working with `.geojson` and `.topojson` files, see [Working with non-code files](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#mapping-geojson-files-on-github).
 
-### 8.5.4. Creating STL 3D models
+### 7.4.4. Creating STL 3D models
 
 You can use ASCII STL syntax directly in markdown to create interactive 3D models. To display a model, add ASCII STL syntax inside a fenced code block with the `stl` syntax identifier. For more information, see [Creating and highlighting code blocks](#84-creating-and-highlighting-code-blocks).
 
@@ -1114,11 +1114,11 @@ endsolid
 
 For more information on working with `.stl` files, see [Working with non-code files](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer).
 
-## 8.6. Writing mathematical expressions
+## 7.5. Writing mathematical expressions
 
 Use Markdown to display mathematical expressions on GitHub.
 
-### 8.6.1. About writing mathematical expressions
+### 7.5.1. About writing mathematical expressions
 
 To enable clear communication of mathematical expressions, GitHub supports LaTeX formatted math within Markdown. For more information, see [LaTeX/Mathematics](http://en.wikibooks.org/wiki/LaTeX/Mathematics) in Wikibooks.
 
@@ -1126,7 +1126,7 @@ GitHub's math rendering capability uses MathJax; an open source, JavaScript-base
 
 Mathematical expressions rendering is available in GitHub Issues, GitHub Discussions, pull requests, wikis, and Markdown files.
 
-### 8.6.2. Writing inline expressions
+### 7.5.2. Writing inline expressions
 
 There are two options for delimiting a math expression inline with your text. You can either surround the expression with dollar symbols (`$`), or start the expression with <code>$\`</code> and end it with <code>\`$</code>. The latter syntax is useful when the expression you are writing contains characters that overlap with markdown syntax. For more information, see [Basic writing and formatting syntax](#3-basic-writing-and-formatting-syntax-in-github).
 
@@ -1142,7 +1142,7 @@ This sentence uses $\` and \`$ delimiters to show math inline: $`\sqrt{3x-1}+(1+
 
 ![Screenshot of rendered Markdown showing an inline mathematical expression with backtick syntax: the square root of 3x minus 1 plus (1 plus x) squared.](https://docs.github.com/assets/cb-10142/mw-1440/images/help/writing/inline-backtick-math-markdown-rendering.webp)
 
-### 8.6.3. Writing expressions as blocks
+### 7.5.3. Writing expressions as blocks
 
 To add a math expression as a block, start a new line and delimit the expression with two dollar symbols `$$`.
 
@@ -1165,7 +1165,7 @@ Alternatively, you can use the <code>\`\`\`math</code> code block syntax to disp
 ```
 ````
 
-### 8.6.4. Writing dollar signs in line with and within mathematical expressions
+### 7.5.4. Writing dollar signs in line with and within mathematical expressions
 
 To display a dollar sign as a character in the same line as a mathematical expression, you need to escape the non-delimiter `$` to ensure the line renders correctly.
 
@@ -1185,17 +1185,17 @@ To display a dollar sign as a character in the same line as a mathematical expre
 
   ![Screenshot of rendered Markdown showing how span tags around a dollar sign display the sign as inline text not as part of a mathematical equation.](https://docs.github.com/assets/cb-22382/mw-1440/images/help/writing/dollar-sign-inline-math-expression.webp)
 
-### 8.6.5. Further reading
+### 7.5.5. Further reading
 
 * [The MathJax website](http://mathjax.org)
 * [Getting started with writing and formatting on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
 * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 
-## 8.7. Autolinked references and URLs
+## 7.6. Autolinked references and URLs
 
 References to URLs, issues, pull requests, and commits are automatically shortened and converted into links.
 
-### 8.7.1. URLs
+### 7.6.1. URLs
 
 GitHub automatically creates links from standard URLs.
 
