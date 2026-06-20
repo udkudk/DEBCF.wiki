@@ -15,8 +15,7 @@
 - [10. Component Matrix Fleet and System Rules](#10-component-matrix-fleet-and-system-rules)
 - [11. Component Matrix Unlock Elements and Council Systems](#11-component-matrix-unlock-elements-and-council-systems)
 - [12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations](#12-component-matrix-leaders-exploits-diplomatic-treaties-and-warfare-operations)
-- [13. Context Matrix Execution Scopes Entity Pointers 1 of 2](#13-context-matrix-execution-scopes-entity-pointers-1-of-2)
-- [14. Context Matrix Execution Scopes Systemic Pointers 2 of 2](#14-context-matrix-execution-scopes-systemic-pointers-2-of-2)
+- [13. Context Matrix Execution Scopes Entity Pointers 1 of 2](#13-context-matrix-execution-scopes-entity-pointers)
 - [15. Understanding Engine Overriding Mechanisms](#15-understanding-engine-overriding-mechanisms)
   * [15.1. Directory Loading Rules Table](#151-directory-loading-rules-table)
 - [16. Important Mod Load Order Filename Strategies](#16-important-mod-load-order-filename-strategies)
@@ -151,7 +150,7 @@ Use these UPPERCASE identifiers inside the `<OBJECT_TYPE>` slot when declaring a
 | SFLAG | Context Scope Flag | Entity-locked binary state switches |
 | GTARGET | Global Event Target | Persistent multi-event pointer memory |
 | TTARGET | Temporary Event Target | Volatile block-isolated pointer memory |
-| EVENTCHAIN | Event Chain Tracking Blocks | common/event_chains/ |
+| ECHAIN | Event Chain Tracking Blocks | common/event_chains/ |
 
 # 9. Component Matrix Structural Databases
 
@@ -202,7 +201,7 @@ Use these definitions for the `<OBJECT_TYPE>` slot when introducing character sh
 | RELIC | Collectible Relics / Trophies | common/relics/ |
 | CAGENDA | Council Agenda System Unlocks | common/council_agendas/ |
 | MANDATE | Democratic Ruler Objectives | common/mandates/ |
-| COUNCILPOSITION | Council Member Seat Types | common/councilor_positions/ |
+| CPOSITION | Council Member Seat Types | common/councilor_positions/ |
 
 # 12. Component Matrix Leaders Exploits Diplomatic Treaties and Warfare Operations
 
@@ -231,7 +230,7 @@ Use these definitions when designing characters, anomaly systems, ship modules, 
 | AGREEMENT | Subject Agreement Treaties | common/agreements/ |
 | BAZAAR | Merchant Enclave Tradeposts | common/bazaars/ |
 
-# 13. Context Matrix Execution Scopes Entity Pointers 1 of 2
+# 13. Context Matrix Execution Scopes Entity Pointers
 
 Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script block contexts.
 
@@ -249,13 +248,6 @@ Use these specific designators inside the `<USAGE_SCOPE>` slot to lock script bl
 | SHIP | Single Vessel Asset | Ship Hulls / Section Slot Math / Hangar Modules |
 | LEADER | Appointed Character Entities | Scientists / Admirals / Paragons / Officials |
 | SPECIES | Biological/Synthetic DNA | Species Archetypes / Subspecies Templates |
-
-# 14. Context Matrix Execution Scopes Systemic Pointers 2 of 2
-
-Use these explicit designators inside the `<USAGE_SCOPE>` slot to define scope logic targets.
-
-| Acronym Key | Stellaris Engine Context | Scope Target Details |
-| :--- | :--- | :--- |
 | POP | Working Class Subunits | Pop Jobs / Faction Strata / Habitability |
 | AGENTS | Espionage Infiltration Units | Asset Operations / Active Infiltrators |
 | ESPIONAGE | Empire Intelligence Networks | Global Spy Network Containers |
