@@ -2,6 +2,8 @@
 
 <!-- toc -->
 
+- [1. Control Characters (0–31)](#1-control-characters-0%E2%80%9331)
+- [2. Printable Characters (32–127)](#2-printable-characters-32%E2%80%93127)
 
 <!-- tocstop -->
 

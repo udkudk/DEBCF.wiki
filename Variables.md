@@ -2,7 +2,19 @@
 
 <!-- toc -->
 
-
+- [1. Wiki Section](#1-wiki-section)
+- [2. From Stellaris Game Files](#2-from-stellaris-game-files)
+  * [2.1. `common/scripted_variables/00_scripted_variables.txt`](#21-commonscripted_variables00_scripted_variablestxt)
+  * [2.2. `events/000_how_to_use_variables_in_script.txt`](#22-events000_how_to_use_variables_in_scripttxt)
+    + [2.2.1. THE GRAND VARIABLES GUIDE](#221-the-grand-variables-guide)
+    + [2.2.2. Checking Variable Values](#222-checking-variable-values)
+    + [2.2.3. Setting Variables](#223-setting-variables)
+    + [2.2.4. Manipulating Variables](#224-manipulating-variables)
+    + [2.2.5. Using Variables - The Wheres](#225-using-variables---the-wheres)
+- [3. From Discord (Stellaris Modding Den)](#3-from-discord-stellaris-modding-den)
+  * [3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#31-using-scripted-variables--inline-scripts-for-mod-compatibility)
+- [4. From by Github Contributors to the Project](#4-from-by-github-contributors-to-the-project)
+  * [4.1. Execution Order of Global and Local Variables and Overwriting them](#41-execution-order-of-global-and-local-variables-and-overwriting-them)
 
 <!-- tocstop -->
 

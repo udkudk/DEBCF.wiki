@@ -2,7 +2,18 @@
 
 <!-- toc -->
 
-
+- [1. Wiki Section](#1-wiki-section)
+- [2. From Stellaris Game Files](#2-from-stellaris-game-files)
+  * [2.1. `common/on_actions/99_README_ON_ACTIONS.txt`](#21-commonon_actions99_readme_on_actionstxt)
+    + [2.1.1. GOOD PRACTICES FOR EVENTS FIRED BY ON ACTIONS](#211-good-practices-for-events-fired-by-on-actions)
+    + [2.1.2. EXAMPLE:](#212-example)
+- [3. From by Github Contributors to the Project](#3-from-by-github-contributors-to-the-project)
+  * [3.1. How to use `fire_on_actions` and configure it's scope configurations](#31-how-to-use-fire_on_actions-and-configure-its-scope-configurations)
+  * [3.2. Basic Usage and Documentation of On Actions](#32-basic-usage-and-documentation-of-on-actions)
+  * [3.3. Execution Order of Events within On Actions (both Vanilla & Custom)](#33-execution-order-of-events-within-on-actions-both-vanilla--custom)
+  * [3.4. Execution Order of Vanilla On Actions while the Game is initializing for First Time](#34-execution-order-of-vanilla-on-actions-while-the-game-is-initializing-for-first-time)
+  * [3.5. Various Useful Vanilla On Actions](#35-various-useful-vanilla-on-actions)
+  * [3.6. Useful Template for Creation of new On Action Files (Delete unneeded things while using)](#36-useful-template-for-creation-of-new-on-action-files-delete-unneeded-things-while-using)
 
 <!-- tocstop -->
 
