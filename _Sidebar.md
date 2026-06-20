@@ -39,6 +39,7 @@
 
 * [Generic Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Generic-Tools-for-Modding-&-Gaming)
 * [Generic Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Generic-Modding-Documentation)
+    * [ASCII Table (Useful for Loading Order Determination in Games)](https://github.com/udkudk/DEBCF/wiki/ASCII-Table-(Useful-for-Loading-Order-Determination-in-Games))
 
 <!--Horizontal Line-->
 ---
