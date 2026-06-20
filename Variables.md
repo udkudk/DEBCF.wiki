@@ -161,3 +161,11 @@ CASE = @[1-(example_mod_compat_var * example_mod_compat_var_2)]
 Some mods use flexible generic conditional scripts which also take a `CONTENTS` parameter containing the script to implement in case 1;
 
 Scripted Trigger undercoat provides one such set of generic conditional scripts in the `stu` subfolder.
+
+# From by Github Contributors to the Project
+
+## Execution Order of Variables
+
+Global Variables (common/scripted_variables/*) gets loaded while Stellaris is initializing, before anything else. This allows usage of Inline Script + GLOBALVAR combination for mod compatibility (See: [3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#31-using-scripted-variables--inline-scripts-for-mod-compatibility))
+
+LOCALVAR's gets loaded while their relevant game file gets loaded. If a LOCALVAR's name is same as an existing GLOBALVAR, it temporarily overwrites it for that file only.
