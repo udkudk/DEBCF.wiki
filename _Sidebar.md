@@ -31,6 +31,7 @@
 
 * [Paradox Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Paradox-Tools-for-Modding-&-Gaming)
 * [Paradox Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Paradox-Modding-Documentation)
+    * [Improving Performance by Optimizing Scripts](https://github.com/udkudk/DEBCF/wiki/Improving-Performance-by-Optimizing-Scripts)
 
 <!--Horizontal Line-->
 ---
