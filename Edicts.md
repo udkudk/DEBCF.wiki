@@ -52,7 +52,7 @@ Shared variables for both Edicts and Unity Ambitions:
 ## 3.1. Related Triggers & Effects & Modifiers
 
 | Type | Code | X Entry Field (If Exists) | Description |
-| --- | --- | --- | --- |
+| :--- | :--- | :--- | :--- |
 | **Trigger** | `has_edict = <edict_key>` |  | Checks if the country has a specific edict enabled (Scope needs to be country) |
 | **Effect** | `add_edict = <edict_key>` |  | Adds given edict to scoped country's government (Scope needs to be country) |
 | **Modifier** | `country_edict_fund_add` |  | Adds to Edict Fund, subtracting from their normal Unity upkeep. |
