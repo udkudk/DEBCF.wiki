@@ -2,6 +2,12 @@
 
 <!-- toc -->
 
+- [1. Wiki Section](#1-wiki-section)
+- [2. From Stellaris Game Files](#2-from-stellaris-game-files)
+  * [2.1. From `common/edicts/99_README_EDICTS.txt`](#21-from-commonedicts99_readme_edictstxt)
+- [3. From by Github Contributors to the Project](#3-from-by-github-contributors-to-the-project)
+  * [3.1. Related Edict Trigger & Effects & Modifiers](#31-related-edict-trigger--effects--modifiers)
+
 <!-- tocstop -->
 
 <!--Horizontal Line-->
@@ -16,15 +22,15 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# Wiki Section
+# 1. Wiki Section
 
 See https://stellaris.paradoxwikis.com/Edicts_modding
 
-# From Stellaris Game Files
+# 2. From Stellaris Game Files
 
 <Includes the Informative codes/comments left by the Developers in Game Files>
 
-## From `common/edicts/99_README_EDICTS.txt`
+## 2.1. From `common/edicts/99_README_EDICTS.txt`
 
 Special variables for Edicts (Country and Empire):
 * cost, base cost as in resource(s) and amount for activating the edict.
@@ -43,9 +49,9 @@ Shared variables for both Edicts and Unity Ambitions:
 * relay_network_modifier, a list of modifiers for the relay network
 * length, number of days the trigger is active.
 
-# From by Github Contributors to the Project
+# 3. From by Github Contributors to the Project
 
-## Related Edict Trigger & Effects & Modifiers
+## 3.1. Related Edict Trigger & Effects & Modifiers
 
 | Type | Code | X Entry Field (If Exists) | Description |
 | --- | --- | --- | --- |
