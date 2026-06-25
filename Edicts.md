@@ -28,8 +28,6 @@ See https://stellaris.paradoxwikis.com/Edicts_modding
 
 # 2. From Stellaris Game Files
 
-<Includes the Informative codes/comments left by the Developers in Game Files>
-
 ## 2.1. From `common/edicts/99_README_EDICTS.txt`
 
 Special variables for Edicts (Country and Empire):
