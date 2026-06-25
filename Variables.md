@@ -170,9 +170,40 @@ Scripted Trigger undercoat provides one such set of generic conditional scripts 
 
 Global Variables (common/scripted_variables/*) gets loaded while Stellaris is initializing, before anything else. This allows usage of Inline Script + Global Variable combination for mod compatibility (See: [3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#31-using-scripted-variables--inline-scripts-for-mod-compatibility))
 
-Global Variables load based on FIOS (First In, Only Served) and the order is based on [ASCII)](https://github.com/udkudk/DEBCF/wiki/ASCII-Table-(Useful-for-Loading-Order-Determination-in-Games)).
+Global Variables load based on **FIOS** (First In, Only Served) and the order is based on [ASCII)](https://github.com/udkudk/DEBCF/wiki/ASCII-Table-(Useful-for-Loading-Order-Determination-in-Games)).
 To overwrite them, your File name should be changed to load before the original file.
 
 LVAR's gets loaded while their relevant game file gets loaded. If a LVAR's name is same as an existing GVAR, it temporarily overwrites it for that file only.
 
 You can only overwrite LVAR's via a Full File Overwrite. Your file must have the exact same name, and load after the Vanilla/Mod File, which you can do by putting your mod below in Mod Order in Paradox Launcher.
+
+## Related Triggers & Effects & Modifiers etc
+
+| Type | Code | X Entry Field (If Exists) | Description |
+| :--- | :--- | :--- | :--- |
+| Localisation | `[<Scope>.<variable_name>]` |  | Getting value of a Variable in specified Scope |
+| Localisation | `$@<global_scripted_variable_name>$`  |  | Getting value of a Global Scripted Variable (common/scripted_variables) |
+| Trigger | `is_variable_set = <variable_name>` |  | Checks if the specified variable is set on the current scope. Use to avoid unset variables errors |
+| Trigger  | `check_variable = { which = <variable> value >=< <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Checks a variable for the country/leader/planet/system/fleet... |
+| Trigger  | `check_variable_arithmetic = {`<br>&emsp;`which = <variable_name>`<br>&emsp;`add/subtract/multiply/divide/modulo = <float>/<variable>/<scope.variable>/trigger:<trigger>`<br>&emsp;&emsp;`(note: this line can be repeated as many times as desired)`<br>&emsp;`value <=> <float>/<variable>/<scope.variable>/trigger:<trigger>`<br>&emsp;&emsp;`(the value to compare against)`<br>`}` |  | Checks a variable for the scope if a certain amount of arithmetic is done to it (note: the variable's value is not changed by this trigger) |
+| Effect  | `set_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Sets or creates an arbitrarily-named variable with a specific value in the current scope |
+| Effect | `set_variable_to_random_value = { which = <variable_name> min = -100 max = 100 rounded = yes/no }` |  | Sets a variable to a random value within the specified bounds. |
+| Effect | `clear_variable = <variable_name>` |  | Clears a previously-set variable from the game. |
+| Effect | `change_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Increments a previously-set variable by a specific amount |
+| Effect | `add_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Increments a previously-set variable by a specific amount |
+| Effect | `subtract_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Decrements a previously-set variable by a specific amount |
+| Effect | `multiply_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Multiplies a previously-set variable by a specific amount |
+| Effect | `divide_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Divides a previously-set variable by a specific amount |
+| Effect | `modulo_variable = { which = <variable_name> value = <float>/<variable>/<scope.variable>/trigger:<trigger> }` |  | Modulos a previously-set variable by a specific amount i.e. X % Y |
+| Effect | `round_variable_to_closest = {`<br>&emsp;`which = <variable_name>`<br>&emsp;`value = <float>/<variable>/<scope.variable>/trigger:<trigger> (variable will be rounded to a multiple of this value)`<br>&emsp;`}` |  |  |
+| Effect | `round_variable = <variable_name>` |  | Rounds a previously-set variable to the closest integer. |
+| Effect | `floor_variable = <variable_name>` |  | Rounds a previously-set variable down to the previous integer. |
+| Effect | `ceiling_variable = <variable_name>` |  | Rounds a previously-set variable up to the next integer. |
+| Effect | `export_modifier_to_variable = { modifier = logistic_growth_mult variable = <variable_name> }` |  | Exports the value of a specified modifier in the current scope to a specified variable. |
+| Effect | `export_modifier_duration_to_variable = { modifier = modifier_name variable = <variable_name> }` |  | Exports the remaining duration of a specified modifier in the current scope to a specified variable. |
+| Effect | `export_trigger_value_to_variable = {`<br>&emsp;`trigger = xxx`<br>&emsp;`parameters = { xxx = yyy }`<br>&emsp;&emsp;`(optional: specify extra parameters for triggers with { }`<br>&emsp;`variable = <variable_name>`<br>&emsp;&emsp;`(this example will print the amount of energy the scoped object has to a variable)`<br>&emsp;`rounded = yes (default: no)`<br>&emsp;`}` |  | Exports the value of a trigger to a specified variable (so for num_pops, it'll export the number of pops). |
+| Effect | `export_resource_stockpile_to_variable = { resource = energy variable = <variable_name> }` |  | Exports the value of the current country's stockpile of the specified resource to a variable. |
+| Effect | `export_resource_income_to_variable = { resource = energy variable = <variable_name> }` |  | Exports the value of the current country's monthly income of the specified resource to a variable. |
+| Effect | `export_resource_maximum_to_variable = { resource = energy variable = <variable_name> }` |  | Exports the value of the current country's maximum of the specified resource to a variable. |
+| Effect | `get_galaxy_setup_value = { which = <variable_name> setting = <string> [ scale_by = <float> ] }`<br><br>`possible values: num_empires, num_advanced_empires, num_fallen_empires, num_marauder_empires, mid_game_year, end_game_year, victory_year, num_guaranteed_colonies, num_gateways, num_wormhole_pairs, num_hyperlanes, habitable_worlds_scale, primitive_worlds_scale, crisis_strength_scale, tech_costs_scale` |  | Copies a value from the galaxy setup into a variable, optionally scaling it by an int value |
+| Effect | `copy_flags_and_variables_from = event_target:<event_target>` |  | Copies all script flags and variables from the specified scope to the current one. |
