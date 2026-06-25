@@ -102,5 +102,12 @@ Source: [This Post](DISCORD-POST-LINK)
 
 ## Contributor Name or Topic
 
+## Related Triggers & Effects & Modifiers etc
+
+| Type | Code | X Entry Field (If Exists) | Description |
+| :--- | :--- | :--- | :--- |
+|  | `` |  |  |
+|  | `` |  |  |
+
 TODO
 ```
