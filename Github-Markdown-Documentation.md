@@ -2,7 +2,107 @@
 
 <!-- toc -->
 
-
+- [1. From by Github Contributors to the Project](#1-from-by-github-contributors-to-the-project)
+  * [1.1. Various Markdown & Html Codes that can be used in Github Wiki](#11-various-markdown--html-codes-that-can-be-used-in-github-wiki)
+  * [1.2. Text Color Changing in Github](#12-text-color-changing-in-github)
+    + [1.2.1. Usage](#121-usage)
+    + [1.2.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language](#122-color-codes-for-textcolorgoldlatex-programming-language)
+- [2. About the repository README file](#2-about-the-repository-readme-file)
+  * [2.1. About READMEs](#21-about-readmes)
+  * [2.2. Auto-generated table of contents for markdown files](#22-auto-generated-table-of-contents-for-markdown-files)
+  * [2.3. Section links in markdown files and blob pages](#23-section-links-in-markdown-files-and-blob-pages)
+  * [2.4. Relative links and image paths in markdown files](#24-relative-links-and-image-paths-in-markdown-files)
+  * [2.5. Wikis](#25-wikis)
+  * [2.6. Further reading](#26-further-reading)
+- [3. Basic writing and formatting syntax in Github](#3-basic-writing-and-formatting-syntax-in-github)
+  * [3.1. Headings](#31-headings)
+  * [3.2. Styling text](#32-styling-text)
+  * [3.3. Quoting text](#33-quoting-text)
+  * [3.4. Quoting code](#34-quoting-code)
+  * [3.5. Supported color models](#35-supported-color-models)
+  * [3.6. Links](#36-links)
+  * [4.7. Section links](#47-section-links)
+  * [6.1. Relative links](#61-relative-links)
+  * [6.2. Custom anchors](#62-custom-anchors)
+  * [7.1. Line breaks](#71-line-breaks)
+  * [7.2. Images](#72-images)
+    + [6.0.1. The Picture element](#601-the-picture-element)
+  * [6.1. Lists](#61-lists)
+    + [6.1.1. Nested Lists](#611-nested-lists)
+  * [6.2. Task lists](#62-task-lists)
+  * [7.5. Mentioning people and teams](#75-mentioning-people-and-teams)
+  * [6.3. Referencing issues and pull requests](#63-referencing-issues-and-pull-requests)
+  * [6.4. Referencing external resources](#64-referencing-external-resources)
+  * [6.5. Uploading assets](#65-uploading-assets)
+  * [6.6. Using emojis](#66-using-emojis)
+  * [7.10. Paragraphs](#710-paragraphs)
+  * [7.11. Footnotes](#711-footnotes)
+  * [7.12. Alerts](#712-alerts)
+  * [7.13. Hiding content with comments](#713-hiding-content-with-comments)
+  * [7.14. Ignoring Markdown formatting](#714-ignoring-markdown-formatting)
+  * [6.7. Disabling Markdown rendering](#67-disabling-markdown-rendering)
+  * [6.8. Further reading](#68-further-reading)
+- [7. Working with advanced formatting in Github](#7-working-with-advanced-formatting-in-github)
+  * [7.1. Organizing information with tables](#71-organizing-information-with-tables)
+    + [7.1.1. Creating a table](#711-creating-a-table)
+    + [7.1.2. Formatting content within your table](#712-formatting-content-within-your-table)
+    + [7.1.3. Further reading](#713-further-reading)
+  * [7.2. Organizing information with collapsed sections](#72-organizing-information-with-collapsed-sections)
+    + [7.2.1. Creating a collapsed section](#721-creating-a-collapsed-section)
+    + [7.2.2. Further reading](#722-further-reading)
+  * [7.3. Creating and highlighting code blocks](#73-creating-and-highlighting-code-blocks)
+    + [7.3.1. Fenced code blocks](#731-fenced-code-blocks)
+    + [7.3.2. Syntax highlighting](#732-syntax-highlighting)
+    + [7.3.3. Creating diagrams](#733-creating-diagrams)
+    + [7.3.4. Further reading](#734-further-reading)
+  * [7.4. Creating diagrams](#74-creating-diagrams)
+    + [7.4.1. About creating diagrams](#741-about-creating-diagrams)
+    + [7.4.2. Creating Mermaid diagrams](#742-creating-mermaid-diagrams)
+      - [7.4.2.1. Checking your version of Mermaid](#7421-checking-your-version-of-mermaid)
+    + [7.4.3. Creating GeoJSON and TopoJSON maps](#743-creating-geojson-and-topojson-maps)
+      - [7.4.3.1. Using GeoJSON](#7431-using-geojson)
+      - [7.4.3.2. Using TopoJSON](#7432-using-topojson)
+    + [7.4.4. Creating STL 3D models](#744-creating-stl-3d-models)
+  * [7.5. Writing mathematical expressions](#75-writing-mathematical-expressions)
+    + [7.5.1. About writing mathematical expressions](#751-about-writing-mathematical-expressions)
+    + [7.5.2. Writing inline expressions](#752-writing-inline-expressions)
+    + [7.5.3. Writing expressions as blocks](#753-writing-expressions-as-blocks)
+    + [7.5.4. Writing dollar signs in line with and within mathematical expressions](#754-writing-dollar-signs-in-line-with-and-within-mathematical-expressions)
+    + [7.5.5. Further reading](#755-further-reading)
+  * [7.6. Autolinked references and URLs](#76-autolinked-references-and-urls)
+    + [7.6.1. URLs](#761-urls)
+    + [8.7.2. Issues and pull requests](#872-issues-and-pull-requests)
+    + [8.7.3. Labels](#873-labels)
+    + [8.7.4. Commit SHAs](#874-commit-shas)
+      - [8.7.4.1. Troubleshooting referencing commit SHAs](#8741-troubleshooting-referencing-commit-shas)
+    + [8.7.5. Custom autolinks to external resources](#875-custom-autolinks-to-external-resources)
+    + [8.7.6. Avoiding backlinks to linked references](#876-avoiding-backlinks-to-linked-references)
+    + [8.7.7. Further reading](#877-further-reading)
+  * [8.8. Attaching files](#88-attaching-files)
+    + [8.8.1. Supported file types](#881-supported-file-types)
+      - [8.8.1.1. Image and media files](#8811-image-and-media-files)
+    + [8.8.2. Additional file types](#882-additional-file-types)
+      - [8.8.2.1. Documents](#8821-documents)
+      - [8.8.2.2. Text and data files](#8822-text-and-data-files)
+      - [8.8.2.3. Development and code files](#8823-development-and-code-files)
+      - [8.8.2.4. Archive and compressed files](#8824-archive-and-compressed-files)
+      - [8.8.2.5. Communication and logs](#8825-communication-and-logs)
+      - [8.8.2.6. Images](#8826-images)
+      - [8.8.2.7. Audio](#8827-audio)
+  * [8.9. About tasklists](#89-about-tasklists)
+    + [8.9.1. About tasklists](#891-about-tasklists)
+    + [8.9.2. About issue tasklists](#892-about-issue-tasklists)
+    + [8.9.3. Creating tasklists](#893-creating-tasklists)
+    + [8.9.4. Reordering tasks](#894-reordering-tasks)
+    + [8.9.5. Converting tasks into issues](#895-converting-tasks-into-issues)
+    + [8.9.6. Navigating tracked issues](#896-navigating-tracked-issues)
+  * [8.10. Creating a permanent link to a code snippet](#810-creating-a-permanent-link-to-a-code-snippet)
+    + [8.10.1. Linking to code](#8101-linking-to-code)
+    + [8.10.2. Linking to Markdown](#8102-linking-to-markdown)
+    + [8.10.3. Further reading](#8103-further-reading)
+  * [8.11. Using keywords in issues and pull requests](#811-using-keywords-in-issues-and-pull-requests)
+    + [8.11.1. Linking a pull request to an issue](#8111-linking-a-pull-request-to-an-issue)
+    + [8.11.2. Marking an issue or pull request as a duplicate](#8112-marking-an-issue-or-pull-request-as-a-duplicate)
 
 <!-- tocstop -->
 
@@ -16,12 +116,12 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# From by Github Contributors to the Project
+# 1. From by Github Contributors to the Project
 
 > [!NOTE]
 > This Section is created by Contributors with some help from the internet. Other Sections of this Documentation is copied from various Resources, mostly the [Github wiki](https://docs.github.com/en).
 
-## Various Markdown & Html Codes that can be used in Github Wiki
+## 1.1. Various Markdown & Html Codes that can be used in Github Wiki
 
 | Purpose | Code | Example in Markdown |
 | :---: | :---: | :---: |
@@ -37,7 +137,7 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 | Inline Code | ``` `<code>` ``` | `<code>` |
 | Multi-Line Code Block | ```` ``` ````<br> &emsp;&emsp;`<code>` <br> ```` ``` ```` | ``` <code> ``` |
 
-## 1. Text Color Changing in Github
+## 1.2. Text Color Changing in Github
 
 > [!TIP]
 > Normally Github doesn't permit Text Color changes in README files. We use a workaround by using Inline Coding from $$\textcolor{gold}{LATEX}$$ programming language.
@@ -55,7 +155,7 @@ You can use either ```\textcolor```, or ```\color``` codes to do the job. ```\te
 - To use Special Characters, you need to escape them via `\\`. e.g. `\\&` >> & (Using only one `\` sometimes isn't enough. $$\textcolor{red}{WARNING:}$$ VS Code might give errors.)
 - To prevent the Text from appearing in Middle of Screen, you should use a `&nbsp;` to leave a Space that $$\textcolor{gold}{LATEX}$$ can't ignore.
 
-### 1.1. Usage
+### 1.2.1. Usage
 
 &nbsp; | Code | Result
 :---------| ----- | ----- |
@@ -65,7 +165,7 @@ Single Word, Multi Color | `$$\textcolor{aqua}{E}\textcolor{red}{X}\textcolor{ye
 Multi Word | `$$\textcolor{aqua}{Example \space With \space Space}$$` | $$\textcolor{aqua}{Example \space With \space Space}$$
 Multi Word, Multi Color | `$$\textcolor{aqua}{Example} \space \textcolor{red}{With} \space \textcolor{green}{Space}$$` | $$\textcolor{aqua}{Example} \space \textcolor{red}{With} \space \textcolor{green}{Space}$$
 
-### 1.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language
+### 1.2.2. Color Codes for $$\textcolor{gold}{LATEX}$$ programming language
 
 Color | Color Code |
 :---------| ----- |
