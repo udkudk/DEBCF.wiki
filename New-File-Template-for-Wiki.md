@@ -70,37 +70,37 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 <!--Horizontal Line-->
 ---
 
-# 3. Wiki Section
+# Wiki Section
 
 <If exists, includes link to the relevant Paradox Game wiki page>
 
 See [LINK](LINK)
 
-# 4. From Stellaris Game Files
+# From Stellaris Game Files
 
 <Includes the Informative codes/comments left by the Developers in Game Files>
 
-## 4.1. From `File Path 1`
+## From `File Path 1`
 
-## 4.2. From `File Path 2`
+## From `File Path 2`
 
-## 4.3. From `File Path 3...`
+## From `File Path 3...`
 
-# 5. From Discord (Stellaris Modding Den)
+# From Discord (Stellaris Modding Den)
 See Discord > [Stellaris Modding Den](https://discord.gg/cUjJAQzutt)
 
-## 5.1. TOPIC 1:
+## TOPIC 1:
 Source: [This Post](DISCORD-POST-LINK)
 
-## 5.2. TOPIC 2:
+## TOPIC 2:
 Source: [This Post](DISCORD-POST-LINK)
 
-## 5.3. TOPIC 3:
+## TOPIC 3:
 Source: [This Post](DISCORD-POST-LINK)
 
-# 6. From by Github Contributors to the Project
+# From by Github Contributors to the Project
 
-## 6.1. Contributor Name or Topic
+## Contributor Name or Topic
 
 TODO
 ```
