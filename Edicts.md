@@ -49,7 +49,7 @@ Shared variables for both Edicts and Unity Ambitions:
 
 # 3. From by Github Contributors to the Project
 
-## 3.1. Related Edict Trigger & Effects & Modifiers
+## 3.1. Related Triggers & Effects & Modifiers
 
 | Type | Code | X Entry Field (If Exists) | Description |
 | --- | --- | --- | --- |
