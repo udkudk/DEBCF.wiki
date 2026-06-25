@@ -21,8 +21,11 @@
 
 * [Stellaris Tools for Modding & Gaming](https://github.com/udkudk/DEBCF/wiki/Stellaris-Tools-for-Modding-&-Gaming)
 * [Stellaris Modding Documentation](https://github.com/udkudk/DEBCF/wiki/Stellaris-Modding-Documentation)
-    * [On Actions](https://github.com/udkudk/DEBCF/wiki/On-Actions)
-    * [Variables](https://github.com/udkudk/DEBCF/wiki/Variables)
+    * Dynamic Modding
+        * [On Actions](https://github.com/udkudk/DEBCF/wiki/On-Actions)
+        * [Variables](https://github.com/udkudk/DEBCF/wiki/Variables)
+    * Empire
+        * [Edicts](https://github.com/udkudk/DEBCF/wiki/Edicts)
 
 <!--Horizontal Line-->
 ---
