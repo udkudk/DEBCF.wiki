@@ -15,6 +15,7 @@
   * [3.1. Using Scripted Variables & Inline Scripts for Mod Compatibility:](#31-using-scripted-variables--inline-scripts-for-mod-compatibility)
 - [4. From by Github Contributors to the Project](#4-from-by-github-contributors-to-the-project)
   * [4.1. Execution Order of Global and Local Variables and Overwriting them](#41-execution-order-of-global-and-local-variables-and-overwriting-them)
+  * [Related Triggers & Effects & Modifiers etc](#related-triggers--effects--modifiers-etc)
 
 <!-- tocstop -->
 
