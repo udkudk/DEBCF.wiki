@@ -6,7 +6,7 @@
 - [2. From Stellaris Game Files](#2-from-stellaris-game-files)
   * [2.1. From `common/edicts/99_README_EDICTS.txt`](#21-from-commonedicts99_readme_edictstxt)
 - [3. From by Github Contributors to the Project](#3-from-by-github-contributors-to-the-project)
-  * [3.1. Related Edict Trigger & Effects & Modifiers](#31-related-edict-trigger--effects--modifiers)
+  * [3.1. Related Triggers & Effects & Modifiers](#31-related-triggers--effects--modifiers)
 
 <!-- tocstop -->
 
