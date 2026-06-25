@@ -62,6 +62,7 @@
 ## Other
 
 * [New File Template for Wiki](https://github.com/udkudk/DEBCF/wiki/New-File-Template-for-Wiki)
+* [Updating the Wiki with New Stellaris Versions](https://github.com/udkudk/DEBCF/wiki/Updating-the-Wiki-with-New-Stellaris-Versions)
 
 
 
