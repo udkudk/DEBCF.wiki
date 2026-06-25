@@ -338,12 +338,12 @@ inline_script = example_conditional_script_$CASE$
 
 In `common/inline_scripts/example_conditional_script_1.txt`:
 ```text
-# 3. script (possibly blank) to include if the mod is present
+# script (possibly blank) to include if the mod is present
 ```
 
 In `common/inline_scripts/example_conditional_script_0.txt`:
 ```text
-# 4. script (possibly blank) to include if the mod is absent
+# script (possibly blank) to include if the mod is absent
 ```
 
 More complicated logic is also possible:
