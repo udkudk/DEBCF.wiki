@@ -136,6 +136,7 @@ This Wiki page was last updated for $$\textcolor{aqua}{Stellaris}$$ version `v4.
 | 4 Character Non-Breaking Space (Useful for Indention) | text1`&emsp;`text2 | text1&emsp;text2 |
 | Inline Code | ``` `<code>` ``` | `<code>` |
 | Multi-Line Code Block | ```` ``` ````<br> &emsp;&emsp;`<code>` <br> ```` ``` ```` | ``` <code> ``` |
+| Showing Multi-Line Code Block inside a Multi-Line Code Block (Useful for Markdown Documents, Examples)<br><br>(You can also display 4 Backticks in a Multi-Line Code Block) | ``` ```` ```<br>&emsp;&emsp;```` ``` ````<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`<code>`<br>&emsp;&emsp;```` ``` ````<br>``` ```` ``` | ```` ``` ````<br> &emsp;&emsp;`<code>` <br> ```` ``` ```` |
 
 ## 1.2. Text Color Changing in Github
 
