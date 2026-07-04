@@ -53,7 +53,7 @@ As of version 3.1, you can now do fancy things with variables in script. This is
 
 * When you are using the value of a variable, you can now use dot scoping. E.g. `value = owner.capital_scope.my_variable`
 * You can also directly refer to the value of a trigger, e.g. `value = trigger:pop_amount`
-* A combination of the two is also possible: `value = owner.capital_scope.trigger:pop_amount
+* A combination of the two is also possible: `value = owner.capital_scope.trigger:pop_amount`
 * Similarly, you can check the value of modifiers applying to this scope: `value = modifier:pop_citizen_happiness`
 * And you can use script values defined in `common/script_values` via `value:my_value`
 * This works almost everywhere where you are using variables. The exception is in the basic variable effects and triggers where you are specifying which variable to check or change.
