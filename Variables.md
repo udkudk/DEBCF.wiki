@@ -165,6 +165,8 @@ Some mods use flexible generic conditional scripts which also take a `CONTENTS` 
 
 Scripted Trigger undercoat provides one such set of generic conditional scripts in the `stu` subfolder.
 
+You can access a Community Maintained Database of Scripted Variables used by various mods for Compatibility purposes at https://docs.google.com/spreadsheets/d/1wbKhAVczL0By2F2D9dDy5WC-do3XqguNuj-dms9vzIo/edit?gid=0#gid=0
+
 # 4. From by Github Contributors to the Project
 
 ## 4.1. Execution Order of Global and Local Variables and Overwriting them
